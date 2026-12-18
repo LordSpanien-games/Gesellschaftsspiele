@@ -1,43 +1,67 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zufallserbuch</title>
-    <link rel="stylesheet" href="../style.css">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            margin-top: 50px;
-        }
-        #letter {
-            font-size: 48px;
-            margin: 20px;
-        }
-        button {
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zufallsbuchstabe</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <h1>Zufallserbuch</h1>
-    <div id="letter"></div>
-    <button id="generate">Neuen Buchstaben anzeigen</button>
+  <div class="card" style="max-width: 600px; margin: 0 auto; padding: 20px;">
+    <h1>🔤 Zufallsbuchstabe</h1>
 
-    <script src="/socket.io/socket.io.js"></script>
-    <script>
-        const socket = io('/komfort');
+    <section>
+      <h2>Buchstabe</h2>
+      <div id="letter"></div>
+      <button id="btn-letter">Neuen Buchstaben anzeigen</button>
+    </section>
 
-        document.getElementById('generate').addEventListener('click', () => {
-            socket.emit('requestLetter');
-        });
+    <section>
+      <h2>Wort</h2>
+      <div id="word"></div>
+      <button id="btn-word">Neues Wort anzeigen</button>
+    </section>
 
-        socket.on('letterResult', data => {
-            document.getElementById('letter').textContent = data.letter;
-        });
-    </script>
+    <section>
+      <h2>Würfeln</h2>
+      <div>
+        <label>Anzahl: <input type="number" id="dice-count" value="1" min="1" max="10" /></label>
+        <label>Seiten: <input type="number" id="dice-sides" value="6" min="2" max="100" /></label>
+      </div>
+      <div id="dice-result"></div>
+      <button id="btn-dice">Würfeln</button>
+    </section>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script>
+    const socket = io('/komfort');
+
+    // Buchstabe
+    document.getElementById('btn-letter').addEventListener('click', () => {
+      socket.emit('requestLetter');
+    });
+    socket.on('letterResult', data => {
+      document.getElementById('letter').textContent = data.letter;
+    });
+
+    // Wort
+    document.getElementById('btn-word').addEventListener('click', () => {
+      socket.emit('requestWord');
+    });
+    socket.on('wordResult', data => {
+      document.getElementById('word').textContent = data.word;
+    });
+
+    // Würfeln
+    document.getElementById('btn-dice').addEventListener('click', () => {
+      const count = parseInt(document.getElementById('dice-count').value) || 1;
+      const sides = parseInt(document.getElementById('dice-sides').value) || 6;
+      socket.emit('rollDice', { count, sides });
+    });
+    socket.on('diceResult', data => {
+      document.getElementById('dice-result').textContent = data.result;
+    });
+  </script>
 </body>
 </html>
