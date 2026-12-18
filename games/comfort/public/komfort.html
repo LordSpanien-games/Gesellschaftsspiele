@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zufallserbuch</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        #letter {
+            font-size: 48px;
+            margin: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Zufallserbuch</h1>
+    <div id="letter"></div>
+    <button id="generate">Neuen Buchstaben anzeigen</button>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+        const socket = io('/komfort');
+
+        document.getElementById('generate').addEventListener('click', () => {
+            socket.emit('requestLetter');
+        });
+
+        socket.on('letterResult', data => {
+            document.getElementById('letter').textContent = data.letter;
+        });
+    </script>
+</body>
+</html>
