@@ -4,7 +4,7 @@ const path = require('path');
 class WordGenerator {
     constructor() {
         this.words = [];
-        const wordlistPath = path.join(__dirname, '../../shared/data/wordlist.json');
+        const wordlistPath = path.join(__dirname, '../shared/data/wordlist.json');
         try {
             const raw = fs.readFileSync(wordlistPath, 'utf-8');
             const data = JSON.parse(raw);
