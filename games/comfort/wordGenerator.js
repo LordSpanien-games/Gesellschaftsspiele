@@ -7,7 +7,8 @@ class WordGenerator {
         const wordlistPath = path.join(__dirname, '../../shared/data/wordlist.json');
         try {
             const raw = fs.readFileSync(wordlistPath, 'utf-8');
-            this.words = JSON.parse(raw);
+            const data = JSON.parse(raw);
+            this.words = Array.isArray(data) ? data : data.words;
         } catch (e) {
             console.warn('Wordlist nicht gefunden:', e.message);
         }
@@ -15,7 +16,8 @@ class WordGenerator {
 
     generateWord() {
         if (this.words.length === 0) return 'Kein Wort verfügbar';
-        return this.words[Math.floor(Math.random() * this.words.length)];
+        const entry = this.words[Math.floor(Math.random() * this.words.length)];
+        return typeof entry === 'string' ? entry : entry.term;
     }
 }
 
