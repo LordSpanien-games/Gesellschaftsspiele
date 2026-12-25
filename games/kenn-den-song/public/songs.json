@@ -59,6 +59,7 @@
       "artist": "Adele",
       "duration": 367,
       "videoId": "YQHsXMglC9A",
+      "embedUrl": "https://www.youtube.com/embed/YQHsXMglC9A",
       "year": 2015,
       "tags": [ "ballad", "2010s", "emotional" ]
     },
@@ -67,6 +68,7 @@
       "artist": "Mark Ronson ft. Bruno Mars",
       "duration": 270,
       "videoId": "OPf0YbXqDm0",
+      "embedUrl": "https://www.youtube.com/embed/OPf0YbXqDm0",
       "year": 2011,
       "tags": [ "funk", "pop", "2010s" ]
     },
@@ -75,6 +77,7 @@
       "artist": "Alan Walker",
       "duration": 212,
       "videoId": "60ItHLz5WEA",
+      "embedUrl": "https://www.youtube.com/embed/60ItHLz5WEA",
       "year": 2016,
       "tags": [ "electronic", "2010s", "chill" ]
     },
@@ -83,6 +86,7 @@
       "artist": "Wiz Khalifa ft. Charlie Puth",
       "duration": 238,
       "videoId": "RgKAFK5djSk",
+      "embedUrl": "https://www.youtube.com/embed/RgKAFK5djSk",
       "year": 2015,
       "tags": [ "rap", "hip-hop", "2010s", "memorial" ]
     },
@@ -91,6 +95,7 @@
       "artist": "Michael Jackson",
       "duration": 294,
       "videoId": "Zi_XLOBDo_Y",
+      "embedUrl": "https://www.youtube.com/embed/Zi_XLOBDo_Y",
       "year": 1972,
       "tags": [ "pop", "80s", "michael-jackson" ]
     },
@@ -99,6 +104,7 @@
       "artist": "The Weeknd",
       "duration": 200,
       "videoId": "4NRXx6U8ABQ",
+      "embedUrl": "https://www.youtube.com/embed/4NRXx6U8ABQ",
       "year": 2020,
       "tags": [ "synthpop", "2010s", "retro" ]
     },
@@ -107,6 +113,7 @@
       "artist": "Katy Perry",
       "duration": 229,
       "videoId": "CevxZvSJLk8",
+      "embedUrl": "https://www.youtube.com/embed/CevxZvSJLk8",
       "year": 2012,
       "tags": [ "general" ]
     },
@@ -115,6 +122,7 @@
       "artist": "Ed Sheeran",
       "duration": 280,
       "videoId": "2Vv-BfVoq4g",
+      "embedUrl": "https://www.youtube.com/embed/2Vv-BfVoq4g",
       "year": 2018,
       "tags": [ "general" ]
     },
@@ -123,6 +131,7 @@
       "artist": "John Legend",
       "duration": 269,
       "videoId": "450p7goxZqg",
+      "embedUrl": "https://www.youtube.com/embed/450p7goxZqg",
       "year": 2019,
       "tags": [ "general" ]
     },
@@ -131,6 +140,7 @@
       "artist": "Bobby Helms",
       "duration": 180,
       "videoId": "dJb7S9tW4wU",
+      "embedUrl": "https://www.youtube.com/embed/dJb7S9tW4wU",
       "year": 1957,
       "tags": [ "weihnachten" ]
     }
@@ -149,6 +159,7 @@
       "artist": "Queen",
       "duration": 209,
       "trackId": "1NHWG8zxSEypSRF3UufrnO",
+      "embedUrl": "https://open.spotify.com/embed/track/1NHWG8zxSEypSRF3UufrnO",
       "year": 1975
     },
     {
@@ -156,6 +167,7 @@
       "artist": "The Weeknd",
       "duration": 200,
       "trackId": "0VjIjW4GlUZAMYd2vXMi3b",
+      "embedUrl": "https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b",
       "year": 2020
     },
     {
@@ -163,6 +175,7 @@
       "artist": "Mark Ronson ft. Bruno Mars",
       "duration": 269,
       "trackId": "32OlwWuMpZ6b0aN2RZOeMS",
+      "embedUrl": "https://open.spotify.com/embed/track/32OlwWuMpZ6b0aN2RZOeMS",
       "year": 2011
     },
     {
@@ -170,6 +183,7 @@
       "artist": "Ed Sheeran",
       "duration": 233,
       "trackId": "7qiZfU4dY1lWllzX7mPBI3",
+      "embedUrl": "https://open.spotify.com/embed/track/7qiZfU4dY1lWllzX7mPBI3",
       "year": 2017
     },
     {
@@ -177,6 +191,7 @@
       "artist": "Guns N' Roses",
       "duration": 356,
       "trackId": "7snQQk1zcKl8gZ92AnueZW",
+      "embedUrl": "https://open.spotify.com/embed/track/7snQQk1zcKl8gZ92AnueZW",
       "year": 1987
     }
   ],
