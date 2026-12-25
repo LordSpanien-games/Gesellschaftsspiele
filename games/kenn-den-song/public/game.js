@@ -12,8 +12,7 @@
     player: null,
     ticker: null,
     elapsed: 0,
-    active: false,
-    durationLimit: null
+    active: false
   };
 
   function el(id) { return document.getElementById(id); }
@@ -79,9 +78,6 @@
     if (rounds > 50) rounds = 50;
     el('rounds').value = rounds;
 
-    var durationSel = el('duration-limit').value;
-    state.durationLimit = (durationSel === 'full') ? null : parseInt(durationSel, 10);
-
     var queue = [];
     while (queue.length < rounds) queue = queue.concat(KDS.shuffle(list));
 
@@ -108,10 +104,8 @@
     el('phase-reveal').classList.add('hidden');
     el('guess-title').value = '';
     el('guess-artist').value = '';
-    el('guess-year').value = '';
     el('guess-title').disabled = false;
     el('guess-artist').disabled = false;
-    el('guess-year').disabled = false;
     el('round-info').textContent = 'Runde ' + (state.index + 1) + '/' + state.rounds;
     el('score-info').textContent = 'Punkte: ' + state.score;
     el('play-status').textContent = 'Der Song laeuft ...';
@@ -127,7 +121,7 @@
     killPlayer();
     state.player = KDS.createPlayer(state.source, song, function () {
       onSongEnd(song);
-    }, state.durationLimit);
+    });
   }
 
   function resultLine(label, ok, guess, answer) {
@@ -155,13 +149,11 @@
 
     var guessTitle = el('guess-title').value;
     var guessArtist = el('guess-artist').value;
-    var guessYear = el('guess-year').value;
     el('guess-title').disabled = true;
     el('guess-artist').disabled = true;
-    el('guess-year').disabled = true;
     el('phase-play').classList.add('hidden');
 
-    var verdict = KDS.evaluate(song, guessTitle, guessArtist, guessYear);
+    var verdict = KDS.evaluate(song, guessTitle, guessArtist);
     state.score += verdict.points;
     state.index += 1;
 
@@ -169,14 +161,12 @@
     el('meta-artist').textContent = song.artist;
     el('meta-sub').textContent =
       'Dauer: ' + KDS.formatTime(song.duration || 0) +
-      '  ·  Jahr: ' + (song.year || '?') +
       '  ·  Quelle: ' + state.source.charAt(0).toUpperCase() + state.source.slice(1);
 
     var result = el('result');
     result.innerHTML = '';
     result.appendChild(resultLine('Titel', verdict.titleOk, guessTitle, song.title));
     result.appendChild(resultLine('Interpret', verdict.artistOk, guessArtist, song.artist));
-    result.appendChild(resultLine('Jahr', verdict.yearOk, guessYear, song.year));
 
     var points = document.createElement('div');
     points.className = 'points';
