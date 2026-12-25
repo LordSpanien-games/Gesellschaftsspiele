@@ -176,7 +176,6 @@
       : (targetType === 'year' || targetType === 'decade' || targetType === 'year-plus-5' || targetType === 'year-plus-10') ? 'guess-year'
       : null;
 
-    var disableAll = state.mode !== 'solo';
     ['guess-title', 'guess-artist', 'guess-year'].forEach(function (id) {
       var input = el(id);
       var label = document.querySelector('label[for="' + id + '"]');
@@ -185,7 +184,7 @@
       if (label) label.classList.toggle('hidden', !show);
       if (show && input) {
         input.value = '';
-        input.disabled = disableAll;
+        input.disabled = false;
       }
     });
 
@@ -347,14 +346,25 @@
   // ---- Endneue Funktionen ---
 
   function bindRoundEndButtons() {
-    // Event-Listener für "Nächster Song" und "Weiter zum Spieler" etc.
+    // Event-Listener für Rundeneffekt-Buttons (ohne cloneNode/duplicate-IDs)
+    var btnSkip = el('btn-skip');
+    if (btnSkip) {
+      btnSkip.addEventListener('click', skipRound);
+    }
+
     var btnNext = el('btn-next');
     if (btnNext) {
-      btnNext.replaceWith(btnNext.cloneNode(true));
-      var newBtnNext = el('btn-next');
-      newBtnNext.addEventListener('click', function () {
-        nextRound();
-      });
+      btnNext.addEventListener('click', nextRound);
+    }
+
+    var btnAbort = el('btn-abort');
+    if (btnAbort) {
+      btnAbort.addEventListener('click', abortGame);
+    }
+
+    var btnAgain = el('btn-again');
+    if (btnAgain) {
+      btnAgain.addEventListener('click', startGame);
     }
   }
 
@@ -456,7 +466,7 @@
     updateGuessUI(state.targetType);
 
     var field = (state.targetType === "title") ? "guess-title" : (state.targetType === "artist") ? "guess-artist" : (state.targetType === "year" || state.targetType === "decade" || state.targetType === "year-plus-5" || state.targetType === "year-plus-10") ? "guess-year" : null;
-    if (field) { el(field).value = ""; el(field).disabled = state.mode !== "solo"; }
+    if (field) { el(field).value = ""; el(field).disabled = false; }
 
     // Modus-spezifisches Zurücksetzen
     if (state.mode === 'mehrspieler') {
@@ -634,6 +644,9 @@
 
   function init() {
     bindSourceOptions();
+
+    // Round-Ende-Buttons binden
+    bindRoundEndButtons();
 
     // Mode- und Playlist-Einstellungen hinzufügen
     el('btn-start').addEventListener('click', startGame);
