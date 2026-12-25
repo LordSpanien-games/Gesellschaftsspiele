@@ -60,7 +60,7 @@
   }
 
   /* startet einen versteckten Player fuer die Quelle, onEnd() feuert beim Songende */
-  function createPlayer(source, song, onEnd) {
+  function createPlayer(source, song, onEnd, timeLimit) {
     var host = hiddenBox();
     host.innerHTML = '';
 
@@ -84,11 +84,17 @@
 
     var duration = Number(song && song.duration) || 0;
     var buffer = END_BUFFER[source] || 15;
-    if (duration > 0) {
-      guard = setTimeout(finish, (duration + buffer) * 1000);
-    } else if (source === 'spotify') {
-      guard = setTimeout(finish, 60 * 1000);
+    /* timeLimit in Sekunden (aus game.js) – wenn angegeben,Song nach genau dieser Zeit beenden; sonst wie gehabt bis Songende */
+    var timeLimitSec = typeof timeLimit === 'number' && timeLimit > 0 ? timeLimit : null;
+    var cutOffSec;
+    if (timeLimitSec) {
+      cutOffSec = timeLimitSec;
+    } else if (duration > 0) {
+      cutOffSec = duration + buffer;
+    } else {
+      cutOffSec = buffer;
     }
+    guard = setTimeout(finish, cutOffSec * 1000);
 
     if (source === 'youtube') {
       var videoId = song.videoId || String(song.embedUrl || '').split('/').filter(Boolean).pop();
@@ -200,13 +206,20 @@
     return (g.length >= 3 && a.indexOf(g) >= 0) || (a.length >= 3 && g.indexOf(a) >= 0);
   }
 
-  function evaluate(song, titleGuess, artistGuess) {
+  function evaluate(song, titleGuess, artistGuess, yearGuess) {
     var titleOk = matches(titleGuess, song.title);
     var artistOk = matches(artistGuess, song.artist);
+    var yearOk = false;
+    if (yearGuess && song.year) {
+      var yg = String(yearGuess).trim();
+      if (yg === String(song.year)) yearOk = true;
+    }
+    var points = (titleOk ? 2 : 0) + (artistOk ? 1 : 0) + (yearOk ? 1 : 0);
     return {
       titleOk: titleOk,
       artistOk: artistOk,
-      points: (titleOk ? 2 : 0) + (artistOk ? 1 : 0)
+      yearOk: yearOk,
+      points: points
     };
   }
 
