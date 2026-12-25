@@ -13,7 +13,15 @@
     ticker: null,
     elapsed: 0,
     active: false,
-    durationLimit: null
+    durationLimit: null,
+
+    // Neues: Modus und Multiplayer-State
+    mode: 'solo',          // 'solo' | 'mehrspieler' | 'team'
+    playerCount: 1,        // 1-6
+    currentPlayerIndex: 0, // für Mehrspieler: aktueller Spieler
+    playerScores: null,    // Array von Punkten pro Spieler
+    teamScores: null,      // {A: number, B: number} für Team-Modus
+    targetType: 'year',    // aktuelles Rateziel: title|artist|year|decade|year-plus-5|year-plus-10
   };
 
   function el(id) { return document.getElementById(id); }
@@ -59,6 +67,289 @@
     });
   }
 
+  // ---- Neue Funktionen ----
+
+  /**
+   * Gib alle verfügbaren Tags aus songs.json zurück.
+   * Format: { key: "weihnachten", label: "Weihnachtslieder" }
+   */
+  function getAllTags() {
+    if (!state.songs) return [];
+    var tags = {};
+    // Durchlaufe alle Quellen
+    for (var src in state.songs) {
+      var songs = state.songs[src];
+      for (var i = 0; i < songs.length; i++) {
+        var s = songs[i];
+        if (s.tags && Array.isArray(s.tags)) {
+          for (var t = 0; t < s.tags.length; t++) {
+            var tag = s.tags[t];
+            if (!tags[tag]) {
+              // Label aus dem Tag ableiten (z.B. "weihnachten" -> "Weihnachtslieder")
+              var labelMap = {
+                "weihnachten": "Weihnachtslieder",
+                "deutsche": "Deutsche Lieder",
+                "80s": "80er",
+                "pop": "Pop",
+                "rock": "Rock",
+                "90s": "90er",
+                "kids": "Kinderlieder",
+                "party": "Party",
+              };
+              tags[tag] = labelMap[tag] || tag.replace(/^[a-z]/, function (c) { return c.toUpperCase(); });
+            }
+          }
+        }
+      }
+    }
+    // In Array von Objekten umwandeln
+    var result = [];
+    for (var k in tags) {
+      result.push({ key: k, label: tags[k] });
+    }
+    return result.sort(function (a, b) { return a.label.localeCompare(b.label); });
+  }
+
+  /**
+   * Filmiere Songs basierend auf Playlist-Modus und ausgewählten Tags.
+   * @param {Array} songs - Roh-Songliste von einer Quelle
+   * @param {string} mode - 'alle', 'auswahl', 'ausschließen'
+   * @param {Array} selectedTags - Array von Tag-Schlüsseln, die ausgewählt sind
+   * @returns {Array} Gefilterte Songliste
+   */
+  function filterSongsByPlaylists(songs, mode, selectedTags) {
+    if (!songs || songs.length === 0) return [];
+    if (mode === 'alle') return songs;
+
+    var tagSet = new Set(selectedTags || []);
+    var filtered = [];
+
+    for (var i = 0; i < songs.length; i++) {
+      var s = songs[i];
+      var songTags = (s.tags && Array.isArray(s.tags)) ? s.tags : [];
+
+      var hasAny = songTags.some(function (t) { return tagSet.has(t); });
+
+      if (mode === 'auswahl') {
+        // Nur Lieder einschließen, die mindestens ein ausgewähltes Tag haben
+        if (hasAny) filtered.push(s);
+      } else if (mode === 'ausschließen') {
+        // Lieder ausschließen, die ein ausgewähltes Tag haben
+        if (!hasAny) filtered.push(s);
+      }
+    }
+    return filtered;
+  }
+
+  /**
+   * Wähle zufällig ein Rateziel für die Runde.
+   * Gibt einen von: 'title', 'artist', 'year', 'decade', 'year-plus-5', 'year-plus-10' zurück.
+   */
+  function pickRandomTargetType() {
+    var types = ['title', 'artist', 'year', 'decade', 'year-plus-5', 'year-plus-10'];
+    return types[Math.floor(Math.random() * types.length)];
+  }
+
+  /**
+   * Zeige das aktuelle Rateziel im UI an und passe die sichtbaren Eingabefelder an.
+   * @param {string} targetType - eines der gültigen Typen
+   */
+  function updateGuessUI(targetType) {
+    state.targetType = targetType;
+
+    var labels = {
+      'title': 'Songtitel',
+      'artist': 'Interpret/Komponist',
+      'year': 'Jahr (genau)',
+      'decade': 'Jahrzehnt (z.B. 1980)',
+      'year-plus-5': 'Jahr (±5 Jahre)',
+      'year-plus-10': 'Jahr (±10 Jahre)'
+    };
+
+    var display = el('target-type-display');
+    if (display) {
+      display.textContent = 'Zufallsziel: ' + (labels[targetType] || targetType);
+    }
+
+    // Hinweis am Jahres-Eingabefeld je nach Ziel
+    var yearInput = el('guess-year');
+    if (yearInput) {
+      if (targetType === 'decade') {
+        yearInput.placeholder = 'z.B. 1984 (Jahrzehnt zaehlt)';
+      } else if (targetType === 'year-plus-5') {
+        yearInput.placeholder = 'z.B. 1991 (±5 Jahre)';
+      } else if (targetType === 'year-plus-10') {
+        yearInput.placeholder = 'z.B. 1991 (±10 Jahre)';
+      } else {
+        yearInput.placeholder = 'z.B. 1991';
+      }
+    }
+  }
+
+  /**
+   * Parse the duration input from the text field.
+   * Leer -> null (volle Dauer).
+   * Numerisch -> Sekunden.
+   * Format "mm:ss" -> Sekunden.
+   * @returns {number|null} Sekunden oder null für volle Dauer.
+   */
+  function parseDurationInput() {
+    var input = el('duration-limit').value.trim();
+    if (input === '') return null; // leer = ganze Dauer
+
+    // Versuche "mm:ss" zu parsen
+    var match = input.match(/^(\d+):(\d+)$/);
+    if (match) {
+      var minutes = parseInt(match[1], 10);
+      var seconds = parseInt(match[2], 10);
+      if (!isNaN(minutes) && !isNaN(seconds)) {
+        return minutes * 60 + seconds;
+      }
+    }
+
+    // Einfache Zahl (Sekunden)
+    var secs = parseInt(input, 10);
+    if (!isNaN(secs) && secs >= 0) {
+      return secs;
+    }
+
+    // Fallback: volle Dauer
+    return null;
+  }
+
+  /**
+   * Weise den aktuellen Spieler / Team an und zeige den Indikator.
+   */
+  function updateCurrentPlayerIndicator() {
+    if (state.mode === 'solo') {
+      el('score-info').textContent = 'Punkte: ' + state.score;
+      el('target-type-display').textContent = 'Zufallsziel: ' + state.targetType;
+      return;
+    }
+
+    // Mehrspieler oder Team
+    if (state.mode === 'mehrspieler') {
+      // Spieler rundenbasiert: jeder Runde ein anderer Spieler (einfach)
+      var playerName = 'Spieler ' + (state.currentPlayerIndex + 1);
+      el('score-info').textContent = 'Punkte: ' + (state.playerScores ? state.playerScores[state.currentPlayerIndex] || 0 : state.score);
+      el('target-type-display').textContent = 'Zufallsziel: ' + state.targetType + ' (Spieler ' + (state.currentPlayerIndex + 1) + ')';
+      // Button "Nächster Spieler" für nach der Auflösung
+      // Wir fügen ihn später dynamisch hinzu, falls nötig
+      return;
+    }
+
+    // Team-Modus: 2 Teams, abwechselnd
+    if (state.mode === 'team') {
+      // Einfaches Runden-System: Team A, dann Team B, dann Team A...
+      var teamKey = (state.index % 2 === 0) ? 'A' : 'B';
+      var teamLabel = 'Team ' + teamKey;
+      if (state.teamScores && state.teamScores[teamKey] !== undefined) {
+        el('score-info').textContent = 'Punkte: ' + state.teamScores[teamKey];
+      } else {
+        el('score-info').textContent = 'Punkte: 0';
+      }
+      el('target-type-display').textContent = 'Zufallsziel: ' + state.targetType + ' (' + teamLabel + ')';
+      return;
+    }
+  }
+
+  /**
+   * Wertung basierend auf aktuellem Rateziel auswerten.
+   * Liefert {titleOk, artistOk, yearOk, points, [zusätzliche felder je nach Typ]}
+   */
+  function evaluateRound(song) {
+    var guessTitle = el('guess-title').value;
+    var guessArtist = el('guess-artist').value;
+    var guessYear = el('guess-year').value;
+
+    var result = KDS.evaluate(song, guessTitle, guessArtist, guessYear, state.targetType);
+    return result;
+  }
+
+  /**
+   * Erhöhe den Punktestand des aktuellen Spielers/Teams.
+   */
+  function addPoints(points) {
+    if (state.mode === 'solo') {
+      state.score += points;
+    } else if (state.mode === 'mehrspieler') {
+      if (state.playerScores && state.playerScores[state.currentPlayerIndex] !== undefined) {
+        state.playerScores[state.currentPlayerIndex] += points;
+      }
+    } else if (state.mode === 'team') {
+      var teamKey = (state.index % 2 === 0) ? 'A' : 'B';
+      if (state.teamScores && state.teamScores[teamKey] !== undefined) {
+        state.teamScores[teamKey] += points;
+      }
+    }
+    updateScoreDisplay();
+  }
+
+  /**
+   * Zeige den Gesamtpunktestand im UI.
+   */
+  function updateScoreDisplay() {
+    if (state.mode === 'solo') {
+      el('score-info').textContent = 'Punkte: ' + state.score;
+    } else if (state.mode === 'mehrspieler') {
+      var total = 0;
+      if (state.playerScores) {
+        state.playerScores.forEach(function (p) { total += p; });
+      }
+      el('score-info').textContent = 'Punkte: ' + total;
+    } else if (state.mode === 'team') {
+      var total = 0;
+      if (state.teamScores) {
+        for (var k in state.teamScores) { total += state.teamScores[k]; }
+      }
+      el('score-info').textContent = 'Punkte: ' + total;
+    }
+  }
+
+  /**
+   * Weise neue Punktzahl für den aktuellen Spieler/Team zu (wird nach Auswertung aufgerufen).
+   * @param {number} points - Punkte, die hinzugefügt werden sollen
+   */
+  function setCurrentPlayerScore(points) {
+    if (state.mode === 'solo') {
+      state.score = points;
+    } else if (state.mode === 'mehrspieler') {
+      if (state.playerScores) {
+        state.playerScores[state.currentPlayerIndex] = points;
+      }
+    } else if (state.mode === 'team') {
+      var teamKey = (state.index % 2 === 0) ? 'A' : 'B';
+      if (state.teamScores) {
+        state.teamScores[teamKey] = points;
+      }
+    }
+    updateScoreDisplay();
+  }
+
+  // ---- Endneue Funktionen ---
+
+  function bindRoundEndButtons() {
+    // Event-Listener für "Nächster Song" und "Weiter zum Spieler" etc.
+    var btnNext = el('btn-next');
+    if (btnNext) {
+      btnNext.replaceWith(btnNext.cloneNode(true));
+      var newBtnNext = el('btn-next');
+      newBtnNext.addEventListener('click', function () {
+        nextRound();
+      });
+    }
+  }
+
+  function selectedPlaylistMode() {
+    var checked = document.querySelector('input[name="playlist-mode"]:checked');
+    return checked ? checked.value : 'alle';
+  }
+
+  function selectedPlaylistTags() {
+    var checks = document.querySelectorAll('#playlist-checks input[type="checkbox"]:checked');
+    return Array.prototype.map.call(checks, function (cb) { return cb.value; });
+  }
+
   function startGame() {
     el('settings-error').classList.add('hidden');
 
@@ -74,13 +365,41 @@
       return;
     }
 
+    // Playlist-Filter anwenden (alle / nur bestimmte / ausschliessen)
+    var plMode = selectedPlaylistMode();
+    var plTags = selectedPlaylistTags();
+    if (plMode !== 'alle' && plTags.length > 0) {
+      list = filterSongsByPlaylists(list, plMode, plTags);
+    }
+    if (!list.length) {
+      showError('Keine Songs fuer diese Playlist-Auswahl.');
+      return;
+    }
+
     var rounds = parseInt(el('rounds').value, 10);
     if (!isFinite(rounds) || rounds < 1) rounds = 1;
     if (rounds > 50) rounds = 50;
     el('rounds').value = rounds;
 
-    var durationSel = el('duration-limit').value;
-    state.durationLimit = (durationSel === 'full') ? null : parseInt(durationSel, 10);
+    // Dauer: leer = ganzer Song, sonst Sekunden (auch mm:ss)
+    state.durationLimit = parseDurationInput();
+
+    // Modus und Spielerzahl
+    state.mode = el('modus').value || 'solo';
+    state.playerCount = parseInt(el('player-count').value, 10) || 1;
+    if (state.mode === 'solo') state.playerCount = 1;
+
+    if (state.mode === 'mehrspieler') {
+      state.playerScores = [];
+      for (var p = 0; p < state.playerCount; p++) state.playerScores.push(0);
+    } else {
+      state.playerScores = null;
+    }
+    if (state.mode === 'team') {
+      state.teamScores = { A: 0, B: 0 };
+    } else {
+      state.teamScores = null;
+    }
 
     var queue = [];
     while (queue.length < rounds) queue = queue.concat(KDS.shuffle(list));
@@ -90,6 +409,7 @@
     state.queue = queue.slice(0, rounds);
     state.index = 0;
     state.score = 0;
+    state.currentPlayerIndex = 0;
 
     showScreen('game');
     nextRound();
@@ -101,20 +421,41 @@
       return;
     }
 
+    // Zufälliges Rateziel für diese Runde ermitteln
+    state.targetType = pickRandomTargetType();
+
     var song = state.queue[state.index];
     state.active = true;
 
+    // UI aktualisieren
     el('phase-play').classList.remove('hidden');
     el('phase-reveal').classList.add('hidden');
+
+    // Rateziel im UI anzeigen
+    el('target-type-display').textContent = 'Zufallsziel (diesmal): ' + state.targetType;
+
+    // Sichtbare Eingabefelder anpassen
+    updateGuessUI(state.targetType);
+
+    // Ratingsfelder leeren
     el('guess-title').value = '';
     el('guess-artist').value = '';
     el('guess-year').value = '';
-    el('guess-title').disabled = false;
-    el('guess-artist').disabled = false;
-    el('guess-year').disabled = false;
-    el('round-info').textContent = 'Runde ' + (state.index + 1) + '/' + state.rounds;
-    el('score-info').textContent = 'Punkte: ' + state.score;
-    el('play-status').textContent = 'Der Song laeuft ...';
+
+    // Eingabefelder je nach Modus aktivieren/deaktivieren
+    var disableAll = state.mode !== 'solo';
+    el('guess-title').disabled = disableAll;
+    el('guess-artist').disabled = disableAll;
+    el('guess-year').disabled = disableAll;
+
+    // Modus-spezifisches Zurücksetzen
+    if (state.mode === 'mehrspieler') {
+      // Spieler-Index für diese Runde setzen (einfach: immer denselben Runden-Index modulo Spieleranzahl)
+      state.currentPlayerIndex = state.index % state.playerCount;
+    } else if (state.mode === 'team') {
+      // Team-Indikator aktualisieren
+      updateCurrentPlayerIndicator();
+    }
 
     state.elapsed = 0;
     el('timer-info').textContent = KDS.formatTime(0);
@@ -139,8 +480,7 @@
     var text = document.createElement('span');
     var ownGuess = String(guess || '').trim();
     text.textContent = label + ': ' + status.textContent +
-      (ok ? '' : '  (deine Antwort: "' + (ownGuess || '-') + '", Loesung: "' + answer + '")');
-
+      (ok ? '' : '  (deine Antwort: \"' + (ownGuess || '-') + '\", Loesung: \"' + answer + '\")');
     status.className = ok ? 'ok' : 'no';
     row.appendChild(status);
     row.appendChild(text);
@@ -153,18 +493,10 @@
     stopTicker();
     state.player = null;
 
-    var guessTitle = el('guess-title').value;
-    var guessArtist = el('guess-artist').value;
-    var guessYear = el('guess-year').value;
-    el('guess-title').disabled = true;
-    el('guess-artist').disabled = true;
-    el('guess-year').disabled = true;
-    el('phase-play').classList.add('hidden');
+    var verdict = evaluateRound(song);
+    addPoints(verdict.points);
 
-    var verdict = KDS.evaluate(song, guessTitle, guessArtist, guessYear);
-    state.score += verdict.points;
-    state.index += 1;
-
+    // Zeige Ergebnis
     el('meta-title').textContent = song.title;
     el('meta-artist').textContent = song.artist;
     el('meta-sub').textContent =
@@ -174,18 +506,44 @@
 
     var result = el('result');
     result.innerHTML = '';
-    result.appendChild(resultLine('Titel', verdict.titleOk, guessTitle, song.title));
-    result.appendChild(resultLine('Interpret', verdict.artistOk, guessArtist, song.artist));
-    result.appendChild(resultLine('Jahr', verdict.yearOk, guessYear, song.year));
+    result.appendChild(resultLine('Titel', verdict.titleOk, el('guess-title').value, song.title));
+    result.appendChild(resultLine('Interpret', verdict.artistOk, el('guess-artist').value, song.artist));
+    result.appendChild(resultLine('Jahr', verdict.yearOk, el('guess-year').value, song.year));
+
+    // Zusätzliche Infos je nach Target-Type anzeigen
+    if (state.targetType === 'decade' && verdict.decadeOk !== undefined) {
+      var decadeLine = document.createElement('div');
+      decadeLine.textContent = 'Jahrzehnt: ' + (verdict.decadeOk ? 'treffer' : 'verfehlt');
+      result.appendChild(decadeLine);
+    }
+    if (state.targetType === 'year-plus-5' && verdict.within5 !== undefined) {
+      var within5Line = document.createElement('div');
+      within5Line.textContent = '±5 Jahre: ' + (verdict.within5 ? 'innerhalb' : 'außerhalb');
+      result.appendChild(within5Line);
+    }
+    if (state.targetType === 'year-plus-10' && verdict.within10 !== undefined) {
+      var within10Line = document.createElement('div');
+      within10Line.textContent = '±10 Jahre: ' + (verdict.within10 ? 'innerhalb' : 'außerhalb');
+      result.appendChild(within10Line);
+    }
 
     var points = document.createElement('div');
     points.className = 'points';
     points.textContent = 'Punkte fuer diese Runde: ' + verdict.points;
     result.appendChild(points);
 
-    el('score-info').textContent = 'Punkte: ' + state.score;
-    el('btn-next').textContent = state.index < state.rounds ? 'Naechster Song' : 'Ergebnis anzeigen';
+    el('score-info').textContent = 'Punkte: ' + (state.mode === 'solo' ? state.score : (state.mode === 'mehrspieler' ? (state.playerScores ? state.playerScores.reduce(function (a, b) { return a + b; }, 0) : 0) : (state.teamScores ? (state.teamScores.A || 0 + state.teamScores.B || 0) : 0)));
+
+    el('btn-next').textContent = state.index < state.rounds - 1 ? 'Nächster Song' : 'Ergebnis anzeigen';
     el('phase-reveal').classList.remove('hidden');
+
+    // Nach der Auflösung: Nächsten Spieler/Team vorbereiten
+    if (state.mode === 'mehrspieler' && state.index < state.rounds - 1) {
+      // Nächsten Spieler für nächste Runde setzen (wird in nextRound via currentPlayerIndex erledigt)
+    }
+    if (state.mode === 'team' && state.index < state.rounds - 1) {
+      // Team wechselt automatisch in nextRound
+    }
   }
 
   function skipRound() {
@@ -207,25 +565,166 @@
   function showSummary() {
     stopTicker();
     state.active = false;
-    var max = state.rounds * 3;
-    el('summary-score').textContent = state.score + ' von ' + max + ' Punkten';
-    el('summary-detail').textContent =
-      state.rounds + ' Runden  ·  Quelle: ' +
-      state.source.charAt(0).toUpperCase() + state.source.slice(1);
+    var maxPoints = state.rounds * 3; // max 3 points pro Runde (title/artist/year)
+    // Modus-adjustierte Maximalpunkte
+    var maxForMode;
+    if (state.mode === 'solo') { maxForMode = state.rounds * 3; }
+    else if (state.mode === 'mehrspieler') { maxForMode = state.rounds * 3; }
+    else { maxForMode = state.rounds * 3; }
+
+    el('summary-score').textContent = state.score + ' von ' + maxForMode + ' Punkten';
+
+    var detail = state.rounds + ' Runden  ·  Quelle: ' + state.source.charAt(0).toUpperCase() + state.source.slice(1);
+    if (state.mode !== 'solo') {
+      detail += '  ·  Modus: ' + state.mode;
+      if (state.mode === 'mehrspieler' && state.playerCount) { detail += ' (' + state.playerCount + ' Spieler)'; }
+      if (state.mode === 'team') { detail += ' (Team-Modus)'; }
+    }
+    el('summary-detail').textContent = detail;
+
     showScreen('summary');
+  }
+
+  function renderPlaylistChecks() {
+    var container = el('playlist-checks');
+    if (!container) return;
+    var tags = getAllTags();
+    container.innerHTML = '';
+    tags.forEach(function (t) {
+      var label = document.createElement('label');
+      label.textContent = t.label;
+      var input = document.createElement('input');
+      input.type = 'checkbox';
+      input.value = t.key;
+      label.appendChild(input);
+      container.appendChild(label);
+    });
+  }
+
+  function renderNewPlaylistTags() {
+    var container = el('new-playlist-tags');
+    if (!container) return;
+    var tags = getAllTags();
+    container.innerHTML = '';
+    tags.forEach(function (t) {
+      var label = document.createElement('label');
+      label.textContent = t.label;
+      var input = document.createElement('input');
+      input.type = 'checkbox';
+      input.value = t.key;
+      label.appendChild(input);
+      container.appendChild(label);
+    });
+  }
+
+  function loadAndRenderPlaylists() {
+    renderPlaylistChecks();
+    renderNewPlaylistTags();
   }
 
   function init() {
     bindSourceOptions();
 
+    // Mode- und Playlist-Einstellungen hinzufügen
     el('btn-start').addEventListener('click', startGame);
-    el('btn-next').addEventListener('click', nextRound);
-    el('btn-skip').addEventListener('click', skipRound);
-    el('btn-abort').addEventListener('click', abortGame);
-    el('btn-again').addEventListener('click', function () { showScreen('settings'); });
+
+    // Playlist-Modus ändern filtern songs neu, wenn schon geladen
+    var playlistModeRadios = document.querySelectorAll('input[name="playlist-mode"]');
+    if (playlistModeRadios.length > 0) {
+      playlistModeRadios.forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          // Filtern wird beim nächsten Song-Neustart in startGame() übernommen
+          // Hier könnte man bei Bedarf sofort neu laden
+        });
+      });
+    }
+
+    // Neue Playlist erstellen Form
+    var newPlaylistBtn = document.getElementById('btn-new-playlist-toggle');
+    if (newPlaylistBtn) {
+      newPlaylistBtn.addEventListener('click', function () {
+        var form = document.getElementById('new-playlist-form');
+        form.classList.toggle('hidden');
+      });
+    }
+
+    // Neue Playlist absenden
+    var newPlaylistForm = document.getElementById('new-playlist-form');
+    if (newPlaylistForm) {
+      newPlaylistForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nameInput = document.getElementById('new-playlist-name');
+        var tagCheckboxes = document.querySelectorAll('#new-playlist-tags input[type="checkbox"]:checked');
+        var selectedTags = Array.from(tagCheckboxes).map(function (cb) { return cb.value; });
+
+        if (!nameInput.value.trim()) {
+          alert('Bitte einen Namen für die neue Playlist eingeben.');
+          return;
+        }
+
+        // In localStorage speichern (einfacher Ansatz)
+        var playlists = JSON.parse(localStorage.getItem('kds_playlists') || '[]');
+        playlists.push({
+          name: nameInput.value.trim(),
+          tags: selectedTags
+        });
+        localStorage.setItem('kds_playlists', JSON.stringify(playlists));
+
+        // UI aktualisieren: Tag-Checks neu laden
+        loadAndRenderPlaylists();
+
+        // Form zurücksetzen
+        form.classList.add('hidden');
+        newPlaylistForm.reset();
+      });
+    }
+
+    // Modus-Auswahl beobachten
+    var modusSelect = document.getElementById('modus');
+    if (modusSelect) {
+      modusSelect.addEventListener('change', function () {
+        var selectedValue = modusSelect.value;
+        state.mode = selectedValue;
+        // Player Count anzeigen/verstecken je nach Modus
+        var playerCountLabel = document.querySelector('label[for="player-count"]');
+        if (playerCountLabel) {
+          if (selectedValue === 'solo') {
+            playerCountLabel.textContent = 'Anzahl Spieler / Teams (Standard: 1)';
+          } else {
+            playerCountLabel.textContent = 'Anzahl Spieler / Teams';
+          }
+        }
+        // State aktualisieren
+        if (selectedValue === 'solo') {
+          state.playerCount = 1;
+          state.playerScores = null;
+          state.teamScores = null;
+        }
+      });
+    }
+
+    // Player Count ändern
+    var playerCountSelect = document.getElementById('player-count');
+    if (playerCountSelect) {
+      playerCountSelect.addEventListener('change', function () {
+        state.playerCount = parseInt(playerCountSelect.value, 10) || 1;
+      });
+    }
+
+    // Dauer-Eingabefeld beobachten (Optional: Live-Vorschau)
+    var durationInput = document.getElementById('duration-limit');
+    if (durationInput) {
+      durationInput.addEventListener('blur', function () {
+        // Dauer beim Verlassen des Feldes parsen und ggf. visual feedback geben
+        parseDurationInput(); // Wert wird verwendet, wenn Runde gestartet wird
+      });
+    }
 
     KDS.loadSongs()
-      .then(function (songs) { state.songs = songs; })
+      .then(function (songs) {
+        state.songs = songs;
+        loadAndRenderPlaylists();
+      })
       .catch(function () {
         showError('Songliste konnte nicht geladen werden (songs.json).');
       });
