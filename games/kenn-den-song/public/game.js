@@ -71,7 +71,7 @@
 
   /**
    * Gib alle verfügbaren Tags aus songs.json zurück.
-   * Format: { key: "weihnachten", label: "Weihnachtslieder" }
+   * Format: { key: "weihnachts", label: "Weihnachtslieder" }
    */
   function getAllTags() {
     if (!state.songs) return [];
@@ -87,7 +87,7 @@
             if (!tags[tag]) {
               // Label aus dem Tag ableiten (z.B. "weihnachten" -> "Weihnachtslieder")
               var labelMap = {
-                "weihnachten": "Weihnachtslieder",
+                "weihnachts": "Weihnachtslieder",
                 "deutsche": "Deutsche Lieder",
                 "80s": "80er",
                 "pop": "Pop",
