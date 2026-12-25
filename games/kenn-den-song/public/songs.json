@@ -6,7 +6,12 @@
       "duration": 213,
       "videoId": "dQw4w9WgXcQ",
       "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
-      "year": 1987
+      "year": 1987,
+      "tags": [
+        "pop",
+        "80s",
+        "camp"
+      ]
     },
     {
       "title": "Gangnam Style",
@@ -14,7 +19,12 @@
       "duration": 253,
       "videoId": "9bZkp7q19f0",
       "embedUrl": "https://www.youtube.com/embed/9bZkp7q19f0",
-      "year": 2012
+      "year": 2012,
+      "tags": [
+        "k-pop",
+        "2010s",
+        "viral"
+      ]
     },
     {
       "title": "Despacito",
@@ -22,7 +32,12 @@
       "duration": 282,
       "videoId": "kJQP7kiw5Fk",
       "embedUrl": "https://www.youtube.com/embed/kJQP7kiw5Fk",
-      "year": 2017
+      "year": 2017,
+      "tags": [
+        "latin",
+        "2010s",
+        "pop"
+      ]
     },
     {
       "title": "Shape of You",
@@ -30,7 +45,11 @@
       "duration": 264,
       "videoId": "JGwWNGJdvx8",
       "embedUrl": "https://www.youtube.com/embed/JGwWNGJdvx8",
-      "year": 2017
+      "year": 2017,
+      "tags": [
+        "pop",
+        "2010s"
+      ]
     },
     {
       "title": "Bohemian Rhapsody",
@@ -38,7 +57,12 @@
       "duration": 359,
       "videoId": "fJ9rUzIMcZQ",
       "embedUrl": "https://www.youtube.com/embed/fJ9rUzIMcZQ",
-      "year": 1969
+      "year": 1969,
+      "tags": [
+        "rock",
+        "60s-70s",
+        "classic"
+      ]
     },
     {
       "title": "Smells Like Teen Spirit",
@@ -46,7 +70,12 @@
       "duration": 301,
       "videoId": "hTWKbfoikeg",
       "embedUrl": "https://www.youtube.com/embed/hTWKbfoikeg",
-      "year": 1991
+      "year": 1991,
+      "tags": [
+        "grunge",
+        "90s",
+        "alternative"
+      ]
     },
     {
       "title": "Hello",
@@ -54,7 +83,12 @@
       "duration": 367,
       "videoId": "YQHsXMglC9A",
       "embedUrl": "https://www.youtube.com/embed/YQHsXMglC9A",
-      "year": 2015
+      "year": 2015,
+      "tags": [
+        "ballad",
+        "2010s",
+        "emotional"
+      ]
     },
     {
       "title": "Uptown Funk",
@@ -62,7 +96,12 @@
       "duration": 270,
       "videoId": "OPf0YbXqDm0",
       "embedUrl": "https://www.youtube.com/embed/OPf0YbXqDm0",
-      "year": 2011
+      "year": 2011,
+      "tags": [
+        "funk",
+        "pop",
+        "2010s"
+      ]
     },
     {
       "title": "Faded",
@@ -70,7 +109,12 @@
       "duration": 212,
       "videoId": "60ItHLz5WEA",
       "embedUrl": "https://www.youtube.com/embed/60ItHLz5WEA",
-      "year": 2016
+      "year": 2016,
+      "tags": [
+        "electronic",
+        "2010s",
+        "chill"
+      ]
     },
     {
       "title": "See You Again",
@@ -78,7 +122,13 @@
       "duration": 238,
       "videoId": "RgKAFK5djSk",
       "embedUrl": "https://www.youtube.com/embed/RgKAFK5djSk",
-      "year": 2015
+      "year": 2015,
+      "tags": [
+        "rap",
+        "hip-hop",
+        "2010s",
+        "memorial"
+      ]
     },
     {
       "title": "Billie Jean",
@@ -86,7 +136,12 @@
       "duration": 294,
       "videoId": "Zi_XLOBDo_Y",
       "embedUrl": "https://www.youtube.com/embed/Zi_XLOBDo_Y",
-      "year": 1972
+      "year": 1972,
+      "tags": [
+        "pop",
+        "80s",
+        "michael-jackson"
+      ]
     },
     {
       "title": "Blinding Lights",
@@ -94,7 +149,12 @@
       "duration": 200,
       "videoId": "4NRXx6U8ABQ",
       "embedUrl": "https://www.youtube.com/embed/4NRXx6U8ABQ",
-      "year": 2020
+      "year": 2020,
+      "tags": [
+        "synthpop",
+        "2010s",
+        "retro"
+      ]
     },
     {
       "title": "Roar",
@@ -102,7 +162,10 @@
       "duration": 229,
       "videoId": "CevxZvSJLk8",
       "embedUrl": "https://www.youtube.com/embed/CevxZvSJLk8",
-      "year": 2012
+      "year": 2012,
+      "tags": [
+        "general"
+      ]
     },
     {
       "title": "Perfect",
@@ -110,7 +173,10 @@
       "duration": 280,
       "videoId": "2Vv-BfVoq4g",
       "embedUrl": "https://www.youtube.com/embed/2Vv-BfVoq4g",
-      "year": 2018
+      "year": 2018,
+      "tags": [
+        "general"
+      ]
     },
     {
       "title": "All of Me",
@@ -118,7 +184,10 @@
       "duration": 269,
       "videoId": "450p7goxZqg",
       "embedUrl": "https://www.youtube.com/embed/450p7goxZqg",
-      "year": 2019
+      "year": 2019,
+      "tags": [
+        "general"
+      ]
     }
   ],
   "spotify": [
@@ -179,7 +248,10 @@
       "trackId": "1426293",
       "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=1426293&format=mp32",
       "embedUrl": "https://www.jamendo.com/track/1426293",
-      "year": null
+      "year": null,
+      "tags": [
+        "general"
+      ]
     },
     {
       "title": "Cat rock",
@@ -188,7 +260,10 @@
       "trackId": "1471068",
       "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=1471068&format=mp32",
       "embedUrl": "https://www.jamendo.com/track/1471068",
-      "year": null
+      "year": null,
+      "tags": [
+        "general"
+      ]
     },
     {
       "title": "All About Jazz",
@@ -197,7 +272,10 @@
       "trackId": "1348466",
       "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=1348466&format=mp32",
       "embedUrl": "https://www.jamendo.com/track/1348466",
-      "year": null
+      "year": null,
+      "tags": [
+        "general"
+      ]
     },
     {
       "title": "Electronic Lounge Chill",
@@ -206,7 +284,10 @@
       "trackId": "1609115",
       "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=1609115&format=mp32",
       "embedUrl": "https://www.jamendo.com/track/1609115",
-      "year": null
+      "year": null,
+      "tags": [
+        "general"
+      ]
     },
     {
       "title": "I want you (pop rock remix)",
@@ -215,7 +296,10 @@
       "trackId": "1015339",
       "audioUrl": "https://prod-1.storage.jamendo.com/?trackid=1015339&format=mp32",
       "embedUrl": "https://www.jamendo.com/track/1015339",
-      "year": null
+      "year": null,
+      "tags": [
+        "general"
+      ]
     }
   ]
 }
