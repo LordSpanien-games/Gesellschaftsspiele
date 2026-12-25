@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo: YouTube - Kenn den Song</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-source="youtube">
+  <main>
+    <div class="card">
+      <h1>▶️ Demo: YouTube</h1>
+      <p class="hint">
+        Testseite f&uuml;r den YouTube-Player des Spiels. Der Player ist per CSS
+        <strong>au&szlig;erhalb des Viewports</strong> positioniert &ndash; es l&auml;uft
+        nur der Ton, kein Video ist sichtbar. Die Metadaten werden
+        <strong>erst nach Songende</strong> angezeigt.
+      </p>
+
+      <div class="statusbar">
+        <span id="status">Wird geladen ...</span>
+        <span id="timer">0:00</span>
+      </div>
+
+      <button class="block" id="btn-play">Zuf&auml;lligen Song abspielen</button>
+      <button class="block secondary hidden" id="btn-stop">Stoppen (ohne Aufl&ouml;sung)</button>
+
+      <div class="meta hidden" id="reveal">
+        <div class="title" id="meta-title"></div>
+        <div class="artist" id="meta-artist"></div>
+        <div class="sub" id="meta-sub"></div>
+      </div>
+
+      <div class="demo-links">
+        <a href="kenn-den-song.html">Zum Spiel</a> &middot;
+        <a href="youtube.html">YouTube</a> &middot;
+        <a href="spotify.html">Spotify</a> &middot;
+        <a href="jamendo.html">Jamendo</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="player.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>

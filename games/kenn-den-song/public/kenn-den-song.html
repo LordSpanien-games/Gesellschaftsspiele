@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenn den Song</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <!-- Einstellungen -->
+    <div class="card" id="screen-settings">
+      <h1>🎵 Kenn den Song</h1>
+      <p class="hint">
+        Es l&auml;uft ein Song &ndash; nur Ton, kein sichtbares Video. Die Metadaten
+        (Titel &amp; Interpret) werden <strong>erst nach Songende</strong> angezeigt.
+      </p>
+
+      <h2>Spiel-Einstellungen</h2>
+
+      <label>Quelle</label>
+      <div class="source-options" id="source-options">
+        <label class="option selected">
+          <input type="radio" name="source" value="youtube" checked /> YouTube
+        </label>
+        <label class="option">
+          <input type="radio" name="source" value="spotify" /> Spotify
+        </label>
+        <label class="option">
+          <input type="radio" name="source" value="jamendo" /> Jamendo
+        </label>
+      </div>
+
+      <label for="rounds">Anzahl Runden</label>
+      <input type="number" id="rounds" value="5" min="1" max="50" />
+
+      <button class="block" id="btn-start">Runde starten</button>
+      <p class="error hidden" id="settings-error"></p>
+
+      <div class="demo-links">
+        Demo-/Test-Seiten:
+        <a href="youtube.html">YouTube</a> &middot;
+        <a href="spotify.html">Spotify</a> &middot;
+        <a href="jamendo.html">Jamendo</a>
+      </div>
+    </div>
+
+    <!-- Spiel -->
+    <div class="card hidden" id="screen-game">
+      <div class="statusbar">
+        <span id="round-info">Runde 1/5</span>
+        <span id="score-info">Punkte: 0</span>
+        <span id="timer-info">0:00</span>
+      </div>
+
+      <div id="phase-play">
+        <h2>H&ouml;r zu &ndash; ratet mit!</h2>
+        <p class="play-status" id="play-status">Der Song l&auml;uft &hellip;</p>
+
+        <label for="guess-title">Titel</label>
+        <input type="text" id="guess-title" placeholder="Welcher Song?" autocomplete="off" />
+
+        <label for="guess-artist">Interpret</label>
+        <input type="text" id="guess-artist" placeholder="Wer singt das?" autocomplete="off" />
+
+        <button class="block secondary" id="btn-skip">
+          Runde abbrechen (ohne Aufl&ouml;sung)
+        </button>
+      </div>
+
+      <div id="phase-reveal" class="hidden">
+        <h2>Song vorbei &ndash; Aufl&ouml;sung</h2>
+        <div class="meta">
+          <div class="title" id="meta-title"></div>
+          <div class="artist" id="meta-artist"></div>
+          <div class="sub" id="meta-sub"></div>
+        </div>
+        <div class="result" id="result"></div>
+        <button class="block" id="btn-next">N&auml;chster Song</button>
+        <button class="block secondary" id="btn-abort">Zu den Einstellungen</button>
+      </div>
+    </div>
+
+    <!-- Ergebnis -->
+    <div class="card hidden" id="screen-summary">
+      <h1>🏁 Ergebnis</h1>
+      <div class="meta">
+        <div class="title" id="summary-score">0 Punkte</div>
+        <div class="sub" id="summary-detail"></div>
+      </div>
+      <button class="block" id="btn-again">Neue Runde</button>
+    </div>
+  </main>
+
+  <script src="player.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
