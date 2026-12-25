@@ -204,17 +204,87 @@
     return (g.length >= 3 && a.indexOf(g) >= 0) || (a.length >= 3 && g.indexOf(a) >= 0);
   }
 
-  function evaluate(song, titleGuess, artistGuess, yearGuess) {
-    var titleOk = matches(titleGuess, song.title);
-    var artistOk = matches(artistGuess, song.artist);
-    var yearOk = String(yearGuess).trim() === String(song.year);
-    return {
-      titleOk: titleOk,
-      artistOk: artistOk,
-      yearOk: yearOk,
-      points: (titleOk ? 2 : 0) + (artistOk ? 1 : 0) + (yearOk ? 1 : 0)
-    };
-  }
+  function evaluate(song, titleGuess, artistGuess, yearGuess, targetType) {
+      targetType = targetType || 'year';
+      var year = song.year ? Number(String(song.year).trim()) : 0;
+      var guessYear = yearGuess ? Number(String(yearGuess).trim()) : 0;
+      var result = {
+        titleOk: false,
+        artistOk: false,
+        yearOk: false,
+        points: 0
+      };
+
+      // Normalize guesses
+      var gTitle = String(titleGuess || '').trim();
+      var gArtist = String(artistGuess || '').trim();
+
+      // Compute each check based on target type
+      switch (targetType) {
+        case 'title':
+          result.titleOk = matches(gTitle, song.title);
+          result.artistOk = matches(gArtist, song.artist);
+          result.yearOk = !isNaN(guessYear) && !isNaN(year) ? String(guessYear) === String(year) : false;
+          result.points = (result.titleOk ? 2 : 0) + (result.artistOk ? 1 : 0) + (result.yearOk ? 1 : 0);
+          break;
+
+        case 'artist':
+          result.titleOk = matches(gTitle, song.title);
+          result.artistOk = matches(gArtist, song.artist);
+          result.yearOk = !isNaN(guessYear) && !isNaN(year) ? String(guessYear) === String(year) : false;
+          result.points = (result.titleOk ? 2 : 0) + (result.artistOk ? 1 : 0) + (result.yearOk ? 1 : 0);
+          break;
+
+        case 'year':
+          result.titleOk = matches(gTitle, song.title);
+          result.artistOk = matches(gArtist, song.artist);
+          result.yearOk = !isNaN(guessYear) && !isNaN(year) ? String(guessYear) === String(year) : false;
+          result.points = (result.titleOk ? 2 : 0) + (result.artistOk ? 1 : 0) + (result.yearOk ? 1 : 0);
+          break;
+
+        case 'decade':
+          result.titleOk = false;
+          result.artistOk = false;
+          if (!isNaN(guessYear) && !isNaN(year)) {
+            result.yearOk = false; // not used for decade
+            result.decadeOk = Math.floor(guessYear / 10) === Math.floor(year / 10);
+            result.points = result.decadeOk ? 1 : 0;
+          } else {
+            result.points = 0;
+          }
+          break;
+
+        case 'year-plus-5':
+          result.titleOk = false;
+          result.artistOk = false;
+          if (!isNaN(guessYear) && !isNaN(year)) {
+            result.within5 = Math.abs(guessYear - year) <= 5;
+            result.points = result.within5 ? 1 : 0;
+          } else {
+            result.points = 0;
+          }
+          break;
+
+        case 'year-plus-10':
+          result.titleOk = false;
+          result.artistOk = false;
+          if (!isNaN(guessYear) && !isNaN(year)) {
+            result.within10 = Math.abs(guessYear - year) <= 10;
+            result.points = result.within10 ? 1 : 0;
+          } else {
+            result.points = 0;
+          }
+          break;
+
+        default:
+          // Backward compatible: full evaluation
+          result.titleOk = matches(gTitle, song.title);
+          result.artistOk = matches(gArtist, song.artist);
+          result.yearOk = !isNaN(guessYear) && !isNaN(year) ? String(guessYear) === String(year) : false;
+          result.points = (result.titleOk ? 2 : 0) + (result.artistOk ? 1 : 0) + (result.yearOk ? 1 : 0);
+      }
+      return result;
+    }
 
   global.KDS = {
     SOURCES: SOURCES,
