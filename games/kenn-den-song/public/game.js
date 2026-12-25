@@ -168,7 +168,7 @@
 
     var display = el('target-type-display');
     if (display) {
-      display.textContent = 'Zufallsziel: ' + (labels[targetType] || targetType);
+      display.textContent = 'Zufallsziel: ' + (labels[targetType] || 'Wähle Ziel');
     }
 
     // Hinweis am Jahres-Eingabefeld je nach Ziel
@@ -633,10 +633,21 @@
     if (playlistModeRadios.length > 0) {
       playlistModeRadios.forEach(function (radio) {
         radio.addEventListener('change', function () {
+          var mode = radio.value;
+          // Playlist-Selektion UI nur anzeigen wenn nicht "alle"
+          var checksContainer = document.getElementById('playlist-checks');
+          var newPlaylistBtn = document.getElementById('btn-new-playlist-toggle');
+          var hide = mode === 'alle';
+          if (checksContainer) checksContainer.classList.toggle('hidden', hide);
+          if (newPlaylistBtn) newPlaylistBtn.classList.toggle('hidden', hide);
           // Filtern wird beim nächsten Song-Neustart in startGame() übernommen
-          // Hier könnte man bei Bedarf sofort neu laden
         });
       });
+      // Initial: da "alle" standardmäßig gewählt ist, playlisten versteckt halten
+      var checksContainer = document.getElementById('playlist-checks');
+      var newPlaylistBtn = document.getElementById('btn-new-playlist-toggle');
+      if (checksContainer) checksContainer.classList.add('hidden');
+      if (newPlaylistBtn) newPlaylistBtn.classList.add('hidden');
     }
 
     // Neue Playlist erstellen Form
