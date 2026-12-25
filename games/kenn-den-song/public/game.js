@@ -463,7 +463,13 @@
 
     var btnNext = el('btn-next');
     if (btnNext) {
-      btnNext.addEventListener('click', nextRound);
+      btnNext.addEventListener('click', function () {
+        // Runden-Index weiterschalten, damit der naechste Song aus der Queue kommt
+        if (state.index < state.rounds - 1) {
+          state.index += 1;
+        }
+        nextRound();
+      });
     }
 
     var btnAbort = el('btn-abort');
