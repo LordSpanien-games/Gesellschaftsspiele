@@ -151,7 +151,7 @@
   }
 
   /**
-   * Zeige das aktuelle Rateziel im UI an und passe die sichtbaren Eingabefelder an.
+   * Zeige nur das Eingabefeld, das zum aktuellen Rateziel passt, und leere/deaktiviere es.
    * @param {string} targetType - eines der gültigen Typen
    */
   function updateGuessUI(targetType) {
@@ -170,6 +170,24 @@
     if (display) {
       display.textContent = 'Zufallsziel: ' + (labels[targetType] || 'Wähle Ziel');
     }
+
+    var field = (targetType === 'title') ? 'guess-title'
+      : (targetType === 'artist') ? 'guess-artist'
+      : (targetType === 'year' || targetType === 'decade' || targetType === 'year-plus-5' || targetType === 'year-plus-10') ? 'guess-year'
+      : null;
+
+    var disableAll = state.mode !== 'solo';
+    ['guess-title', 'guess-artist', 'guess-year'].forEach(function (id) {
+      var input = el(id);
+      var label = document.querySelector('label[for="' + id + '"]');
+      var show = id === field;
+      if (input) input.classList.toggle('hidden', !show);
+      if (label) label.classList.toggle('hidden', !show);
+      if (show && input) {
+        input.value = '';
+        input.disabled = disableAll;
+      }
+    });
 
     // Hinweis am Jahres-Eingabefeld je nach Ziel
     var yearInput = el('guess-year');
@@ -437,16 +455,8 @@
     // Sichtbare Eingabefelder anpassen
     updateGuessUI(state.targetType);
 
-    // Ratingsfelder leeren
-    el('guess-title').value = '';
-    el('guess-artist').value = '';
-    el('guess-year').value = '';
-
-    // Eingabefelder je nach Modus aktivieren/deaktivieren
-    var disableAll = state.mode !== 'solo';
-    el('guess-title').disabled = disableAll;
-    el('guess-artist').disabled = disableAll;
-    el('guess-year').disabled = disableAll;
+    var field = (state.targetType === "title") ? "guess-title" : (state.targetType === "artist") ? "guess-artist" : (state.targetType === "year" || state.targetType === "decade" || state.targetType === "year-plus-5" || state.targetType === "year-plus-10") ? "guess-year" : null;
+    if (field) { el(field).value = ""; el(field).disabled = state.mode !== "solo"; }
 
     // Modus-spezifisches Zurücksetzen
     if (state.mode === 'mehrspieler') {
