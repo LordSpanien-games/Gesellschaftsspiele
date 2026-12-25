@@ -15,6 +15,12 @@
     active: false,
     durationLimit: null,
 
+    // Auflösung nach Songende (30-Sekunden-Frist, dann "Auflösen" oder Auto)
+    resolveTimer: null,
+    resolveSecondsLeft: 0,
+    pendingSong: null,
+    resolveDone: false,
+
     // Neues: Modus und Multiplayer-State
     mode: 'solo',          // 'solo' | 'mehrspieler' | 'team'
     playerCount: 1,        // 1-6
@@ -44,6 +50,109 @@
       state.player.abort();
       state.player = null;
     }
+  }
+
+  /* ---- Auflösung nach Songende: 30-Sekunden-Raterunde ---- */
+
+  var RESOLVE_SECONDS = 30;
+
+  function clearResolveTimer() {
+    if (state.resolveTimer) {
+      clearInterval(state.resolveTimer);
+      state.resolveTimer = null;
+    }
+    state.resolveSecondsLeft = 0;
+  }
+
+  /**
+   * Startet die 30-Sekunden-Frist nach Songende.
+   * Während der Frist bleibt phase-play sichtbar und die Eingabefelder editierbar.
+   * Läuft die Frist ab, wird die Auflösung automatisch ausgelöst.
+   */
+  function startResolveCountdown() {
+    clearResolveTimer();
+    state.resolveSecondsLeft = RESOLVE_SECONDS;
+    el('timer-info').textContent = 'Noch ' + RESOLVE_SECONDS + ' Sekunden zum Raten!';
+    state.resolveTimer = setInterval(function () {
+      state.resolveSecondsLeft -= 1;
+      if (state.resolveSecondsLeft <= 0) {
+        clearResolveTimer();
+        resolveSong();
+        return;
+      }
+      el('timer-info').textContent = 'Noch ' + state.resolveSecondsLeft + ' Sekunden zum Raten!';
+    }, 1000);
+  }
+
+  /**
+   * Auflösung auslösen: per Klick auf "Auflösen" oder nach Ablauf der 30-Sekunden-Frist.
+   * Wertet aus, addiert Punkte und zeigt phase-reveal.
+   */
+  function resolveSong() {
+    if (state.resolveDone) return;
+    state.resolveDone = true;
+    var song = state.pendingSong;
+    state.pendingSong = null;
+    if (!song) return;
+
+    clearResolveTimer();
+
+    var verdict = evaluateRound(song);
+    addPoints(verdict.points);
+    showRoundResult(song, verdict);
+
+    // Nach der Auflösung: Nächsten Spieler/Team vorbereiten
+    if (state.mode === 'mehrspieler' && state.index < state.rounds - 1) {
+      // Nächsten Spieler für nächste Runde setzen (wird in nextRound via currentPlayerIndex erledigt)
+    }
+    if (state.mode === 'team' && state.index < state.rounds - 1) {
+      // Team wechselt automatisch in nextRound
+    }
+  }
+
+  /**
+   * Zeige das Ergebnis (phase-reveal) für einen Song an.
+   */
+  function showRoundResult(song, verdict) {
+    el('meta-title').textContent = song.title;
+    el('meta-artist').textContent = song.artist;
+    el('meta-sub').textContent =
+      'Dauer: ' + KDS.formatTime(song.duration || 0) +
+      '  ·  Jahr: ' + (song.year || '?') +
+      '  ·  Quelle: ' + state.source.charAt(0).toUpperCase() + state.source.slice(1);
+
+    var result = el('result');
+    result.innerHTML = '';
+    result.appendChild(resultLine('Titel', verdict.titleOk, el('guess-title').value, song.title));
+    result.appendChild(resultLine('Interpret', verdict.artistOk, el('guess-artist').value, song.artist));
+    result.appendChild(resultLine('Jahr', verdict.yearOk, el('guess-year').value, song.year));
+
+    // Zusätzliche Infos je nach Target-Type anzeigen
+    if (state.targetType === 'decade' && verdict.decadeOk !== undefined) {
+      var decadeLine = document.createElement('div');
+      decadeLine.textContent = 'Jahrzehnt: ' + (verdict.decadeOk ? 'treffer' : 'verfehlt');
+      result.appendChild(decadeLine);
+    }
+    if (state.targetType === 'year-plus-5' && verdict.within5 !== undefined) {
+      var within5Line = document.createElement('div');
+      within5Line.textContent = '±5 Jahre: ' + (verdict.within5 ? 'innerhalb' : 'außerhalb');
+      result.appendChild(within5Line);
+    }
+    if (state.targetType === 'year-plus-10' && verdict.within10 !== undefined) {
+      var within10Line = document.createElement('div');
+      within10Line.textContent = '±10 Jahre: ' + (verdict.within10 ? 'innerhalb' : 'außerhalb');
+      result.appendChild(within10Line);
+    }
+
+    var points = document.createElement('div');
+    points.className = 'points';
+    points.textContent = 'Punkte fuer diese Runde: ' + verdict.points;
+    result.appendChild(points);
+
+    el('score-info').textContent = 'Punkte: ' + (state.mode === 'solo' ? state.score : (state.mode === 'mehrspieler' ? (state.playerScores ? state.playerScores.reduce(function (a, b) { return a + b; }, 0) : 0) : (state.teamScores ? (state.teamScores.A || 0 + state.teamScores.B || 0) : 0)));
+
+    el('btn-next').textContent = state.index < state.rounds - 1 ? 'Nächster Song' : 'Ergebnis anzeigen';
+    el('phase-reveal').classList.remove('hidden');
   }
 
   function selectedSource() {
@@ -366,6 +475,13 @@
     if (btnAgain) {
       btnAgain.addEventListener('click', startGame);
     }
+
+    var btnResolve = el('btn-resolve');
+    if (btnResolve) {
+      btnResolve.addEventListener('click', function () {
+        resolveSong();
+      });
+    }
   }
 
   function selectedPlaylistMode() {
@@ -449,6 +565,12 @@
       return;
     }
 
+    // Frist/Countdown der vorherigen Runde zurücksetzen
+    clearResolveTimer();
+    state.pendingSong = null;
+    state.resolveDone = false;
+    el('phase-reveal').classList.add('hidden');
+
     // Zufälliges Rateziel für diese Runde ermitteln
     state.targetType = pickRandomTargetType();
 
@@ -511,59 +633,14 @@
     if (!state.active) return;
     state.active = false;
     stopTicker();
+    killPlayer();
     state.player = null;
 
-    var verdict = evaluateRound(song);
-    addPoints(verdict.points);
-
-    // Zeige Ergebnis
-    el('meta-title').textContent = song.title;
-    el('meta-artist').textContent = song.artist;
-    el('meta-sub').textContent =
-      'Dauer: ' + KDS.formatTime(song.duration || 0) +
-      '  ·  Jahr: ' + (song.year || '?') +
-      '  ·  Quelle: ' + state.source.charAt(0).toUpperCase() + state.source.slice(1);
-
-    var result = el('result');
-    result.innerHTML = '';
-    result.appendChild(resultLine('Titel', verdict.titleOk, el('guess-title').value, song.title));
-    result.appendChild(resultLine('Interpret', verdict.artistOk, el('guess-artist').value, song.artist));
-    result.appendChild(resultLine('Jahr', verdict.yearOk, el('guess-year').value, song.year));
-
-    // Zusätzliche Infos je nach Target-Type anzeigen
-    if (state.targetType === 'decade' && verdict.decadeOk !== undefined) {
-      var decadeLine = document.createElement('div');
-      decadeLine.textContent = 'Jahrzehnt: ' + (verdict.decadeOk ? 'treffer' : 'verfehlt');
-      result.appendChild(decadeLine);
-    }
-    if (state.targetType === 'year-plus-5' && verdict.within5 !== undefined) {
-      var within5Line = document.createElement('div');
-      within5Line.textContent = '±5 Jahre: ' + (verdict.within5 ? 'innerhalb' : 'außerhalb');
-      result.appendChild(within5Line);
-    }
-    if (state.targetType === 'year-plus-10' && verdict.within10 !== undefined) {
-      var within10Line = document.createElement('div');
-      within10Line.textContent = '±10 Jahre: ' + (verdict.within10 ? 'innerhalb' : 'außerhalb');
-      result.appendChild(within10Line);
-    }
-
-    var points = document.createElement('div');
-    points.className = 'points';
-    points.textContent = 'Punkte fuer diese Runde: ' + verdict.points;
-    result.appendChild(points);
-
-    el('score-info').textContent = 'Punkte: ' + (state.mode === 'solo' ? state.score : (state.mode === 'mehrspieler' ? (state.playerScores ? state.playerScores.reduce(function (a, b) { return a + b; }, 0) : 0) : (state.teamScores ? (state.teamScores.A || 0 + state.teamScores.B || 0) : 0)));
-
-    el('btn-next').textContent = state.index < state.rounds - 1 ? 'Nächster Song' : 'Ergebnis anzeigen';
-    el('phase-reveal').classList.remove('hidden');
-
-    // Nach der Auflösung: Nächsten Spieler/Team vorbereiten
-    if (state.mode === 'mehrspieler' && state.index < state.rounds - 1) {
-      // Nächsten Spieler für nächste Runde setzen (wird in nextRound via currentPlayerIndex erledigt)
-    }
-    if (state.mode === 'team' && state.index < state.rounds - 1) {
-      // Team wechselt automatisch in nextRound
-    }
+    // Nicht sofort auflösen: 30-Sekunden-Raterunde beginnen.
+    // phase-play bleibt sichtbar, Eingabefelder bleiben editierbar.
+    state.pendingSong = song;
+    state.resolveDone = false;
+    startResolveCountdown();
   }
 
   function skipRound() {
@@ -579,6 +656,9 @@
     state.active = false;
     killPlayer();
     stopTicker();
+    clearResolveTimer();
+    state.pendingSong = null;
+    state.resolveDone = false;
     showScreen('settings');
   }
 
