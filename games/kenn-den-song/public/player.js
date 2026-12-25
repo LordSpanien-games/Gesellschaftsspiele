@@ -13,7 +13,7 @@
 
   function loadSongs() {
     if (!songsPromise) {
-      songsPromise = fetch('songs.json', { cache: 'no-store' })
+      songsPromise = fetch('/kenn-den-song/songs.json', { cache: 'no-store' })
         .then(function (res) {
           if (!res.ok) throw new Error('songs.json konnte nicht geladen werden');
           return res.json();
