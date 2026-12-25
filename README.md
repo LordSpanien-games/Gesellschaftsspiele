@@ -12,6 +12,7 @@ und hat eine eigene Lobby, Regeln-Seite und Punktelogik.
 | 🎭 **Cyrano** | `/cyrano` | Schreibe zu einem Begriff eine Strophe, stimme über die besten ab und steige den Turm hoch. |
 | 🔄 **So aber anders** | `/so-aber-anders` | Erkläre einen Begriff nur durch Umschreibungen. Tabuwörter und ein Kontrolleur machen es tricky. Mit der Option **Möser Mamster** muss jedes Wort deiner Beschreibung mit demselben Buchstaben beginnen. |
 | 💬 **Das eine Wort** | `/das-eine-wort` | Ein Spieler rät, alle anderen geben je einen Hinweis. Duplikate werden gemeinsam markiert. |
+| 🎵 **Kenn den Song** | `/kenn-den-song` | Nur Ton, kein sichtbares Video – ratet Titel und Interpret. Quelle wählbar (YouTube / Spotify / Jamendo), Metadaten erst nach Songende. |
 
 ## Installation
 
