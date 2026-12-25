@@ -59,8 +59,9 @@
     return ytPromise;
   }
 
-  /* startet einen versteckten Player fuer die Quelle, onEnd() feuert beim Songende */
-  function createPlayer(source, song, onEnd) {
+  /* startet einen versteckten Player fuer die Quelle, onEnd() feuert beim Songende.
+     timeLimit (Sekunden): wenn > 0, wird der Track genau nach dieser Zeit beendet. */
+  function createPlayer(source, song, onEnd, timeLimit) {
     var host = hiddenBox();
     host.innerHTML = '';
 
@@ -84,7 +85,10 @@
 
     var duration = Number(song && song.duration) || 0;
     var buffer = END_BUFFER[source] || 15;
-    if (duration > 0) {
+    var timeLimitSec = typeof timeLimit === 'number' && timeLimit > 0 ? timeLimit : null;
+    if (timeLimitSec) {
+      guard = setTimeout(finish, timeLimitSec * 1000);
+    } else if (duration > 0) {
       guard = setTimeout(finish, (duration + buffer) * 1000);
     } else if (source === 'spotify') {
       guard = setTimeout(finish, 60 * 1000);
@@ -200,13 +204,15 @@
     return (g.length >= 3 && a.indexOf(g) >= 0) || (a.length >= 3 && g.indexOf(a) >= 0);
   }
 
-  function evaluate(song, titleGuess, artistGuess) {
+  function evaluate(song, titleGuess, artistGuess, yearGuess) {
     var titleOk = matches(titleGuess, song.title);
     var artistOk = matches(artistGuess, song.artist);
+    var yearOk = String(yearGuess).trim() === String(song.year);
     return {
       titleOk: titleOk,
       artistOk: artistOk,
-      points: (titleOk ? 2 : 0) + (artistOk ? 1 : 0)
+      yearOk: yearOk,
+      points: (titleOk ? 2 : 0) + (artistOk ? 1 : 0) + (yearOk ? 1 : 0)
     };
   }
 
