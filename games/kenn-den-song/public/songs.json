@@ -38,7 +38,10 @@
         "international",
         "pop",
         "r&b"
-      ]
+      ],
+      "videoId": "Zi_XLOBDo_Y",
+      "embedUrl": "https://www.youtube.com/embed/Zi_XLOBDo_Y",
+      "duration": 294
     },
     {
       "title": "Beat It",
@@ -340,7 +343,10 @@
         "international",
         "pop",
         "funk"
-      ]
+      ],
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/32OlwWuMpZ6b0aN2RZOeMS",
+      "duration": 269
     },
     {
       "title": "See You Again",
@@ -351,7 +357,10 @@
         "hiphop",
         "pop",
         "filmmusik"
-      ]
+      ],
+      "videoId": "RgKAFK5djSk",
+      "embedUrl": "https://www.youtube.com/embed/RgKAFK5djSk",
+      "duration": 238
     },
     {
       "title": "Cheap Thrills",
@@ -381,7 +390,10 @@
         "international",
         "pop",
         "dance"
-      ]
+      ],
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/7qiZfU4dY1lWllzX7mPBI3",
+      "duration": 233
     },
     {
       "title": "Despacito",
@@ -391,7 +403,10 @@
         "international",
         "latin",
         "pop"
-      ]
+      ],
+      "videoId": "kJQP7kiw5Fk",
+      "embedUrl": "https://www.youtube.com/embed/kJQP7kiw5Fk",
+      "duration": 282
     },
     {
       "title": "Havana",
@@ -441,7 +456,10 @@
         "international",
         "pop",
         "synthwave"
-      ]
+      ],
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b",
+      "duration": 200
     },
     {
       "title": "Watermelon Sugar",
@@ -522,7 +540,10 @@
     {
       "title": "Despacito",
       "artist": "Luis Fonsi featuring Daddy Yankee",
-      "year": 2017
+      "year": 2017,
+      "videoId": "kJQP7kiw5Fk",
+      "embedUrl": "https://www.youtube.com/embed/kJQP7kiw5Fk",
+      "duration": 282
     },
     {
       "title": "Candle in the Wind",
@@ -567,7 +588,10 @@
     {
       "title": "Perfect",
       "artist": "Ed Sheeran",
-      "year": 2017
+      "year": 2017,
+      "videoId": "2Vv-BfVoq4g",
+      "embedUrl": "https://www.youtube.com/embed/2Vv-BfVoq4g",
+      "duration": 280
     },
     {
       "title": "Closer",
@@ -582,7 +606,10 @@
     {
       "title": "Uptown Funk",
       "artist": "Mark Ronson featuring Bruno Mars",
-      "year": 2014
+      "year": 2014,
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/32OlwWuMpZ6b0aN2RZOeMS",
+      "duration": 269
     },
     {
       "title": "We Are the World",
@@ -702,7 +729,10 @@
     {
       "title": "Gangnam Style",
       "artist": "Psy",
-      "year": 2012
+      "year": 2012,
+      "videoId": "9bZkp7q19f0",
+      "embedUrl": "https://www.youtube.com/embed/9bZkp7q19f0",
+      "duration": 253
     },
     {
       "title": "Thrift Shop",
@@ -834,7 +864,10 @@
         "deutsch",
         "pop",
         "synthwave"
-      ]
+      ],
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b",
+      "duration": 200
     },
     {
       "title": "Bläulich",
@@ -1112,7 +1145,10 @@
         "deutsch",
         "pop",
         "ballad"
-      ]
+      ],
+      "videoId": "YQHsXMglC9A",
+      "embedUrl": "https://www.youtube.com/embed/YQHsXMglC9A",
+      "duration": 367
     },
     {
       "title": "Heut' ist mein Tag",
@@ -1375,7 +1411,10 @@
         "deutsch",
         "pop",
         "dance"
-      ]
+      ],
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/7qiZfU4dY1lWllzX7mPBI3",
+      "duration": 233
     },
     {
       "title": "Sie ruft",
@@ -3275,12 +3314,18 @@
     {
       "title": "Shape of You",
       "artist": "Ed Sheeran",
-      "year": 2017
+      "year": 2017,
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/7qiZfU4dY1lWllzX7mPBI3",
+      "duration": 233
     },
     {
       "title": "Despacito",
       "artist": "Luis Fonsi featuring Daddy Yankee",
-      "year": 2017
+      "year": 2017,
+      "videoId": "kJQP7kiw5Fk",
+      "embedUrl": "https://www.youtube.com/embed/kJQP7kiw5Fk",
+      "duration": 282
     },
     {
       "title": "Candle in the Wind",
@@ -3325,12 +3370,18 @@
     {
       "title": "Perfect",
       "artist": "Ed Sheeran",
-      "year": 2017
+      "year": 2017,
+      "videoId": "2Vv-BfVoq4g",
+      "embedUrl": "https://www.youtube.com/embed/2Vv-BfVoq4g",
+      "duration": 280
     },
     {
       "title": "See You Again",
       "artist": "Wiz Khalifa feat. Charlie Puth",
-      "year": 2015
+      "year": 2015,
+      "videoId": "RgKAFK5djSk",
+      "embedUrl": "https://www.youtube.com/embed/RgKAFK5djSk",
+      "duration": 238
     },
     {
       "title": "Closer",
@@ -3355,7 +3406,10 @@
     {
       "title": "Uptown Funk",
       "artist": "Mark Ronson featuring Bruno Mars",
-      "year": 2014
+      "year": 2014,
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/32OlwWuMpZ6b0aN2RZOeMS",
+      "duration": 269
     },
     {
       "title": "We Are the World",
@@ -3392,7 +3446,10 @@
     {
       "title": "Jingle Bell Rock",
       "artist": "Rick Astley",
-      "year": 1973
+      "year": 1973,
+      "videoId": "dJb7S9tW4wU",
+      "embedUrl": "https://www.youtube.com/embed/dJb7S9tW4wU",
+      "duration": 180
     },
     {
       "title": "Winter Wonderland",
@@ -3888,7 +3945,10 @@
       "tags": [
         "onehitwonder",
         "alternative rock"
-      ]
+      ],
+      "videoId": "hTWKbfoikeg",
+      "embedUrl": "https://www.youtube.com/embed/hTWKbfoikeg",
+      "duration": 301
     },
     {
       "title": "Never Gonna Give You Up",
@@ -3897,7 +3957,10 @@
       "tags": [
         "onehitwonder",
         "pop"
-      ]
+      ],
+      "videoId": "dQw4w9WgXcQ",
+      "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "duration": 213
     },
     {
       "title": "My Heart Will Go On",
@@ -3916,7 +3979,10 @@
         "onehitwonder",
         "rock",
         "classic"
-      ]
+      ],
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/2JiDi0qAXsPwhPqA2qaKGt",
+      "duration": 354
     },
     {
       "title": "Thriller",
@@ -3934,7 +4000,10 @@
       "tags": [
         "onehitwonder",
         "pop"
-      ]
+      ],
+      "videoId": "Zi_XLOBDo_Y",
+      "embedUrl": "https://www.youtube.com/embed/Zi_XLOBDo_Y",
+      "duration": 294
     },
     {
       "title": "Sweet Child O' Mine",
@@ -3943,7 +4012,10 @@
       "tags": [
         "onehitwonder",
         "hard rock"
-      ]
+      ],
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/7snQQk1zcKl8gZ92AnueZW",
+      "duration": 356
     },
     {
       "title": "Imagine",
@@ -3979,7 +4051,10 @@
       "tags": [
         "onehitwonder",
         "pop"
-      ]
+      ],
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/32OlwWuMpZ6b0aN2RZOeMS",
+      "duration": 269
     },
     {
       "title": "Despacito",
@@ -3988,7 +4063,10 @@
       "tags": [
         "onehitwonder",
         "latin"
-      ]
+      ],
+      "videoId": "kJQP7kiw5Fk",
+      "embedUrl": "https://www.youtube.com/embed/kJQP7kiw5Fk",
+      "duration": 282
     },
     {
       "title": "Shape of You",
@@ -3997,7 +4075,10 @@
       "tags": [
         "onehitwonder",
         "pop"
-      ]
+      ],
+      "videoId": null,
+      "embedUrl": "https://open.spotify.com/embed/track/7qiZfU4dY1lWllzX7mPBI3",
+      "duration": 233
     },
     {
       "title": "Macarena",
