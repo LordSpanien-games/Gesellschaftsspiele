@@ -183,41 +183,32 @@
    * Format: { key: "weihnachts", label: "Weihnachtslieder" }
    */
   function getAllTags() {
-    if (!state.songs) return [];
-    var tags = {};
-    // Durchlaufe alle Quellen
-    for (var src in state.songs) {
-      var songs = state.songs[src];
-      for (var i = 0; i < songs.length; i++) {
-        var s = songs[i];
-        if (s.tags && Array.isArray(s.tags)) {
-          for (var t = 0; t < s.tags.length; t++) {
-            var tag = s.tags[t];
-            if (!tags[tag]) {
-              // Label aus dem Tag ableiten (z.B. "weihnachten" -> "Weihnachtslieder")
-              var labelMap = {
-                "weihnachts": "Weihnachtslieder",
-                "deutsche": "Deutsche Lieder",
-                "80s": "80er",
-                "pop": "Pop",
-                "rock": "Rock",
-                "90s": "90er",
-                "kids": "Kinderlieder",
-                "party": "Party",
-              };
-              tags[tag] = labelMap[tag] || tag.replace(/^[a-z]/, function (c) { return c.toUpperCase(); });
-            }
+      if (!state.songs) return [];
+      // Nur die sieben festgelegten Kategorien zurückgeben
+      var allowed = {
+        international: "Internationale Lieder",
+        deutsch: "Deutsche Lieder",
+        klassik: "Klassik",
+        soundtrack: "Soundtrack",
+        allgemeine: "Allgemeine Lieder",
+        weihnachten: "Weihnachtslieder",
+        onehitwonder: "One-Hit-Wonder",
+      };
+      var result = [];
+      for (var k in allowed) {
+        // sicherstellen, dass key in state.songs vorhanden
+        var found = false;
+        for (var src in state.songs) {
+          for (var i = 0; i < state.songs[src].length; i++) {
+            var s = state.songs[src][i];
+            if (s.tags && s.tags.indexOf(k) >= 0) { found = true; break; }
           }
+          if (found) break;
         }
+        result.push({ key: k, label: allowed[k] });
       }
+      return result.sort(function (a, b) { return a.label.localeCompare(b.label); });
     }
-    // In Array von Objekten umwandeln
-    var result = [];
-    for (var k in tags) {
-      result.push({ key: k, label: tags[k] });
-    }
-    return result.sort(function (a, b) { return a.label.localeCompare(b.label); });
-  }
 
   /**
    * Filmiere Songs basierend auf Playlist-Modus und ausgewählten Tags.
