@@ -1,6 +1,6 @@
 /* Kenn den Song - Spiellogik (Hauptseite) */
 
-'(use strict';
+'use strict';
 
 var state = {
   songs: null,
@@ -573,9 +573,6 @@ function pickRandomTargetType() {
  * Zeige nur das Eingabefeld, das zum aktuellen Rateziel passt, und leere/deaktiviere es.
  * @param {string} targetType - eines der gültigen Typen
  */
-function updateGuessUI(targetType) {
-  /* Same as above - already defined earlier in the file */
-}
 
 
 function init() {
@@ -601,4 +598,55 @@ function init() {
   // Starte das Spiel
   init();
   
+
+/**
+ * Zeigt eine Fehlermeldung im Settings-Bereich an.
+ * @param {string} msg - Die anzuzeigende Fehlermeldung
+ */
+function showError(msg) {
+  var err = el('settings-error');
+  if (err) {
+    err.textContent = msg;
+    err.classList.remove('hidden');
+  } else {
+    console.error(msg);
+  }
+}
+
+/**
+ * Gibt den ausgewählten Source-Wert zurück (youtube|spotify|jamendo).
+ * @returns {string}
+ */
+function selectedSource() {
+  var radios = document.getElementsByName('source');
+  for (var i = 0; i < radios.length; i++) {
+    if (radios[i].checked) return radios[i].value;
+  }
+  return 'youtube';
+}
+
+/**
+ * Gibt den ausgewählten Kategorie-Wert zurück.
+ * @returns {string}
+ */
+function selectedCategory() {
+  var sel = el('category-select');
+  return sel ? sel.value : '';
+}
+
+/**
+ * Bindet Event-Listener an die Source-Radio-Buttons.
+ */
+function bindSourceOptions() {
+  var radios = document.getElementsByName('source');
+  for (var i = 0; i < radios.length; i++) {
+    radios[i].addEventListener('change', function () {
+      // Source-Änderung: falls KDS existiert und eine bindSource-Methode hat, aufrufen
+      if (typeof KDS !== 'undefined' && typeof KDS.bindSource === 'function') {
+        KDS.bindSource(selectedSource());
+      }
+    });
+  }
+}
+
 /* ---- Ende der Datei ---- */
