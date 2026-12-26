@@ -522,244 +522,6 @@
   ],
   "deutsch": [
     {
-      "title": "Heimweh",
-      "artist": "Freddy Quinn",
-      "year": 1956,
-      "tags": [
-        "deutsch",
-        "pop",
-        "traditional"
-      ]
-    },
-    {
-      "title": "Die Gitarre und das Meer",
-      "artist": "Freddy Quinn",
-      "year": 1959,
-      "tags": [
-        "deutsch",
-        "pop",
-        "traditional"
-      ]
-    },
-    {
-      "title": "Rivers of Babylon",
-      "artist": "Boney M.",
-      "year": 1978,
-      "tags": [
-        "deutsch",
-        "pop",
-        "disco"
-      ]
-    },
-    {
-      "title": "Daddy Cool",
-      "artist": "Boney M.",
-      "year": 1976,
-      "tags": [
-        "deutsch",
-        "pop",
-        "disco"
-      ]
-    },
-    {
-      "title": "Ma Baker",
-      "artist": "Boney M.",
-      "year": 1977,
-      "tags": [
-        "deutsch",
-        "pop",
-        "disco"
-      ]
-    },
-    {
-      "title": "Despacito (Remix)",
-      "artist": "Luis Fonsi feat. Daddy Yankee",
-      "year": 2017,
-      "tags": [
-        "deutsch",
-        "pop",
-        "latin"
-      ]
-    },
-    {
-      "title": "Shape of You",
-      "artist": "Ed Sheeran",
-      "year": 2017,
-      "tags": [
-        "deutsch",
-        "pop",
-        "dance"
-      ]
-    },
-    {
-      "title": "Blinding Lights",
-      "artist": "The Weeknd",
-      "year": 2020,
-      "tags": [
-        "deutsch",
-        "pop",
-        "synthwave"
-      ]
-    },
-    {
-      "title": "Hello",
-      "artist": "Adele",
-      "year": 2015,
-      "tags": [
-        "deutsch",
-        "pop",
-        "ballad"
-      ]
-    },
-    {
-      "title": "Ein Stern (der deinen Namen trägt)",
-      "artist": "DJ Ötzi & Nik P.",
-      "year": 2007,
-      "tags": [
-        "deutsch",
-        "pop",
-        "folk"
-      ]
-    },
-    {
-      "title": "Schnappi, das kleine Krokodil",
-      "artist": "Schnappi",
-      "year": 2005,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Wir ticken",
-      "artist": "Samra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop",
-        "rap"
-      ]
-    },
-    {
-      "title": "Für euch alle",
-      "artist": "Capital Bra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop",
-        "christmas"
-      ]
-    },
-    {
-      "title": "Berlin lebt",
-      "artist": "Capital Bra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop",
-        "rap"
-      ]
-    },
-    {
-      "title": "Neymar",
-      "artist": "Capital Bra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "One Night Stand",
-      "artist": "Capital Bra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Melodien",
-      "artist": "Capital Bra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Roli Glitzer Glitzer",
-      "artist": "Capital Bra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Prinzessa",
-      "artist": "Capital Bra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "DNA",
-      "artist": "Capital Bra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Wir ticken (mit Samra)",
-      "artist": "Capital Bra & Samra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Royal Rumble",
-      "artist": "Capital Bra & Samra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Tilidin",
-      "artist": "Capital Bra & Samra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Zombie",
-      "artist": "Capital Bra",
-      "year": 2020,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Nummer 1",
-      "artist": "Capital Bra",
-      "year": 2020,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
       "title": "110",
       "artist": "Capital Bra",
       "year": 2020,
@@ -769,8 +531,13 @@
       ]
     },
     {
-      "title": "Der Bratan bleibt der gleiche",
-      "artist": "Capital Bra",
+      "title": "Alles nur geklaut",
+      "artist": "Die Prinzen",
+      "year": 0
+    },
+    {
+      "title": "Angeklagt",
+      "artist": "Bonez MC",
       "year": 2020,
       "tags": [
         "deutsch",
@@ -787,8 +554,23 @@
       ]
     },
     {
-      "title": "Nicht verdient",
+      "title": "Beinhart",
+      "artist": "Torfrock",
+      "year": 0
+    },
+    {
+      "title": "Berlin lebt",
       "artist": "Capital Bra",
+      "year": 2019,
+      "tags": [
+        "deutsch",
+        "pop",
+        "rap"
+      ]
+    },
+    {
+      "title": "Big Body Benz",
+      "artist": "Bonez MC",
       "year": 2020,
       "tags": [
         "deutsch",
@@ -796,45 +578,31 @@
       ]
     },
     {
-      "title": "Frühstück in Paris",
-      "artist": "Capital Bra feat. Cro",
+      "title": "Bilder im Kopf",
+      "artist": "Sido",
+      "year": 0
+    },
+    {
+      "title": "Blaues Licht",
+      "artist": "RAF Camora feat. Bonez MC",
+      "year": 2021,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Blinding Lights",
+      "artist": "The Weeknd",
       "year": 2020,
       "tags": [
         "deutsch",
         "pop",
-        "hiphop"
+        "synthwave"
       ]
     },
     {
-      "title": "Das Album",
-      "artist": "Thomas Anders & Florian Silbereisen",
-      "year": 2016,
-      "tags": [
-        "deutsch",
-        "pop",
-        "song"
-      ]
-    },
-    {
-      "title": "Tausend Träume",
-      "artist": "Die Amigos",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Treppenhaus",
-      "artist": "Apache 207",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop"
-      ]
-    },
-    {
-      "title": "Fame",
+      "title": "Bläulich",
       "artist": "Apache 207",
       "year": 2020,
       "tags": [
@@ -852,8 +620,58 @@
       ]
     },
     {
-      "title": "Bläulich",
-      "artist": "Apache 207",
+      "title": "Bruttosozialprodukt",
+      "artist": "Geier Sturzflug",
+      "year": 0
+    },
+    {
+      "title": "Butterfly",
+      "artist": "Danyel Gérard",
+      "year": 0
+    },
+    {
+      "title": "Cindy, Oh Cindy",
+      "artist": "Margot Eskens",
+      "year": 0
+    },
+    {
+      "title": "Daddy Cool",
+      "artist": "Boney M.",
+      "year": 1976,
+      "tags": [
+        "deutsch",
+        "pop",
+        "disco"
+      ]
+    },
+    {
+      "title": "Das Album",
+      "artist": "Thomas Anders & Florian Silbereisen",
+      "year": 2016,
+      "tags": [
+        "deutsch",
+        "pop",
+        "song"
+      ]
+    },
+    {
+      "title": "Das Beste",
+      "artist": "Silbermond",
+      "year": 0
+    },
+    {
+      "title": "Das geht ab (Wir feiern die ganze Nacht)",
+      "artist": "Frauenarzt",
+      "year": 0
+    },
+    {
+      "title": "Das Lied der Schlümpfe",
+      "artist": "Vader Abraham",
+      "year": 0
+    },
+    {
+      "title": "Der Bratan bleibt der gleiche",
+      "artist": "Capital Bra",
       "year": 2020,
       "tags": [
         "deutsch",
@@ -861,21 +679,82 @@
       ]
     },
     {
-      "title": "Unterwegs",
-      "artist": "Apache 207",
-      "year": 2020,
+      "title": "Der Nippel",
+      "artist": "Mike Krüger",
+      "year": 0
+    },
+    {
+      "title": "Despacito (Remix)",
+      "artist": "Luis Fonsi feat. Daddy Yankee",
+      "year": 2017,
+      "tags": [
+        "deutsch",
+        "pop",
+        "latin"
+      ]
+    },
+    {
+      "title": "Die da!?!",
+      "artist": "Die Fantastischen Vier",
+      "year": 0
+    },
+    {
+      "title": "Die Gitarre und das Meer",
+      "artist": "Freddy Quinn",
+      "year": 1959,
+      "tags": [
+        "deutsch",
+        "pop",
+        "traditional"
+      ]
+    },
+    {
+      "title": "Die Gitarre und das Meer",
+      "artist": "Freddy Quinn",
+      "year": 0
+    },
+    {
+      "title": "DNA",
+      "artist": "Capital Bra",
+      "year": 2019,
       "tags": [
         "deutsch",
         "pop"
       ]
     },
     {
-      "title": "Sie ruft",
-      "artist": "Apache 207",
-      "year": 2020,
+      "title": "Du hast den schönsten Arsch der Welt",
+      "artist": "Alex C.",
+      "year": 0
+    },
+    {
+      "title": "Du sollst nicht weinen",
+      "artist": "Heintje",
+      "year": 0
+    },
+    {
+      "title": "Durch den Monsun",
+      "artist": "Tokio Hotel",
+      "year": 0
+    },
+    {
+      "title": "Ein Bett im Kornfeld",
+      "artist": "Jürgen Drews",
+      "year": 0
+    },
+    {
+      "title": "Ein bisschen Frieden",
+      "artist": "Nicole",
+      "year": 0
+    },
+    {
+      "title": "Ein Stern (der deinen Namen trägt)",
+      "artist": "DJ Ötzi & Nik P.",
+      "year": 2007,
       "tags": [
         "deutsch",
-        "pop"
+        "pop",
+        "folk"
       ]
     },
     {
@@ -888,13 +767,151 @@
       ]
     },
     {
-      "title": "Big Body Benz",
+      "title": "Engel",
+      "artist": "Ben & Gim",
+      "year": 0
+    },
+    {
+      "title": "Er gehört zu mir",
+      "artist": "Marianne Rosenberg",
+      "year": 0
+    },
+    {
+      "title": "Extasy",
+      "artist": "Bonez MC",
+      "year": 2021,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Fame",
+      "artist": "Apache 207",
+      "year": 2020,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Frühstück in Paris",
+      "artist": "Capital Bra feat. Cro",
+      "year": 2020,
+      "tags": [
+        "deutsch",
+        "pop",
+        "hiphop"
+      ]
+    },
+    {
+      "title": "Füchse",
+      "artist": "Beginner & Samy Deluxe",
+      "year": 0
+    },
+    {
+      "title": "Für euch alle",
+      "artist": "Capital Bra",
+      "year": 2019,
+      "tags": [
+        "deutsch",
+        "pop",
+        "christmas"
+      ]
+    },
+    {
+      "title": "Ganz Paris träumt von der Liebe",
+      "artist": "Caterina Valente & Orchester Mike Firestone",
+      "year": 0
+    },
+    {
+      "title": "Geboren um zu leben",
+      "artist": "Unheilig",
+      "year": 0
+    },
+    {
+      "title": "Goodbye My Love Goodbye",
+      "artist": "Demis Roussos",
+      "year": 0
+    },
+    {
+      "title": "Griechischer Wein",
+      "artist": "Udo Jürgens",
+      "year": 0
+    },
+    {
+      "title": "Guten Morgen, liebe Sorgen",
+      "artist": "Jürgen von der Lippe",
+      "year": 0
+    },
+    {
+      "title": "Haus am See",
+      "artist": "Peter Fox",
+      "year": 0
+    },
+    {
+      "title": "Heideröslein",
+      "artist": "Friedel Hensch und die Cyprys",
+      "year": 0
+    },
+    {
+      "title": "Heimweh",
+      "artist": "Freddy Quinn",
+      "year": 1956,
+      "tags": [
+        "deutsch",
+        "pop",
+        "traditional"
+      ]
+    },
+    {
+      "title": "Heimweh (Dort, wo die Blumen blüh’n)",
+      "artist": "Freddy",
+      "year": 0
+    },
+    {
+      "title": "Hello",
+      "artist": "Adele",
+      "year": 2015,
+      "tags": [
+        "deutsch",
+        "pop",
+        "ballad"
+      ]
+    },
+    {
+      "title": "Heut' ist mein Tag",
+      "artist": "Blümchen",
+      "year": 0
+    },
+    {
+      "title": "Hollywood",
       "artist": "Bonez MC",
       "year": 2020,
       "tags": [
         "deutsch",
         "pop"
       ]
+    },
+    {
+      "title": "Hundert Mann und ein Befehl",
+      "artist": "Freddy Quinn",
+      "year": 0
+    },
+    {
+      "title": "I love you Baby",
+      "artist": "Conny",
+      "year": 0
+    },
+    {
+      "title": "Ich bin der Martin, ne…?!",
+      "artist": "Diether Krebs & Gundula",
+      "year": 0
+    },
+    {
+      "title": "Ich bin wie du",
+      "artist": "Marianne Rosenberg",
+      "year": 0
     },
     {
       "title": "In meinem Benz",
@@ -906,12 +923,157 @@
       ]
     },
     {
-      "title": "Hollywood",
-      "artist": "Bonez MC",
+      "title": "Irgendwas bleibt",
+      "artist": "Silbermond",
+      "year": 0
+    },
+    {
+      "title": "Irgendwie, irgendwo, irgendwann",
+      "artist": "Nena",
+      "year": 0
+    },
+    {
+      "title": "Jeanny, Part I",
+      "artist": "Falco",
+      "year": 0
+    },
+    {
+      "title": "Jenseits von Eden",
+      "artist": "Nino de Angelo",
+      "year": 0
+    },
+    {
+      "title": "Jive Connie",
+      "artist": "Connie Francis",
+      "year": 0
+    },
+    {
+      "title": "Kleiner Gonzales",
+      "artist": "Rex Gildo",
+      "year": 0
+    },
+    {
+      "title": "Kreuzberger Nächte",
+      "artist": "Gebrüder Blattschuss",
+      "year": 0
+    },
+    {
+      "title": "Liebe ist alles",
+      "artist": "Rosenstolz",
+      "year": 0
+    },
+    {
+      "title": "Liebeskummer lohnt sich nicht",
+      "artist": "Siw Malmkvist",
+      "year": 0
+    },
+    {
+      "title": "Ma Baker",
+      "artist": "Boney M.",
+      "year": 1977,
+      "tags": [
+        "deutsch",
+        "pop",
+        "disco"
+      ]
+    },
+    {
+      "title": "Macho Macho",
+      "artist": "Rainhard Fendrich",
+      "year": 0
+    },
+    {
+      "title": "Marmor, Stein und Eisen bricht",
+      "artist": "Drafi Deutscher",
+      "year": 0
+    },
+    {
+      "title": "Meine Liebe zu Dir",
+      "artist": "Roy Black",
+      "year": 0
+    },
+    {
+      "title": "Melodien",
+      "artist": "Capital Bra",
+      "year": 2019,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Mit Pfefferminz Bin Ich Dein Prinz",
+      "artist": "Westernhagen (WEA)",
+      "year": 0
+    },
+    {
+      "title": "Moskau",
+      "artist": "Dschinghis Khan",
+      "year": 0
+    },
+    {
+      "title": "Neymar",
+      "artist": "Capital Bra",
+      "year": 2019,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Nicht verdient",
+      "artist": "Capital Bra",
       "year": 2020,
       "tags": [
         "deutsch",
         "pop"
+      ]
+    },
+    {
+      "title": "Nummer 1",
+      "artist": "Capital Bra",
+      "year": 2020,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Nur noch kurz die Welt retten",
+      "artist": "Tim Bendzko",
+      "year": 0
+    },
+    {
+      "title": "Ohne Dich (schlaf' ich heut Nacht nicht ein)",
+      "artist": "Münchener Freiheit",
+      "year": 0
+    },
+    {
+      "title": "One Night Stand",
+      "artist": "Capital Bra",
+      "year": 2019,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Prinzessa",
+      "artist": "Capital Bra",
+      "year": 2019,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Rivers of Babylon",
+      "artist": "Boney M.",
+      "year": 1978,
+      "tags": [
+        "deutsch",
+        "pop",
+        "disco"
       ]
     },
     {
@@ -924,8 +1086,65 @@
       ]
     },
     {
-      "title": "Angeklagt",
-      "artist": "Bonez MC",
+      "title": "Rock Me Amadeus",
+      "artist": "Falco",
+      "year": 0
+    },
+    {
+      "title": "Rocky",
+      "artist": "Frank Farian",
+      "year": 0
+    },
+    {
+      "title": "Roli Glitzer Glitzer",
+      "artist": "Capital Bra",
+      "year": 2019,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Royal Rumble",
+      "artist": "Capital Bra & Samra",
+      "year": 2019,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Santa Maria",
+      "artist": "Roland Kaiser",
+      "year": 0
+    },
+    {
+      "title": "Sascha … ein aufrechter Deutscher",
+      "artist": "Die Toten Hosen",
+      "year": 0
+    },
+    {
+      "title": "Schnappi, das kleine Krokodil",
+      "artist": "Schnappi",
+      "year": 2005,
+      "tags": [
+        "deutsch",
+        "pop"
+      ]
+    },
+    {
+      "title": "Shape of You",
+      "artist": "Ed Sheeran",
+      "year": 2017,
+      "tags": [
+        "deutsch",
+        "pop",
+        "dance"
+      ]
+    },
+    {
+      "title": "Sie ruft",
+      "artist": "Apache 207",
       "year": 2020,
       "tags": [
         "deutsch",
@@ -933,18 +1152,48 @@
       ]
     },
     {
-      "title": "Extasy",
-      "artist": "Bonez MC",
-      "year": 2021,
+      "title": "So bist Du",
+      "artist": "Peter Maffay",
+      "year": 0
+    },
+    {
+      "title": "So soll es bleiben",
+      "artist": "Ich + Ich",
+      "year": 0
+    },
+    {
+      "title": "Stadt",
+      "artist": "Cassandra Steen feat. Adel Tawil",
+      "year": 0
+    },
+    {
+      "title": "Tage wie diese",
+      "artist": "Die Toten Hosen",
+      "year": 0
+    },
+    {
+      "title": "Tausend Träume",
+      "artist": "Die Amigos",
+      "year": 2019,
       "tags": [
         "deutsch",
         "pop"
       ]
     },
     {
-      "title": "Blaues Licht",
-      "artist": "RAF Camora feat. Bonez MC",
-      "year": 2021,
+      "title": "Tausendmal Du",
+      "artist": "Münchener Freiheit",
+      "year": 0
+    },
+    {
+      "title": "Theo, wir fahr’n nach Lodz",
+      "artist": "Vicky Leandros",
+      "year": 0
+    },
+    {
+      "title": "Tilidin",
+      "artist": "Capital Bra & Samra",
+      "year": 2019,
       "tags": [
         "deutsch",
         "pop"
