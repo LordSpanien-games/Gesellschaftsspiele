@@ -438,9 +438,27 @@ function startGame() {
 
   var source = selectedSource();
   var category = selectedCategory();
-  var list = state.songs[category] || [];
-  if (!list.length) {
+  var allSongs = state.songs[category] || [];
+  if (!allSongs.length) {
     showError('Für diese Kategorie gibt es noch keine Songs.');
+    return;
+  }
+  // Nur Songs nehmen, die für die gewählte Quelle abspielbar sind
+  // (z. B. YouTube braucht videoId/embedUrl). Silent rounds vermeiden.
+  var list = allSongs.filter(function (song) {
+    if (source === 'youtube') {
+      return !!song.videoId || /youtube\.com\/embed\//.test(song.embedUrl || '');
+    }
+    if (source === 'spotify') {
+      return !!song.embedUrl && /spotify\.com/.test(song.embedUrl || '');
+    }
+    if (source === 'jamendo') {
+      return !!song.audioUrl || !!song.embedUrl;
+    }
+    return true;
+  });
+  if (!list.length) {
+    showError('Keine spielbaren Songs für diese Quelle in der Kategorie.');
     return;
   }
 
