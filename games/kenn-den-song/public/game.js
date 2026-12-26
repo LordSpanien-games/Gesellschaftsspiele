@@ -175,6 +175,7 @@ function resultLine(label, ok, guess, answer) {
 function onSongEnd(song) {
   if (!state.active) return;
   state.active = false;
+  startResolveCountdown();  // <-- Add this line to start the timer
   stopTicker();
   killPlayer();
   state.player = null;
