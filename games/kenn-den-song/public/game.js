@@ -500,6 +500,9 @@ function nextRound() {
     return;
   }
 
+  // Runde im UI aktualisieren
+  el('round-info').textContent = 'Runde ' + (state.index + 1) + '/' + state.rounds;
+
   // Alte Ergebnis-Anzeige entfernen und phase-reveal ausblenden
   el('result').innerHTML = '';
   el('phase-reveal').classList.add('hidden');
