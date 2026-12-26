@@ -448,6 +448,7 @@ function startGame() {
   state.index = 0;
   state.score = 0;
   state.resolveDone = false;
+  state.active = true;
 
   showScreen('game');
 
@@ -479,6 +480,10 @@ function nextRound() {
     showSummary();
     return;
   }
+
+  // Alte Ergebnis-Anzeige entfernen und phase-reveal ausblenden
+  el('result').innerHTML = '';
+  el('phase-reveal').classList.add('hidden');
 
   // Aktuellen Song aus Queue laden
   var song = state.queue[state.index];
@@ -516,6 +521,7 @@ function nextRound() {
   // Player-Objekt erstellen
   var playerSource = selectedSource();
   state.player = KDS.createPlayer(playerSource, song, onSongEnd, state.durationLimit);
+  state.active = true;
 }
 
 /**
