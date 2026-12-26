@@ -1080,13 +1080,13 @@
       ]
     }
   ],
-  "filmmusik": [
+  "soundtrack": [
     {
       "title": "Main Theme – Star Wars (Episode IV)",
       "artist": "John Williams",
       "year": 1977,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "sci-fi",
         "theme"
       ]
@@ -1096,7 +1096,7 @@
       "artist": "Alan Simon",
       "year": 1962,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "spy",
         "theme"
       ]
@@ -1106,7 +1106,7 @@
       "artist": "Nino Rota",
       "year": 1972,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "crime",
         "theme"
       ]
@@ -1116,7 +1116,7 @@
       "artist": "John Williams",
       "year": 2001,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "fantasy",
         "theme"
       ]
@@ -1126,7 +1126,7 @@
       "artist": "Howard Shore",
       "year": 2001,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "fantasy",
         "theme"
       ]
@@ -1136,7 +1136,7 @@
       "artist": "Don Davis",
       "year": 1999,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "cyberpunk",
         "theme"
       ]
@@ -1146,7 +1146,7 @@
       "artist": "Hans Zimmer",
       "year": 2008,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "superhero",
         "theme"
       ]
@@ -1156,7 +1156,7 @@
       "artist": "Frank Lloyd",
       "year": 1939,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "family",
         "theme"
       ]
@@ -1166,7 +1166,7 @@
       "artist": "Ramin Djawadi",
       "year": 2011,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "fantasy",
         "theme"
       ]
@@ -1176,7 +1176,7 @@
       "artist": "Kyle Dixon",
       "year": 2016,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "horror",
         "theme"
       ]
@@ -1186,7 +1186,7 @@
       "artist": "Ryan Reynolds",
       "year": 2005,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "comedy",
         "theme"
       ]
@@ -1196,7 +1196,7 @@
       "artist": "James Horner",
       "year": 2009,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "sci-fi",
         "theme"
       ]
@@ -1206,7 +1206,7 @@
       "artist": "Howard Shore",
       "year": 2003,
       "tags": [
-        "filmmusik",
+        "soundtrack",
         "fantasy",
         "theme"
       ]
