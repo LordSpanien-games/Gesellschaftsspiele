@@ -544,6 +544,14 @@ function nextRound() {
   var playerSource = selectedSource();
   state.player = KDS.createPlayer(playerSource, song, onSongEnd, state.durationLimit);
   state.active = true;
+
+  // Song-Timer starten: zählt verbrachte Sekunden während des Spiels
+  state.elapsed = 0;
+  el('timer-info').textContent = KDS.formatTime(0);
+  state.ticker = setInterval(function () {
+    state.elapsed += 1;
+    el('timer-info').textContent = KDS.formatTime(state.elapsed);
+  }, 1000);
 }
 
 /**
