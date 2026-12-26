@@ -536,8 +536,8 @@ function nextRound() {
     '  ·  Jahr: ' + (song.year || '?') +
     '  ·  Quelle: ' + state.source.charAt(0).toUpperCase() + state.source.slice(1);
 
-  // Eingabefelder setzen (falls nötig) und Rateziel fest
-  var targetType = state.targetType || pickRandomTargetType();
+  // Eingabefelder setzen (falls nötig) und Rateziel fest - jedes Mal neu zufällig
+  var targetType = pickRandomTargetType();
   updateGuessUI(targetType);
 
   // Player-Objekt erstellen
