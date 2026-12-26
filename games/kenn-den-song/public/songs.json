@@ -518,6 +518,241 @@
         "hiphop",
         "pop"
       ]
+    },
+    {
+      "title": "Despacito",
+      "artist": "Luis Fonsi featuring Daddy Yankee",
+      "year": 2017
+    },
+    {
+      "title": "Candle in the Wind",
+      "artist": "Elton John",
+      "year": 1997
+    },
+    {
+      "title": "光点 (Spotlight)",
+      "artist": "Xiao Zhan",
+      "year": 2020
+    },
+    {
+      "title": "Work",
+      "artist": "Rihanna feat. Drake",
+      "year": 2016
+    },
+    {
+      "title": "In the Summertime",
+      "artist": "Mungo Jerry",
+      "year": 1970
+    },
+    {
+      "title": "Petit Papa Noël",
+      "artist": "Tino Rossi",
+      "year": 1946
+    },
+    {
+      "title": "Rock Around the Clock",
+      "artist": "Bill Haley & His Comets",
+      "year": 1954
+    },
+    {
+      "title": "Nel blu dipinto di blu (Volare)",
+      "artist": "Domenico Modugno",
+      "year": 1958
+    },
+    {
+      "title": "Something Just like This",
+      "artist": "The Chainsmokers and Coldplay",
+      "year": 2017
+    },
+    {
+      "title": "Perfect",
+      "artist": "Ed Sheeran",
+      "year": 2017
+    },
+    {
+      "title": "Closer",
+      "artist": "The Chainsmokers featuring Halsey",
+      "year": 2016
+    },
+    {
+      "title": "It's Now or Never",
+      "artist": "Elvis Presley",
+      "year": 1960
+    },
+    {
+      "title": "Uptown Funk",
+      "artist": "Mark Ronson featuring Bruno Mars",
+      "year": 2014
+    },
+    {
+      "title": "We Are the World",
+      "artist": "USA for Africa",
+      "year": 1985
+    },
+    {
+      "title": "Thinking Out Loud",
+      "artist": "Ed Sheeran",
+      "year": 2014
+    },
+    {
+      "title": "Havana",
+      "artist": "Camila Cabello featuring Young Thug",
+      "year": 2017
+    },
+    {
+      "title": "If I Didn't Care",
+      "artist": "The Ink Spots",
+      "year": 1939
+    },
+    {
+      "title": "Old Town Road",
+      "artist": "Lil Nas X",
+      "year": 2018
+    },
+    {
+      "title": "Yes Sir, I Can Boogie",
+      "artist": "Baccara",
+      "year": 1977
+    },
+    {
+      "title": "Love Story",
+      "artist": "Taylor Swift",
+      "year": 2008
+    },
+    {
+      "title": "Needed Me",
+      "artist": "Rihanna",
+      "year": 2016
+    },
+    {
+      "title": "Señorita",
+      "artist": "Shawn Mendes and Camila Cabello",
+      "year": 2019
+    },
+    {
+      "title": "Believer",
+      "artist": "Imagine Dragons",
+      "year": 2017
+    },
+    {
+      "title": "Love on the Brain",
+      "artist": "Rihanna",
+      "year": 2016
+    },
+    {
+      "title": "You're the One That I Want",
+      "artist": "John Travolta und Olivia Newton-John",
+      "year": 1978
+    },
+    {
+      "title": "Lambada",
+      "artist": "Kaoma",
+      "year": 1989
+    },
+    {
+      "title": "I Gotta Feeling",
+      "artist": "The Black Eyed Peas",
+      "year": 2009
+    },
+    {
+      "title": "(Everything I Do) I Do It for You",
+      "artist": "Bryan Adams",
+      "year": 1991
+    },
+    {
+      "title": "TiK ToK",
+      "artist": "Kesha",
+      "year": 2009
+    },
+    {
+      "title": "Wind of Change",
+      "artist": "Scorpions",
+      "year": 1991
+    },
+    {
+      "title": "Blurred Lines",
+      "artist": "Robin Thicke feat. T.I. and Pharrell",
+      "year": 2013
+    },
+    {
+      "title": "Moves like Jagger",
+      "artist": "Maroon 5 feat. Christina Aguilera",
+      "year": 2011
+    },
+    {
+      "title": "Bei Mir Bist Du Schön",
+      "artist": "The Andrews Sisters",
+      "year": 1937
+    },
+    {
+      "title": "I Will Survive",
+      "artist": "Gloria Gaynor",
+      "year": 1978
+    },
+    {
+      "title": "Party Rock Anthem",
+      "artist": "LMFAO feat. Lauren Bennett und GoonRock",
+      "year": 2011
+    },
+    {
+      "title": "Sugar",
+      "artist": "Maroon 5",
+      "year": 2015
+    },
+    {
+      "title": "Gangnam Style",
+      "artist": "Psy",
+      "year": 2012
+    },
+    {
+      "title": "Thrift Shop",
+      "artist": "Macklemore und Ryan Lewis feat. Wanz",
+      "year": 2012
+    },
+    {
+      "title": "Sunflower",
+      "artist": "Post Malone and Swae Lee",
+      "year": 2018
+    },
+    {
+      "title": "7 Rings",
+      "artist": "Ariana Grande",
+      "year": 2019
+    },
+    {
+      "title": "Dark Horse",
+      "artist": "Katy Perry featuring Juicy J",
+      "year": 2013
+    },
+    {
+      "title": "Lean On",
+      "artist": "Major Lazer & DJ Snake featuring MØ",
+      "year": 2015
+    },
+    {
+      "title": "Sukiyaki",
+      "artist": "Kyu Sakamoto",
+      "year": 1963
+    },
+    {
+      "title": "Da Da Da",
+      "artist": "Trio",
+      "year": 1981
+    },
+    {
+      "title": "Gotye featuring Kimbra",
+      "artist": "Somebody That I Used to Know",
+      "year": 2011
+    },
+    {
+      "title": "Sweet Mother",
+      "artist": "Prince Nico Mbarga",
+      "year": 1976
+    },
+    {
+      "title": "Love the Way You Lie",
+      "artist": "Eminem feat. Rihanna",
+      "year": 2010
     }
   ],
   "deutsch": [
@@ -1327,6 +1562,421 @@
         "klassik",
         "piano"
       ]
+    },
+    {
+      "title": "Symphony",
+      "artist": "Beethoven",
+      "year": 0
+    },
+    {
+      "title": "1812",
+      "artist": "Tchaikovsky",
+      "year": 0
+    },
+    {
+      "title": "Eine",
+      "artist": "Mozart",
+      "year": 0
+    },
+    {
+      "title": "Toccata",
+      "artist": "Bach",
+      "year": 0
+    },
+    {
+      "title": "William",
+      "artist": "Rossini",
+      "year": 0
+    },
+    {
+      "title": "Canon",
+      "artist": "Pachelbel",
+      "year": 0
+    },
+    {
+      "title": "Blue",
+      "artist": "Strauss",
+      "year": 0
+    },
+    {
+      "title": "Carmina",
+      "artist": "Orff",
+      "year": 0
+    },
+    {
+      "title": "R",
+      "artist": "Strauss,",
+      "year": 0
+    },
+    {
+      "title": "Orpheus",
+      "artist": "Offenbach",
+      "year": 0
+    },
+    {
+      "title": "Messiah:",
+      "artist": "Handel",
+      "year": 0
+    },
+    {
+      "title": "Carmen:",
+      "artist": "Bizet",
+      "year": 0
+    },
+    {
+      "title": "Gayane:",
+      "artist": "Khachaturian",
+      "year": 0
+    },
+    {
+      "title": "Pomp",
+      "artist": "Elgar",
+      "year": 0
+    },
+    {
+      "title": "Peer",
+      "artist": "Grieg",
+      "year": 0
+    },
+    {
+      "title": "La",
+      "artist": "Ponchielli",
+      "year": 0
+    },
+    {
+      "title": "Hungarian",
+      "artist": "Liszt",
+      "year": 0
+    },
+    {
+      "title": "Midsummer",
+      "artist": "Mendelssohn",
+      "year": 0
+    },
+    {
+      "title": "Tale",
+      "artist": "Rimsky-Korsakov",
+      "year": 0
+    },
+    {
+      "title": "Rhapsody",
+      "artist": "Gershwin",
+      "year": 0
+    },
+    {
+      "title": "Moonlight",
+      "artist": "Beethoven",
+      "year": 0
+    },
+    {
+      "title": "Bolero",
+      "artist": "Ravel",
+      "year": 0
+    },
+    {
+      "title": "Nutcracker:",
+      "artist": "Tchaikovsky",
+      "year": 0
+    },
+    {
+      "title": "Over",
+      "artist": "Rosas",
+      "year": 0
+    },
+    {
+      "title": "Air",
+      "artist": "Bach",
+      "year": 0
+    },
+    {
+      "title": "Magic",
+      "artist": "Mozart",
+      "year": 0
+    },
+    {
+      "title": "Für",
+      "artist": "Beethoven",
+      "year": 0
+    },
+    {
+      "title": "Entry",
+      "artist": "Fucik",
+      "year": 0
+    },
+    {
+      "title": "Lakmé:",
+      "artist": "Delibes",
+      "year": 0
+    },
+    {
+      "title": "Sorcerer's",
+      "artist": "Dukas",
+      "year": 0
+    },
+    {
+      "title": "Rodeo:",
+      "artist": "Copland",
+      "year": 0
+    },
+    {
+      "title": "Die",
+      "artist": "Wagner",
+      "year": 0
+    },
+    {
+      "title": "Cantata",
+      "artist": "Bach",
+      "year": 0
+    },
+    {
+      "title": "Suite",
+      "artist": "Debussy",
+      "year": 0
+    },
+    {
+      "title": "Funeral",
+      "artist": "Chopin",
+      "year": 0
+    },
+    {
+      "title": "Piano",
+      "artist": "Mozart",
+      "year": 0
+    },
+    {
+      "title": "Night",
+      "artist": "Mussorgsky",
+      "year": 0
+    },
+    {
+      "title": "Minuet",
+      "artist": "Boccherini",
+      "year": 0
+    },
+    {
+      "title": "Marriage",
+      "artist": "Mozart",
+      "year": 0
+    },
+    {
+      "title": "Stars",
+      "artist": "Sousa",
+      "year": 0
+    },
+    {
+      "title": "Lohengrin:",
+      "artist": "Wagner",
+      "year": 0
+    },
+    {
+      "title": "Four",
+      "artist": "Vivaldi",
+      "year": 0
+    },
+    {
+      "title": "Minuet",
+      "artist": "Beethoven",
+      "year": 0
+    },
+    {
+      "title": "Adagio",
+      "artist": "Barber",
+      "year": 0
+    },
+    {
+      "title": "Imperial",
+      "artist": "Williams",
+      "year": 0
+    },
+    {
+      "title": "Bugler's",
+      "artist": "Arnaud",
+      "year": 0
+    },
+    {
+      "title": "Cello",
+      "artist": "Bach",
+      "year": 0
+    },
+    {
+      "title": "Barber",
+      "artist": "Rossini",
+      "year": 0
+    },
+    {
+      "title": "Rondeau",
+      "artist": "Mouret",
+      "year": 0
+    },
+    {
+      "title": "Lullaby",
+      "artist": "Brahms",
+      "year": 0
+    },
+    {
+      "title": "Minuet",
+      "artist": "Bach",
+      "year": 0
+    },
+    {
+      "title": "Rhapsody",
+      "artist": "Rachmaninov",
+      "year": 0
+    },
+    {
+      "title": "Fanfare",
+      "artist": "Copland",
+      "year": 0
+    },
+    {
+      "title": "Piano",
+      "artist": "Tchaikovsky",
+      "year": 0
+    },
+    {
+      "title": "Thieving",
+      "artist": "Rossini",
+      "year": 0
+    },
+    {
+      "title": "Hungarian",
+      "artist": "Brahms",
+      "year": 0
+    },
+    {
+      "title": "Solomon:",
+      "artist": "Handel",
+      "year": 0
+    },
+    {
+      "title": "Brandenburg",
+      "artist": "Bach",
+      "year": 0
+    },
+    {
+      "title": "Peter",
+      "artist": "Prokofiev",
+      "year": 0
+    },
+    {
+      "title": "Romeo",
+      "artist": "Tchaikovsky",
+      "year": 0
+    },
+    {
+      "title": "Rigoletto:",
+      "artist": "Verdi",
+      "year": 0
+    },
+    {
+      "title": "Palladio",
+      "artist": "Jenkins",
+      "year": 0
+    },
+    {
+      "title": "Carnival",
+      "artist": "Saint-Saëns",
+      "year": 0
+    },
+    {
+      "title": "Piano",
+      "artist": "Grieg",
+      "year": 0
+    },
+    {
+      "title": "Requiem:",
+      "artist": "Mozart",
+      "year": 0
+    },
+    {
+      "title": "Light",
+      "artist": "Suppé",
+      "year": 0
+    },
+    {
+      "title": "Bourrée",
+      "artist": "Bach",
+      "year": 0
+    },
+    {
+      "title": "Skater's",
+      "artist": "Waldteufel",
+      "year": 0
+    },
+    {
+      "title": "Swan",
+      "artist": "Tchaikovsky",
+      "year": 0
+    },
+    {
+      "title": "Symphony",
+      "artist": "Mozart",
+      "year": 0
+    },
+    {
+      "title": "Planets:",
+      "artist": "Holst",
+      "year": 0
+    },
+    {
+      "title": "Washington",
+      "artist": "Sousa",
+      "year": 0
+    },
+    {
+      "title": "Il",
+      "artist": "Verdi",
+      "year": 0
+    },
+    {
+      "title": "Tritsch-Tratsch",
+      "artist": "Strauss",
+      "year": 0
+    },
+    {
+      "title": "Water",
+      "artist": "Handel",
+      "year": 0
+    },
+    {
+      "title": "Romeo",
+      "artist": "Prokofiev",
+      "year": 0
+    },
+    {
+      "title": "Sylvia:",
+      "artist": "Delibes",
+      "year": 0
+    },
+    {
+      "title": "Colonel",
+      "artist": "Ricketts",
+      "year": 0
+    },
+    {
+      "title": "Liebestraum",
+      "artist": "Liszt",
+      "year": 0
+    },
+    {
+      "title": "Turandot:",
+      "artist": "Puccini",
+      "year": 0
+    },
+    {
+      "title": "Requiem:",
+      "artist": "Verdi",
+      "year": 0
+    },
+    {
+      "title": "Symphony",
+      "artist": "Dvorák",
+      "year": 0
+    },
+    {
+      "title": "Sr.",
+      "artist": "Strauss",
+      "year": 0
     }
   ],
   "soundtrack": [
@@ -1459,6 +2109,441 @@
         "fantasy",
         "theme"
       ]
+    },
+    {
+      "title": "Shaft",
+      "artist": "ISAAC HAYES",
+      "year": 0
+    },
+    {
+      "title": "Moon River",
+      "artist": "HENRY MANCINI & AUDREY HEPBURN",
+      "year": 0
+    },
+    {
+      "title": "Once Upon A Time In The West",
+      "artist": "ENNIO MORRICONE",
+      "year": 0
+    },
+    {
+      "title": "Born Slippy",
+      "artist": "UNDERWORLD",
+      "year": 0
+    },
+    {
+      "title": "The Good, The Bad And The Ugly",
+      "artist": "ENNIO MORRICONE",
+      "year": 0
+    },
+    {
+      "title": "Mrs. Robinson",
+      "artist": "SIMON & GARFUNKEL",
+      "year": 0
+    },
+    {
+      "title": "Knockin‘ On Heaven‘ s Door",
+      "artist": "BOB DYLAN",
+      "year": 0
+    },
+    {
+      "title": "Goldfinger",
+      "artist": "SHIRLEY BASSEY",
+      "year": 0
+    },
+    {
+      "title": "Lose Yourself",
+      "artist": "EMINEM",
+      "year": 0
+    },
+    {
+      "title": "You Never Can Tell",
+      "artist": "CHUCK BERRY",
+      "year": 0
+    },
+    {
+      "title": "Purple Rain",
+      "artist": "PRINCE",
+      "year": 0
+    },
+    {
+      "title": "Twin Peaks",
+      "artist": "ANGELO BADALAMENTI",
+      "year": 0
+    },
+    {
+      "title": "Across 110th Street",
+      "artist": "BOBBY WOMACK",
+      "year": 0
+    },
+    {
+      "title": "Misirlou",
+      "artist": "DICK DALE",
+      "year": 0
+    },
+    {
+      "title": "James Bond",
+      "artist": "JOHN BARRY",
+      "year": 0
+    },
+    {
+      "title": "Ghostbusters",
+      "artist": "RAY PARKER JR.",
+      "year": 0
+    },
+    {
+      "title": "Somewhere Over The Rainbow",
+      "artist": "JUDY GARLAND",
+      "year": 0
+    },
+    {
+      "title": "Everybody‘ s Talkin‘",
+      "artist": "HARRY NILSSON",
+      "year": 0
+    },
+    {
+      "title": "Streets Of Philadelphia",
+      "artist": "BRUCE SPRINGSTEEN",
+      "year": 0
+    },
+    {
+      "title": "In The Death Car",
+      "artist": "GORAN BREGOVIC & IGGY POP",
+      "year": 0
+    },
+    {
+      "title": "Heroes/Helden",
+      "artist": "DAVID BOWIE",
+      "year": 0
+    },
+    {
+      "title": "Godfather Main Title",
+      "artist": "NINO ROTA",
+      "year": 0
+    },
+    {
+      "title": "Eye Of The Tiger",
+      "artist": "SURVIVOR",
+      "year": 0
+    },
+    {
+      "title": "Bang Bang",
+      "artist": "NANCY SINATRA",
+      "year": 0
+    },
+    {
+      "title": "Live And Let Die",
+      "artist": "PAUL MCCARTNEY & WINGS",
+      "year": 0
+    },
+    {
+      "title": "A Hard Day’s Night",
+      "artist": "THE BEATLES",
+      "year": 0
+    },
+    {
+      "title": "Born To Be Wild",
+      "artist": "STEPPENWOLF",
+      "year": 0
+    },
+    {
+      "title": "Save Me",
+      "artist": "AIMEE MANN",
+      "year": 0
+    },
+    {
+      "title": "Stayin‘ Alive",
+      "artist": "BEE GEES",
+      "year": 0
+    },
+    {
+      "title": "The Time Of My Life",
+      "artist": "BILL MEDLEY & JENNIFER WARNES",
+      "year": 0
+    },
+    {
+      "title": "Raindrops Keep Fallin’ On My Head",
+      "artist": "B.J.THOMAS",
+      "year": 0
+    },
+    {
+      "title": "From Her To Eternity",
+      "artist": "NICK CAVE",
+      "year": 0
+    },
+    {
+      "title": "Girl, You’ll Be A Woman Soon",
+      "artist": "URGE OVERKILL",
+      "year": 0
+    },
+    {
+      "title": "Always Look On The Bright Side Of Life",
+      "artist": "MONTY PYTHON",
+      "year": 0
+    },
+    {
+      "title": "Cat People",
+      "artist": "DAVID BOWIE",
+      "year": 0
+    },
+    {
+      "title": "Comptine d’ Un Autre Ete",
+      "artist": "YANN TIERSEN",
+      "year": 0
+    },
+    {
+      "title": "Merry Christmas Mr. Lawrence",
+      "artist": "RYUICHI SAKAMOTO",
+      "year": 0
+    },
+    {
+      "title": "Lust For Life",
+      "artist": "IGGY POP",
+      "year": 0
+    },
+    {
+      "title": "The Pink Panther",
+      "artist": "HENRY MANCINI",
+      "year": 0
+    },
+    {
+      "title": "Assault On Precinct 13",
+      "artist": "JOHN CARPENTER",
+      "year": 0
+    },
+    {
+      "title": "As Time Goes By",
+      "artist": "DOOLEY WILSON",
+      "year": 0
+    },
+    {
+      "title": "Solo Sunny",
+      "artist": "GÜNTHER FISCHER feat. REGINE DOBBERSCHÜTZ",
+      "year": 0
+    },
+    {
+      "title": "Chocolate Salty Balls",
+      "artist": "ISAAC HAYES",
+      "year": 0
+    },
+    {
+      "title": "Nightcall",
+      "artist": "KAVINSKY",
+      "year": 0
+    },
+    {
+      "title": "Deborah’s Theme / Once Upon A Time In America",
+      "artist": "ENNIO MORRICONE",
+      "year": 0
+    },
+    {
+      "title": "Where Is My Mind",
+      "artist": "PIXIES",
+      "year": 0
+    },
+    {
+      "title": "Don’t You",
+      "artist": "SIMPLE MINDS",
+      "year": 0
+    },
+    {
+      "title": "Time Warp",
+      "artist": "JONATHAN ADAMS",
+      "year": 0
+    },
+    {
+      "title": "Sweet Transvestite",
+      "artist": "TIM CURRY",
+      "year": 0
+    },
+    {
+      "title": "Godfather Love Theme",
+      "artist": "NINO ROTA",
+      "year": 0
+    },
+    {
+      "title": "Calling You",
+      "artist": "JEVETTA STEELE",
+      "year": 0
+    },
+    {
+      "title": "A Clockwork Orange/The Thieving Magpie",
+      "artist": "WALTER CARLOS",
+      "year": 0
+    },
+    {
+      "title": "After Dark",
+      "artist": "TITO & TARANTULA",
+      "year": 0
+    },
+    {
+      "title": "Wandrin' Star",
+      "artist": "LEE MARVIN",
+      "year": 0
+    },
+    {
+      "title": "Everybody’s Gotta Learn Sometimes",
+      "artist": "BECK",
+      "year": 0
+    },
+    {
+      "title": "State Of Love And Trust",
+      "artist": "PEARL JAM",
+      "year": 0
+    },
+    {
+      "title": "The Harder They Come",
+      "artist": "JIMMY CLIFF",
+      "year": 0
+    },
+    {
+      "title": "In Heaven",
+      "artist": "DAVID LYNCH",
+      "year": 0
+    },
+    {
+      "title": "Windmills Of My Mind",
+      "artist": "NOEL HARRISON",
+      "year": 0
+    },
+    {
+      "title": "Just Like Honey",
+      "artist": "THE JESUS & MARY CHAIN",
+      "year": 0
+    },
+    {
+      "title": "Harry Lime",
+      "artist": "ANTON KARAS",
+      "year": 0
+    },
+    {
+      "title": "Suicide Is Painless",
+      "artist": "JOHN MANDEL",
+      "year": 0
+    },
+    {
+      "title": "Fight The Power",
+      "artist": "PUBLIC ENEMY",
+      "year": 0
+    },
+    {
+      "title": "Man With A Harmonica / Once Upon A Time In The West",
+      "artist": "ENNIO MORRICONE",
+      "year": 0
+    },
+    {
+      "title": "When Doves Cry",
+      "artist": "PRINCE",
+      "year": 0
+    },
+    {
+      "title": "Night Fever",
+      "artist": "BEE GEES",
+      "year": 0
+    },
+    {
+      "title": "Miss Misery",
+      "artist": "ELLIOTT SMITH",
+      "year": 0
+    },
+    {
+      "title": "Far From Any Road / True Detective Intro",
+      "artist": "THE HANDSOME FAMILY",
+      "year": 0
+    },
+    {
+      "title": "Falling Slowly",
+      "artist": "GLEN HANSARD & MARKETA IRGLOVA",
+      "year": 0
+    },
+    {
+      "title": "GoldenEye",
+      "artist": "TINA TURNER",
+      "year": 0
+    },
+    {
+      "title": "Superfly",
+      "artist": "CURTIS MAYFIELD",
+      "year": 0
+    },
+    {
+      "title": "Lullaby",
+      "artist": "KRZYSZTOF KOMEDA feat. MIA FARROW",
+      "year": 0
+    },
+    {
+      "title": "I Will Always Love You",
+      "artist": "WHITNEY HOUSTON",
+      "year": 0
+    },
+    {
+      "title": "Singing In The Rain",
+      "artist": "GENE KELLY",
+      "year": 0
+    },
+    {
+      "title": "The End",
+      "artist": "THE DOORS",
+      "year": 0
+    },
+    {
+      "title": "Ave Satini",
+      "artist": "JERRY GOLDSMITH",
+      "year": 0
+    },
+    {
+      "title": "Batman",
+      "artist": "NEAL HEFTI",
+      "year": 0
+    },
+    {
+      "title": "Pet Sematary",
+      "artist": "THE RAMONES",
+      "year": 0
+    },
+    {
+      "title": "Just Dropped In",
+      "artist": "KENNY ROGERS & THE FIRST EDITION",
+      "year": 0
+    },
+    {
+      "title": "To Know My Name",
+      "artist": "CHRIS CORNELL",
+      "year": 0
+    },
+    {
+      "title": "Repo Man",
+      "artist": "IGGY POP",
+      "year": 0
+    },
+    {
+      "title": "I Put A Spell On You",
+      "artist": "SCREAMING JAY HAWKINS",
+      "year": 0
+    },
+    {
+      "title": "The Imperial March",
+      "artist": "JOHN WILLIAMS",
+      "year": 0
+    },
+    {
+      "title": "French Disco",
+      "artist": "BEATSTEAKS vs. DIRK VON LOWTZOW",
+      "year": 0
+    },
+    {
+      "title": "Sugar Man",
+      "artist": "RODRIGUEZ",
+      "year": 0
+    },
+    {
+      "title": "La Mamma Morta",
+      "artist": "MARIA CALLAS",
+      "year": 0
+    },
+    {
+      "title": "Nevermind",
+      "artist": "LEONARD COHEN",
+      "year": 0
     }
   ],
   "allgemeine": [
@@ -2181,128 +3266,608 @@
         "allgemeine",
         "popular"
       ]
-    }
-  ],
-  "weihnachten": [
-    {
-      "title": "Für euch alle",
-      "artist": "Capital Bra",
-      "year": 2019,
-      "tags": [
-        "deutsch",
-        "pop",
-        "christmas"
-      ]
-    },
-    {
-      "title": "Jingle Bells",
-      "artist": "Traditional",
-      "year": 1857,
-      "tags": [
-        "weihnachten",
-        "carol"
-      ]
     },
     {
       "title": "White Christmas",
-      "artist": "Irving Berlin",
-      "year": 1942,
-      "tags": [
-        "weihnachten",
-        "pop",
-        "ballad"
-      ]
+      "artist": "Bing Crosby",
+      "year": 1942
     },
     {
-      "title": "Silent Night",
-      "artist": "Traditional",
-      "year": 1818,
-      "tags": [
-        "weihnachten",
-        "carol"
-      ]
+      "title": "Shape of You",
+      "artist": "Ed Sheeran",
+      "year": 2017
     },
     {
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "year": 1990,
-      "tags": [
-        "weihnachten",
-        "pop",
-        "ballad"
-      ]
+      "title": "Despacito",
+      "artist": "Luis Fonsi featuring Daddy Yankee",
+      "year": 2017
     },
     {
-      "title": "Jingle Bell Rock",
-      "artist": "Rick Astley",
-      "year": 1973,
-      "tags": [
-        "weihnachten",
-        "pop"
-      ]
+      "title": "Candle in the Wind",
+      "artist": "Elton John",
+      "year": 1997
     },
     {
-      "title": "Let It Snow!",
-      "artist": "Traditional",
-      "year": 1956,
-      "tags": [
-        "weihnachten",
-        "pop"
-      ]
+      "title": "光点 (Spotlight)",
+      "artist": "Xiao Zhan",
+      "year": 2020
     },
     {
-      "title": "Winter Wonderland",
-      "artist": "Cole Porter",
-      "year": 1935,
-      "tags": [
-        "weihnachten",
-        "carol"
-      ]
+      "title": "Work",
+      "artist": "Rihanna feat. Drake",
+      "year": 2016
     },
     {
-      "title": "Rudolph the Red-Nosed Reindeer",
-      "artist": "Gene Autry",
-      "year": 1949,
-      "tags": [
-        "weihnachten",
-        "children"
-      ]
+      "title": "In the Summertime",
+      "artist": "Mungo Jerry",
+      "year": 1970
     },
     {
-      "title": "O Holy Night",
-      "artist": "Traditional",
-      "year": 1842,
-      "tags": [
-        "weihnachten",
-        "religious"
-      ]
+      "title": "Petit Papa Noël",
+      "artist": "Tino Rossi",
+      "year": 1946
     },
     {
-      "title": "Hallelujah",
-      "artist": "Leonard Cohen",
-      "year": 1974,
-      "tags": [
-        "weihnachten",
-        "ballad"
-      ]
+      "title": "Rock Around the Clock",
+      "artist": "Bill Haley & His Comets",
+      "year": 1954
     },
     {
-      "title": "Joy to the World",
-      "artist": "Charles Wesley",
-      "year": 1741,
-      "tags": [
-        "weihnachten",
-        "carol"
-      ]
+      "title": "Nel blu dipinto di blu (Volare)",
+      "artist": "Domenico Modugno",
+      "year": 1958
+    },
+    {
+      "title": "Something Just like This",
+      "artist": "The Chainsmokers and Coldplay",
+      "year": 2017
+    },
+    {
+      "title": "Perfect",
+      "artist": "Ed Sheeran",
+      "year": 2017
+    },
+    {
+      "title": "See You Again",
+      "artist": "Wiz Khalifa feat. Charlie Puth",
+      "year": 2015
+    },
+    {
+      "title": "Closer",
+      "artist": "The Chainsmokers featuring Halsey",
+      "year": 2016
+    },
+    {
+      "title": "Rolling in the Deep",
+      "artist": "Adele",
+      "year": 2011
+    },
+    {
+      "title": "I Will Always Love You",
+      "artist": "Whitney Houston",
+      "year": 1992
+    },
+    {
+      "title": "It's Now or Never",
+      "artist": "Elvis Presley",
+      "year": 1960
+    },
+    {
+      "title": "Uptown Funk",
+      "artist": "Mark Ronson featuring Bruno Mars",
+      "year": 2014
     },
     {
       "title": "We Are the World",
       "artist": "USA for Africa",
-      "year": 1985,
-      "tags": [
-        "weihnachten",
-        "philanthropy"
-      ]
+      "year": 1985
+    },
+    {
+      "title": "Bad Guy",
+      "artist": "Billie Eilish",
+      "year": 2019
+    }
+  ],
+  "weihnachten": [
+    {
+      "title": "Jingle Bells",
+      "artist": "Traditional",
+      "year": 1857
+    },
+    {
+      "title": "White Christmas",
+      "artist": "Irving Berlin",
+      "year": 1942
+    },
+    {
+      "title": "Silent Night",
+      "artist": "Traditional",
+      "year": 1818
+    },
+    {
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "year": 1990
+    },
+    {
+      "title": "Jingle Bell Rock",
+      "artist": "Rick Astley",
+      "year": 1973
+    },
+    {
+      "title": "Winter Wonderland",
+      "artist": "Cole Porter",
+      "year": 1935
+    },
+    {
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "artist": "Gene Autry",
+      "year": 1949
+    },
+    {
+      "title": "O Holy Night",
+      "artist": "Traditional",
+      "year": 1842
+    },
+    {
+      "title": "Hallelujah",
+      "artist": "Leonard Cohen",
+      "year": 1974
+    },
+    {
+      "title": "Joy to the World",
+      "artist": "Charles Wesley",
+      "year": 1741
+    },
+    {
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "year": 0
+    },
+    {
+      "title": "White Christmas",
+      "artist": "Bing Crosby",
+      "year": 0
+    },
+    {
+      "title": "Driving Home for Christmas",
+      "artist": "Chris Rea",
+      "year": 0
+    },
+    {
+      "title": "Happy Xmas (War Is Over)",
+      "artist": "John Lennon & Yoko Ono",
+      "year": 0
+    },
+    {
+      "title": "Have Yourself a Merry Little Christmas",
+      "artist": "Frank Sinatra",
+      "year": 0
+    },
+    {
+      "title": "The Christmas Song",
+      "artist": "Nat King Cole",
+      "year": 0
+    },
+    {
+      "title": "Do They Know It's Christmas?",
+      "artist": "Band Aid",
+      "year": 0
+    },
+    {
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "year": 0
+    },
+    {
+      "title": "Thank God It's Christmas",
+      "artist": "Queen",
+      "year": 0
+    },
+    {
+      "title": "Christmas Time",
+      "artist": "Bryan Adams",
+      "year": 0
+    },
+    {
+      "title": "Rockin' Around the Christmas Tree",
+      "artist": "Brenda Lee",
+      "year": 0
+    },
+    {
+      "title": "Merry Xmas Everybody",
+      "artist": "Slade",
+      "year": 0
+    },
+    {
+      "title": "In der Weihnachtsbäckerei",
+      "artist": "Rolf Zuckowski",
+      "year": 0
+    },
+    {
+      "title": "Stille Nacht, heilige Nacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Fairytale of New York",
+      "artist": "The Pogues feat. Kirsty MacColl",
+      "year": 0
+    },
+    {
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "year": 0
+    },
+    {
+      "title": "Santa Baby",
+      "artist": "Eartha Kitt",
+      "year": 0
+    },
+    {
+      "title": "Wonderful Dream (Holidays Are Coming)",
+      "artist": "Melanie Thornton",
+      "year": 0
+    },
+    {
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams",
+      "year": 0
+    },
+    {
+      "title": "Silent Night",
+      "artist": "Bing Crosby",
+      "year": 1935
+    },
+    {
+      "title": "A bärige Weihnacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Advent, Advent, ein Lichtlein brennt",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Advent, Advent, ein Lichtlein brennt[7]",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Am Weihnachtsbaum die Lichter brennen[4][7]",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Auf einmal (Weihnachtsschlager)[13]",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Backen für den Weihnachtsmann",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Bald kommt die Weihnacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Bald nun ist Weihnachtszeit[7]",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Besonders, wenn Weihnachten ist",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Dann ist wieder Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Das Gefühl der Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Das Lichtermeer auf dem Weihnachtsmarkt",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Das Weihnachts-ABC",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Das Wunder der Weihnacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Denn es ist Weihnacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Denn es ist Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Der verlassene Tannenbaum",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Der Weihnachtsmann hat lange blonde Haare",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Der Weihnachtsmann kommt heute in die Stadt",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Der Weihnachtsmann sah aus wie Papa",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Dir schenk ich mein Herz zur Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Drei Wünsche vom Glück – Weihnachtslied",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Du bist mein Weihnachtsstern",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Du lieber Weihnachtsmann",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Eine Weihnachtsparty",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Ein Engel in der Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Eine Muh, eine Mäh (Der Weihnachtsmann kommt/Wenn der Weihnachtsbaum uns lacht)",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Ein Stern zur Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Ein Weihnachtslied aus fernen Kindertagen",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Endlich Weihnacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Endlich Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Es ist Weihnachtstag",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Es blüht eine Rose zur Weihnachtszeit (Christrosenlied)",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Es ist Weihnacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Es ist Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Frohe Weihnacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Frohe Weihnacht mein Engel",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Fröhliche, fröhliche Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Fröhliche Weihnacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Fröhliche Weihnacht (Macht Euch bereit)",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Fröhliche Weihnacht überall[4]",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Guten Abend, schön Abend, es weihnachtet schon",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Heut ist Tanz unterm Weihnachtsbaum",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Ich denk an Weihnachten",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Ich fuhr Weihnachten nach Hause",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Ich glaube noch immer an den Weihnachtsmann",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Im Weihnachtsland",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "In der Weihnachtsbäckerei",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "In uns’rer Stadt ist Weihnachtsmarkt",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "It’s Christmas",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Jedes Jahr, wenn Weihnachten ist",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Kleine Kinder, große Kinder (Das Adventskalenderlied)",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Komm in meine Weihnachtsträume",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Letztes Jahr an Weihnachten\n(Last Christmas)",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Lieber guter Weihnachtsmann",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Lied vom Weihnachtsmann",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Manchmal denk’ ich, es gibt keine Weihnacht",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Merry Christmas allerseits",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Merry Christmas, mein Schatz",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Merry Xmas",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Morgen kommt der Weihnachtsmann",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Nichts ist so schön wie Weihnachten",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "O du fröhliche[11][4]",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "O du schöne Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "O selicha Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "O Tannenbaum",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "O Tannenbaum, du trägst ein’ grünen Zweig",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Schenk mir dein Herz zum Weihnachtsfest",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "Schneeflöckchen, Weißröckchen",
+      "artist": "Traditional",
+      "year": 0
+    },
+    {
+      "title": "So viel Heimlichkeit in der Weihnachtszeit",
+      "artist": "Traditional",
+      "year": 0
     }
   ],
   "onehitwonder": [
@@ -2433,6 +3998,436 @@
         "onehitwonder",
         "pop"
       ]
+    },
+    {
+      "title": "Macarena",
+      "artist": "Los del Rio",
+      "year": 1996
+    },
+    {
+      "title": "Black Betty",
+      "artist": "Ram Jam",
+      "year": 1977
+    },
+    {
+      "title": "Mambo No. 5",
+      "artist": "Lou Bega",
+      "year": 1999
+    },
+    {
+      "title": "OMC",
+      "artist": "How Bizarre",
+      "year": 1996
+    },
+    {
+      "title": "Ich liebe dich",
+      "artist": "Clowns &amp; Helden",
+      "year": 1986
+    },
+    {
+      "title": "Reality",
+      "artist": "Richard Sanderson",
+      "year": 1980
+    },
+    {
+      "title": "Somebody That I Used To Know",
+      "artist": "Gotye",
+      "year": 2011
+    },
+    {
+      "title": "Teenage Dirtbag",
+      "artist": "Wheatus",
+      "year": 2000
+    },
+    {
+      "title": "Two Times",
+      "artist": "Ann Lee",
+      "year": 1998
+    },
+    {
+      "title": "San Francisco",
+      "artist": "Scott McKenzie",
+      "year": 1967
+    },
+    {
+      "title": "Let Me Go Lover",
+      "artist": "Joan Weber",
+      "year": 1955
+    },
+    {
+      "title": "Blue Suede Shoes",
+      "artist": "Carl Perkins",
+      "year": 1956
+    },
+    {
+      "title": "Hey! Baby",
+      "artist": "Bruce Channel",
+      "year": 1962
+    },
+    {
+      "title": "In-A-Gadda-Da-Vida",
+      "artist": "Iron Butterfly",
+      "year": 1968
+    },
+    {
+      "title": "Fire",
+      "artist": "The Crazy World Of Arthur Brown",
+      "year": 1968
+    },
+    {
+      "title": "Spirit In The Sky",
+      "artist": "Norman Greenbaum",
+      "year": 1969
+    },
+    {
+      "title": "Streets of London",
+      "artist": "Ralph McTell",
+      "year": 1969
+    },
+    {
+      "title": "Venus",
+      "artist": "Shocking Blue",
+      "year": 1969
+    },
+    {
+      "title": "In The Year 2525",
+      "artist": "Zager and Evans",
+      "year": 1969
+    },
+    {
+      "title": "In The Summertime",
+      "artist": "Mungo Jerry",
+      "year": 1970
+    },
+    {
+      "title": "Mr. Big Stuff",
+      "artist": "Jean Knight",
+      "year": 1971
+    },
+    {
+      "title": "Me And Mrs. Jones",
+      "artist": "Billy Paul",
+      "year": 1972
+    },
+    {
+      "title": "Rock And Roll (Part 2)",
+      "artist": "Gary Glitter",
+      "year": 1972
+    },
+    {
+      "title": "Hooked On A Feeling",
+      "artist": "Blue Swede",
+      "year": 1974
+    },
+    {
+      "title": "Kung Fu Fighting",
+      "artist": "Carl Douglas",
+      "year": 1974
+    },
+    {
+      "title": "Seasons In The Sun",
+      "artist": "Terry Jacks",
+      "year": 1974
+    },
+    {
+      "title": "Love Hurts",
+      "artist": "Nazareth",
+      "year": 1975
+    },
+    {
+      "title": "The Hustle",
+      "artist": "Van McCoy",
+      "year": 1975
+    },
+    {
+      "title": "Don&#8217;t Leave Me This Way",
+      "artist": "Thelma Houston",
+      "year": 1976
+    },
+    {
+      "title": "Play That Funky Music",
+      "artist": "Wild Cherry",
+      "year": 1976
+    },
+    {
+      "title": "You Light Up My Life",
+      "artist": "Debby Boone",
+      "year": 1977
+    },
+    {
+      "title": "Got To Be Real",
+      "artist": "Cheryl Lynn",
+      "year": 1978
+    },
+    {
+      "title": "Dancing In The City",
+      "artist": "Marshall Hain",
+      "year": 1978
+    },
+    {
+      "title": "Born To Be Alive",
+      "artist": "Patrick Hernandez",
+      "year": 1978
+    },
+    {
+      "title": "Lovemachine (Part 1)",
+      "artist": "Supermax",
+      "year": 1978
+    },
+    {
+      "title": "Ring My Bell",
+      "artist": "Anita Ward",
+      "year": 1979
+    },
+    {
+      "title": "Cars",
+      "artist": "Gary Numan",
+      "year": 1979
+    },
+    {
+      "title": "Pop Muzik",
+      "artist": "M",
+      "year": 1979
+    },
+    {
+      "title": "Rapper&#8217;s Delight",
+      "artist": "Sugarhill Gang",
+      "year": 1979
+    },
+    {
+      "title": "Video Killed The Radio Star",
+      "artist": "The Buggles",
+      "year": 1979
+    },
+    {
+      "title": "Money",
+      "artist": "The Flying Lizards",
+      "year": 1979
+    },
+    {
+      "title": "My Sharona",
+      "artist": "The Knack",
+      "year": 1979
+    },
+    {
+      "title": "Funkytown",
+      "artist": "Lipps, Inc.",
+      "year": 1980
+    },
+    {
+      "title": "Turning Japanese",
+      "artist": "The Vapors",
+      "year": 1980
+    },
+    {
+      "title": "Come On Eileen",
+      "artist": "Dexys Midnight Runners",
+      "year": 1982
+    },
+    {
+      "title": "Words",
+      "artist": "F.R. David",
+      "year": 1982
+    },
+    {
+      "title": "Die Sennerin vom Königsee",
+      "artist": "Kiz",
+      "year": 1982
+    },
+    {
+      "title": "Pass the Dutchie",
+      "artist": "Musical Youth",
+      "year": 1982
+    },
+    {
+      "title": "It&#8217;s Raining Men",
+      "artist": "The Weather Girls",
+      "year": 1982
+    },
+    {
+      "title": "Genius of Love",
+      "artist": "Tom Tom Club",
+      "year": 1982
+    },
+    {
+      "title": "Mickey",
+      "artist": "Toni Basil",
+      "year": 1982
+    },
+    {
+      "title": "(Feels Like) Heaven",
+      "artist": "Fiction Factory",
+      "year": 1983
+    },
+    {
+      "title": "Too Shy",
+      "artist": "Kajagoogoo",
+      "year": 1983
+    },
+    {
+      "title": "The Safety Dance",
+      "artist": "Men Without Hats",
+      "year": 1983
+    },
+    {
+      "title": "Maniac",
+      "artist": "Michael Sembello",
+      "year": 1983
+    },
+    {
+      "title": "Puttin&#8216; On The Ritz",
+      "artist": "Taco",
+      "year": 1983
+    },
+    {
+      "title": "You Spin Me Round",
+      "artist": "Dead or Alive",
+      "year": 1984
+    },
+    {
+      "title": "I Melt With You",
+      "artist": "Modern English",
+      "year": 1984
+    },
+    {
+      "title": "One Night in Bangkok",
+      "artist": "Murray Head",
+      "year": 1984
+    },
+    {
+      "title": "Live Is Life",
+      "artist": "Opus",
+      "year": 1984
+    },
+    {
+      "title": "Somebody&#8217;s Watching Me",
+      "artist": "Rockwell",
+      "year": 1984
+    },
+    {
+      "title": "We&#8217;re Not Gonna Take It",
+      "artist": "Twisted Sister",
+      "year": 1984
+    },
+    {
+      "title": "Relax",
+      "artist": "Frankie Goes to Hollywood",
+      "year": 1985
+    },
+    {
+      "title": "What I Am",
+      "artist": "Edie Brickell &amp; New Bohemians",
+      "year": 1986
+    },
+    {
+      "title": "Voyage, Voyage",
+      "artist": "Desireless",
+      "year": 1987
+    },
+    {
+      "title": "You&#8217;re The Voice",
+      "artist": "John Farnham",
+      "year": 1987
+    },
+    {
+      "title": "Pump Up The Volume",
+      "artist": "M/A/R/R/S",
+      "year": 1987
+    },
+    {
+      "title": "Don&#8217;t Worry, Be Happy",
+      "artist": "Bobby McFerrin",
+      "year": 1988
+    },
+    {
+      "title": "Black Velvet",
+      "artist": "Alannah Myles",
+      "year": 1989
+    },
+    {
+      "title": "Lambada",
+      "artist": "Kaoma",
+      "year": 1989
+    },
+    {
+      "title": "I&#8217;m Gonna Be (500 Miles)",
+      "artist": "The Proclaimers",
+      "year": 1989
+    },
+    {
+      "title": "Bust a Move",
+      "artist": "Young MC",
+      "year": 1989
+    },
+    {
+      "title": "Groove Is in the Heart",
+      "artist": "Deee-Lite",
+      "year": 1990
+    },
+    {
+      "title": "I Touch Myself",
+      "artist": "Divinyls",
+      "year": 1990
+    },
+    {
+      "title": "Unbelievable",
+      "artist": "EMF",
+      "year": 1990
+    },
+    {
+      "title": "The One And Only",
+      "artist": "Chesney Hawkes",
+      "year": 1991
+    },
+    {
+      "title": "Summer Dreamin‘",
+      "artist": "Kate Yanai",
+      "year": 1991
+    },
+    {
+      "title": "I&#8217;m Too Sexy",
+      "artist": "Right Said Fred",
+      "year": 1991
+    },
+    {
+      "title": "You",
+      "artist": "Ten Sharp",
+      "year": 1991
+    },
+    {
+      "title": "Jump Around",
+      "artist": "House of Pain",
+      "year": 1992
+    },
+    {
+      "title": "To Be With You",
+      "artist": "Mr. Big",
+      "year": 1992
+    },
+    {
+      "title": "Baby Got Back",
+      "artist": "Sir Mix-A-Lot",
+      "year": 1992
+    },
+    {
+      "title": "What&#8217;s Up?",
+      "artist": "4 Non Blondes",
+      "year": 1993
+    },
+    {
+      "title": "No Rain",
+      "artist": "Blind Melon",
+      "year": 1993
+    },
+    {
+      "title": "Mmm Mmm Mmm Mmm",
+      "artist": "Crash Test Dummies",
+      "year": 1993
+    },
+    {
+      "title": "Runaway Train",
+      "artist": "Soul Asylum",
+      "year": 1993
     }
   ]
 }
