@@ -18,15 +18,22 @@
 
       <h2>Spiel-Einstellungen</h2>
 
+      <label for="category-select">Kategorie</label>
+      <select id="category-select">
+        <option value="international" selected>Internationale Lieder</option>
+        <option value="deutsch">Deutsche Lieder</option>
+        <option value="klassik">Klassik</option>
+        <option value="soundtrack">Soundtrack</option>
+        <option value="allgemeine">Allgemeine Lieder</option>
+        <option value="weihnachten">Weihnachtslieder</option>
+        <option value="onehitwonder">One-Hit-Wonder</option>
+      </select>
+
       <label for="source">Quelle</label>
       <div class="source-options" id="source-options">
-        <label class="option selected"><input type="radio" name="source" value="international" checked /> Internationale Lieder</label>
-        <label class="option"><input type="radio" name="source" value="deutsch" /> Deutsche Lieder</label>
-        <label class="option"><input type="radio" name="source" value="klassik" /> Klassik</label>
-        <label class="option"><input type="radio" name="source" value="soundtrack" /> Soundtrack</label>
-        <label class="option"><input type="radio" name="source" value="allgemeine" /> Allgemeine Lieder</label>
-        <label class="option"><input type="radio" name="source" value="weihnachten" /> Weihnachtslieder</label>
-        <label class="option"><input type="radio" name="source" value="onehitwonder" /> One-Hit-Wonder</label>
+        <label class="option selected"><input type="radio" name="source" value="youtube" checked /> YouTube</label>
+        <label class="option"><input type="radio" name="source" value="spotify" /> Spotify</label>
+        <label class="option"><input type="radio" name="source" value="jamendo" /> Jamendo</label>
       </div>
 
       <label for="rounds">Anzahl Runden</label>

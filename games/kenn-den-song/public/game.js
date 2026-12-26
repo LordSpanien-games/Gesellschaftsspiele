@@ -158,7 +158,12 @@
   function selectedSource() {
     var checked = document.querySelector('input[name="source"]:checked');
     return checked ? checked.value : 'youtube';
-  }
+}
+
+function selectedCategory() {
+    var el = document.getElementById('category-select');
+    return el ? el.value : '';
+}
 
   function showError(message) {
     var box = el('settings-error');
@@ -500,9 +505,10 @@
     }
 
     var source = selectedSource();
-    var list = state.songs[source] || [];
+    var category = selectedCategory();
+    var list = state.songs[category] || [];
     if (!list.length) {
-      showError('Fuer diese Quelle gibt es noch keine Songs.');
+      showError('Fuer diese Kategorie gibt es noch keine Songs.');
       return;
     }
 
@@ -632,12 +638,6 @@
     stopTicker();
     killPlayer();
     state.player = null;
-
-    // Nicht sofort auflösen: 30-Sekunden-Raterunde beginnen.
-    // phase-play bleibt sichtbar, Eingabefelder bleiben editierbar.
-    state.pendingSong = song;
-    state.resolveDone = false;
-    startResolveCountdown();
   }
 
   function skipRound() {
