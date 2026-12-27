@@ -3424,553 +3424,1918 @@
   ],
   "weihnachten": [
     {
-      "title": "Jingle Bells",
-      "artist": "Traditional",
-      "year": 1857,
-      "videoId": "-aQw3DoGuqs",
-      "embedUrl": "https://www.youtube.com/embed/-aQw3DoGuqs"
-    },
-    {
-      "title": "White Christmas",
-      "artist": "Irving Berlin",
-      "year": 1942,
-      "videoId": "d69vjlOw3Nw",
-      "embedUrl": "https://www.youtube.com/embed/d69vjlOw3Nw"
-    },
-    {
-      "title": "Silent Night",
-      "artist": "Traditional",
-      "year": 1818,
-      "videoId": "-iZGh91-v7Y",
-      "embedUrl": "https://www.youtube.com/embed/-iZGh91-v7Y"
-    },
-    {
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "year": 1990,
-      "videoId": "yXQViqx6GMY",
-      "embedUrl": "https://www.youtube.com/embed/yXQViqx6GMY"
-    },
-    {
-      "title": "Jingle Bell Rock",
-      "artist": "Rick Astley",
-      "year": 1973,
-      "videoId": "ZnDmmiiFSUU",
-      "embedUrl": "https://www.youtube.com/embed/ZnDmmiiFSUU",
-      "duration": 180
-    },
-    {
-      "title": "Winter Wonderland",
-      "artist": "Cole Porter",
-      "year": 1935,
-      "videoId": "oIKt5p3UmXg",
-      "embedUrl": "https://www.youtube.com/embed/oIKt5p3UmXg"
-    },
-    {
-      "title": "Rudolph the Red-Nosed Reindeer",
-      "artist": "Gene Autry",
-      "year": 1949,
-      "videoId": "17vAzrb_8vM",
-      "embedUrl": "https://www.youtube.com/embed/17vAzrb_8vM"
-    },
-    {
-      "title": "O Holy Night",
-      "artist": "Traditional",
-      "year": 1842,
-      "videoId": "HgNDgy618lU",
-      "embedUrl": "https://www.youtube.com/embed/HgNDgy618lU"
-    },
-    {
-      "title": "Hallelujah",
-      "artist": "Leonard Cohen",
-      "year": 1974,
-      "videoId": "LRP8d7hhpoQ",
-      "embedUrl": "https://www.youtube.com/embed/LRP8d7hhpoQ"
-    },
-    {
-      "title": "Joy to the World",
-      "artist": "Charles Wesley",
-      "year": 1741,
-      "videoId": "jgAZVgfUxcg",
-      "embedUrl": "https://www.youtube.com/embed/jgAZVgfUxcg"
-    },
-    {
       "title": "Last Christmas",
       "artist": "Wham!",
-      "year": 0,
       "videoId": "E8gmARGvPlI",
       "embedUrl": "https://www.youtube.com/embed/E8gmARGvPlI"
     },
     {
-      "title": "White Christmas",
-      "artist": "Bing Crosby",
-      "year": 0,
-      "videoId": "d69vjlOw3Nw",
-      "embedUrl": "https://www.youtube.com/embed/d69vjlOw3Nw"
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "videoId": "EM2Fnp_qnE8",
+      "embedUrl": "https://www.youtube.com/embed/EM2Fnp_qnE8"
     },
     {
-      "title": "Driving Home for Christmas",
-      "artist": "Chris Rea",
-      "year": 0,
-      "videoId": "uSjq7x67kzM",
-      "embedUrl": "https://www.youtube.com/embed/uSjq7x67kzM"
+      "title": "Merry Christmas Everyone (Snow is Falling)",
+      "artist": "Shakin' Stevens",
+      "videoId": "N-PyWfVkjZc",
+      "embedUrl": "https://www.youtube.com/embed/N-PyWfVkjZc"
     },
     {
-      "title": "Happy Xmas (War Is Over)",
-      "artist": "John Lennon & Yoko Ono",
-      "year": 0,
-      "videoId": "yN4Uu0OlmTg",
-      "embedUrl": "https://www.youtube.com/embed/yN4Uu0OlmTg"
+      "title": "All I Want For Christmas Is You",
+      "artist": "Mariah Carey",
+      "videoId": "yXQViqx6GMY",
+      "embedUrl": "https://www.youtube.com/embed/yXQViqx6GMY"
     },
     {
-      "title": "Have Yourself a Merry Little Christmas",
-      "artist": "Frank Sinatra",
-      "year": 0,
-      "videoId": "l3l83C-we-k",
-      "embedUrl": "https://www.youtube.com/embed/l3l83C-we-k"
+      "title": "Hallelujah",
+      "artist": "Pentatonix",
+      "videoId": "LRP8d7hhpoQ",
+      "embedUrl": "https://www.youtube.com/embed/LRP8d7hhpoQ"
     },
     {
-      "title": "The Christmas Song",
-      "artist": "Nat King Cole",
-      "year": 0,
-      "videoId": "wKhRnZZ0cJI",
-      "embedUrl": "https://www.youtube.com/embed/wKhRnZZ0cJI"
+      "title": "Carol of the Bells",
+      "artist": "John Williams",
+      "videoId": "RGqVS6ONO4Y",
+      "embedUrl": "https://www.youtube.com/embed/RGqVS6ONO4Y"
     },
     {
-      "title": "Do They Know It's Christmas?",
-      "artist": "Band Aid",
-      "year": 0,
-      "videoId": "XsCbFpn7fDo",
-      "embedUrl": "https://www.youtube.com/embed/XsCbFpn7fDo"
+      "title": "My Only Wish (This Year)",
+      "artist": "Britney Spears",
+      "videoId": "_MzumcY3lpk",
+      "embedUrl": "https://www.youtube.com/embed/_MzumcY3lpk"
+    },
+    {
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "videoId": "vf4ZXBzbAio",
+      "embedUrl": "https://www.youtube.com/embed/vf4ZXBzbAio"
     },
     {
       "title": "Feliz Navidad",
       "artist": "José Feliciano",
-      "year": 0,
-      "videoId": "4eY3SfWYI4I",
-      "embedUrl": "https://www.youtube.com/embed/4eY3SfWYI4I"
+      "videoId": "N8NcQzMQN_U",
+      "embedUrl": "https://www.youtube.com/embed/N8NcQzMQN_U"
     },
     {
-      "title": "Thank God It's Christmas",
-      "artist": "Queen",
-      "year": 0
+      "title": "Mary's Boy Child",
+      "artist": "Boney M.",
+      "videoId": "cmm1gt_2SkQ",
+      "embedUrl": "https://www.youtube.com/embed/cmm1gt_2SkQ"
     },
     {
-      "title": "Christmas Time",
-      "artist": "Bryan Adams",
-      "year": 0
+      "title": "Merry Christmas, Happy Holidays",
+      "artist": "*NSYNC",
+      "videoId": "wKj92352UAE",
+      "embedUrl": "https://www.youtube.com/embed/wKj92352UAE"
     },
     {
-      "title": "Rockin' Around the Christmas Tree",
-      "artist": "Brenda Lee",
-      "year": 0,
-      "videoId": "TFsZy9t-qDc",
-      "embedUrl": "https://www.youtube.com/embed/TFsZy9t-qDc"
-    },
-    {
-      "title": "Merry Xmas Everybody",
-      "artist": "Slade",
-      "year": 0,
-      "videoId": "PTslBTBl1X8",
-      "embedUrl": "https://www.youtube.com/embed/PTslBTBl1X8"
-    },
-    {
-      "title": "In der Weihnachtsbäckerei",
-      "artist": "Rolf Zuckowski",
-      "year": 0
-    },
-    {
-      "title": "Stille Nacht, heilige Nacht",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Fairytale of New York",
-      "artist": "The Pogues feat. Kirsty MacColl",
-      "year": 0
+      "title": "Driving Home For Christmas",
+      "artist": "Joy Denalane x Rea Garvey x Esther Graf",
+      "videoId": "f2luNg1m4vU",
+      "embedUrl": "https://www.youtube.com/embed/f2luNg1m4vU"
     },
     {
       "title": "Let It Snow! Let It Snow! Let It Snow!",
-      "artist": "Dean Martin",
-      "year": 0,
-      "videoId": "Rnil5LyK_B0",
-      "embedUrl": "https://www.youtube.com/embed/Rnil5LyK_B0"
+      "artist": "Frank Sinatra",
+      "videoId": "sE3uRRFVsmc",
+      "embedUrl": "https://www.youtube.com/embed/sE3uRRFVsmc"
     },
     {
-      "title": "Santa Baby",
-      "artist": "Eartha Kitt",
-      "year": 0,
-      "videoId": "y1R4t5xfvO4",
-      "embedUrl": "https://www.youtube.com/embed/y1R4t5xfvO4"
+      "title": "I'll Be Home",
+      "artist": "Meghan Trainor",
+      "videoId": "2P8RU_dHyi4",
+      "embedUrl": "https://www.youtube.com/embed/2P8RU_dHyi4"
     },
     {
-      "title": "Wonderful Dream (Holidays Are Coming)",
-      "artist": "Melanie Thornton",
-      "year": 0
+      "title": "One More Sleep",
+      "artist": "Leona Lewis",
+      "videoId": "j-_1-uJ6Ml4",
+      "embedUrl": "https://www.youtube.com/embed/j-_1-uJ6Ml4"
+    },
+    {
+      "title": "Shake Up Christmas",
+      "artist": "Train",
+      "videoId": "J-8VCL4uSUc",
+      "embedUrl": "https://www.youtube.com/embed/J-8VCL4uSUc"
     },
     {
       "title": "It's the Most Wonderful Time of the Year",
       "artist": "Andy Williams",
-      "year": 0,
+      "videoId": "AN_R4pR1hck",
+      "embedUrl": "https://www.youtube.com/embed/AN_R4pR1hck"
+    },
+    {
+      "title": "Here Comes Santa Claus (Right Down Santa Claus Lane) (1947 Version)",
+      "artist": "",
+      "videoId": "U6kRYKvWF1E",
+      "embedUrl": "https://www.youtube.com/embed/U6kRYKvWF1E"
+    },
+    {
+      "title": "Happy Xmas (War Is Over)",
+      "artist": "Céline Dion",
+      "videoId": "73-mmd7RyS0",
+      "embedUrl": "https://www.youtube.com/embed/73-mmd7RyS0"
+    },
+    {
+      "title": "Winter Wonderland",
+      "artist": "Leona Lewis",
+      "videoId": "cK_cYA6ESTw",
+      "embedUrl": "https://www.youtube.com/embed/cK_cYA6ESTw"
+    },
+    {
+      "title": "Blue Christmas",
+      "artist": "Dean Martin",
+      "videoId": "jwC6Co1yAXY",
+      "embedUrl": "https://www.youtube.com/embed/jwC6Co1yAXY"
+    },
+    {
+      "title": "What Christmas Means to Me ft. Stevie Wonder",
+      "artist": "John Legend",
+      "videoId": "EqHzjDBXSFI",
+      "embedUrl": "https://www.youtube.com/embed/EqHzjDBXSFI"
+    },
+    {
+      "title": "Oh Santa! ft. Ariana Grande, Jennifer Hudson",
+      "artist": "Mariah Carey",
+      "videoId": "G2bx3FzgJ6o",
+      "embedUrl": "https://www.youtube.com/embed/G2bx3FzgJ6o"
+    },
+    {
+      "title": "Home for Christmas",
+      "artist": "",
+      "videoId": "6vp_rcCqGc0",
+      "embedUrl": "https://www.youtube.com/embed/6vp_rcCqGc0"
+    },
+    {
+      "title": "Eartha Kitt \"Santa Baby\" (feat. Henri René & His Orchestra)",
+      "artist": "",
+      "videoId": "no1lU_ausc8",
+      "embedUrl": "https://www.youtube.com/embed/no1lU_ausc8"
+    },
+    {
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Mariah Carey",
+      "videoId": "ah-U9ECRZog",
+      "embedUrl": "https://www.youtube.com/embed/ah-U9ECRZog"
+    },
+    {
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "videoId": "Rnil5LyK_B0",
+      "embedUrl": "https://www.youtube.com/embed/Rnil5LyK_B0"
+    },
+    {
+      "title": "Do You Hear What I Hear?",
+      "artist": "Andy Williams",
+      "videoId": "Em0P9zb3a3k",
+      "embedUrl": "https://www.youtube.com/embed/Em0P9zb3a3k"
+    },
+    {
+      "title": "One Wish (For Christmas)",
+      "artist": "Whitney Houston",
+      "videoId": "nlHI7wVw4Kc",
+      "embedUrl": "https://www.youtube.com/embed/nlHI7wVw4Kc"
+    },
+    {
+      "title": "That's Christmas to Me",
+      "artist": "Pentatonix",
+      "videoId": "pFjdfjrtf1Q",
+      "embedUrl": "https://www.youtube.com/embed/pFjdfjrtf1Q"
+    },
+    {
+      "title": "Sleigh Ride",
+      "artist": "The Ronettes",
+      "videoId": "DkXIJe8CaIc",
+      "embedUrl": "https://www.youtube.com/embed/DkXIJe8CaIc"
+    },
+    {
+      "title": "Your Christmas",
+      "artist": "",
+      "videoId": "x5deL4tVsgg",
+      "embedUrl": "https://www.youtube.com/embed/x5deL4tVsgg"
+    },
+    {
+      "title": "Blue Christmas",
+      "artist": "Elvis Presley, Martina McBride",
+      "videoId": "3KK6sMo8NBY",
+      "embedUrl": "https://www.youtube.com/embed/3KK6sMo8NBY"
+    },
+    {
+      "title": "Silver Bells",
+      "artist": "Andy Williams",
+      "videoId": "LWYx1yKAp14",
+      "embedUrl": "https://www.youtube.com/embed/LWYx1yKAp14"
+    },
+    {
+      "title": "Silver Bells",
+      "artist": "Dean Martin",
+      "videoId": "lylWDAo9hFw",
+      "embedUrl": "https://www.youtube.com/embed/lylWDAo9hFw"
+    },
+    {
+      "title": "Pentatonix",
+      "artist": "(Yule Log Audio) Wonderful Christmastime",
+      "videoId": "EKnsBzJ1iQw",
+      "embedUrl": "https://www.youtube.com/embed/EKnsBzJ1iQw"
+    },
+    {
+      "title": "Rockin' Around The Christmas Tree",
+      "artist": "Miley Cyrus",
+      "videoId": "jFdERnHJA1U",
+      "embedUrl": "https://www.youtube.com/embed/jFdERnHJA1U"
+    },
+    {
+      "title": "Robbie Williams | Merry Xmas Everybody ft. Jamie Cullum",
+      "artist": "",
+      "videoId": "mwYpoqP_V9Q",
+      "embedUrl": "https://www.youtube.com/embed/mwYpoqP_V9Q"
+    },
+    {
+      "title": "SB19 'CHRISTMAS PARTY' Lyric Video",
+      "artist": "",
+      "videoId": "cNo6232U8Ic",
+      "embedUrl": "https://www.youtube.com/embed/cNo6232U8Ic"
+    },
+    {
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "artist": "Gene Autry",
+      "videoId": "44bL90HP0Ys",
+      "embedUrl": "https://www.youtube.com/embed/44bL90HP0Ys"
+    },
+    {
+      "title": "I Want a Hippopotamus for Christmas (Hippo the Hero)",
+      "artist": "Gayla Peevey",
+      "videoId": "OjPm0o04lGE",
+      "embedUrl": "https://www.youtube.com/embed/OjPm0o04lGE"
+    },
+    {
+      "title": "Can't Stop Christmas",
+      "artist": "Robbie Williams",
+      "videoId": "X4BTaYbsX-s",
+      "embedUrl": "https://www.youtube.com/embed/X4BTaYbsX-s"
+    },
+    {
+      "title": "(There's No Place Like) Home for the Holidays",
+      "artist": "Perry Como",
+      "videoId": "NT8pIpzDX0g",
+      "embedUrl": "https://www.youtube.com/embed/NT8pIpzDX0g"
+    },
+    {
+      "title": "Back Home For Christmas",
+      "artist": "Mimi Webb",
+      "videoId": "6QfJCT60Qpo",
+      "embedUrl": "https://www.youtube.com/embed/6QfJCT60Qpo"
+    },
+    {
+      "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+      "artist": "Elvis Presley",
+      "videoId": "0sPm77ThenQ",
+      "embedUrl": "https://www.youtube.com/embed/0sPm77ThenQ"
+    },
+    {
+      "title": "Merry Christmas Everyone",
+      "artist": "Leony & VIZE",
+      "videoId": "zSnbnNBfbVk",
+      "embedUrl": "https://www.youtube.com/embed/zSnbnNBfbVk"
+    },
+    {
+      "title": "We Need a Little Christmas",
+      "artist": "Johnny Mathis",
+      "videoId": "ofCR5Pny2S4",
+      "embedUrl": "https://www.youtube.com/embed/ofCR5Pny2S4"
+    },
+    {
+      "title": "Run Run Rudolph",
+      "artist": "Kelly Carskon",
+      "videoId": "JDIIYVPRpns",
+      "embedUrl": "https://www.youtube.com/embed/JDIIYVPRpns"
+    },
+    {
+      "title": "It's Beginning to Look a Lot Like Christmas (from Home for Christmas)",
+      "artist": "Johnny Mathis",
+      "videoId": "WaNwEkCeZrE",
+      "embedUrl": "https://www.youtube.com/embed/WaNwEkCeZrE"
+    },
+    {
+      "title": "The First Noël",
+      "artist": "",
+      "videoId": "wsbI0A92v5I",
+      "embedUrl": "https://www.youtube.com/embed/wsbI0A92v5I"
+    },
+    {
+      "title": "Air Supply – “Sleigh Ride” (Arista) 1987",
+      "artist": "",
+      "videoId": "cVVWWEIQAkA",
+      "embedUrl": "https://www.youtube.com/embed/cVVWWEIQAkA"
+    },
+    {
+      "title": "Christmas Is Finally Here",
+      "artist": "Milow",
+      "videoId": "JwOhgmjnt0s",
+      "embedUrl": "https://www.youtube.com/embed/JwOhgmjnt0s"
+    },
+    {
+      "title": "All I Want for Christmas Is New Year's Day",
+      "artist": "Hurts",
+      "videoId": "05J79Y8zQTw",
+      "embedUrl": "https://www.youtube.com/embed/05J79Y8zQTw"
+    },
+    {
+      "title": "Robbie Williams | Santa Baby ft. Helene Fischer (Studio Video)",
+      "artist": "",
+      "videoId": "h2rQg6IIPmo",
+      "embedUrl": "https://www.youtube.com/embed/h2rQg6IIPmo"
+    },
+    {
+      "title": "Christmas Time",
+      "artist": "Backstreet Boys",
+      "videoId": "cB66Xn7yvec",
+      "embedUrl": "https://www.youtube.com/embed/cB66Xn7yvec"
+    },
+    {
+      "title": "Let It Snow! Let It Snow! Let It Snow! (Yule Log)",
+      "artist": "Pentatonix",
+      "videoId": "O0NSqqQ0dgY",
+      "embedUrl": "https://www.youtube.com/embed/O0NSqqQ0dgY"
+    },
+    {
+      "title": "All Alone on Christmas",
+      "artist": "Darlene Love",
+      "videoId": "QbNFVSRET2c",
+      "embedUrl": "https://www.youtube.com/embed/QbNFVSRET2c"
+    },
+    {
+      "title": "The Christmas Song",
+      "artist": "Joy Denalane",
+      "videoId": "PPQZ2x0qQ8o",
+      "embedUrl": "https://www.youtube.com/embed/PPQZ2x0qQ8o"
+    },
+    {
+      "title": "O Come, All Ye Faithful",
+      "artist": "Pentatonix",
+      "videoId": "Mj7Pr42rliI",
+      "embedUrl": "https://www.youtube.com/embed/Mj7Pr42rliI"
+    },
+    {
+      "title": "Christmas Bells",
+      "artist": "James Arthur",
+      "videoId": "cG4M3hXuurE",
+      "embedUrl": "https://www.youtube.com/embed/cG4M3hXuurE"
+    },
+    {
+      "title": "Robbie Williams | Time For Change",
+      "artist": "",
+      "videoId": "vqbbQvfooLM",
+      "embedUrl": "https://www.youtube.com/embed/vqbbQvfooLM"
+    },
+    {
+      "title": "I Met an Angel (on Christmas Day)",
+      "artist": "Céline Dion",
+      "videoId": "taLTF_1_-74",
+      "embedUrl": "https://www.youtube.com/embed/taLTF_1_-74"
+    },
+    {
+      "title": "God Rest Ye Merry Gentlemen",
+      "artist": "Pentatonix",
+      "videoId": "ku7ohU1IGls",
+      "embedUrl": "https://www.youtube.com/embed/ku7ohU1IGls"
+    },
+    {
+      "title": "Christmas Day",
+      "artist": "Dido",
+      "videoId": "S_9shieIJq0",
+      "embedUrl": "https://www.youtube.com/embed/S_9shieIJq0"
+    },
+    {
+      "title": "Come On Home For Christmas",
+      "artist": "George Ezra",
+      "videoId": "4CkErPWZvbc",
+      "embedUrl": "https://www.youtube.com/embed/4CkErPWZvbc"
+    },
+    {
+      "title": "Happy Xmas (War Is Over)",
+      "artist": "John Legend",
+      "videoId": "2mOMGjFR0dI",
+      "embedUrl": "https://www.youtube.com/embed/2mOMGjFR0dI"
+    },
+    {
+      "title": "☆ O Come All Ye Faithful ☆ (audio)",
+      "artist": "Art Garfunkel",
+      "videoId": "s5O6NQHFFO8",
+      "embedUrl": "https://www.youtube.com/embed/s5O6NQHFFO8"
+    },
+    {
+      "title": "Mary, Did You Know?",
+      "artist": "Pentatonix",
+      "videoId": "ifCWN5pJGIE",
+      "embedUrl": "https://www.youtube.com/embed/ifCWN5pJGIE"
+    },
+    {
+      "title": "Christmas Dirtbag",
+      "artist": "Wheatus",
+      "videoId": "4swdGWL8QfQ",
+      "embedUrl": "https://www.youtube.com/embed/4swdGWL8QfQ"
+    },
+    {
+      "title": "Merry Christmas Everyone (Offizielles Video)",
+      "artist": "Esther Graf",
+      "videoId": "u0PzX718go0",
+      "embedUrl": "https://www.youtube.com/embed/u0PzX718go0"
+    },
+    {
+      "title": "Winter Wonderland",
+      "artist": "Tony Bennett",
+      "videoId": "lD1fa8KJHdY",
+      "embedUrl": "https://www.youtube.com/embed/lD1fa8KJHdY"
+    },
+    {
+      "title": "Feliz Navidad",
+      "artist": "Boney M",
+      "videoId": "BDFCRcWTkw4",
+      "embedUrl": "https://www.youtube.com/embed/BDFCRcWTkw4"
+    },
+    {
+      "title": "I Wish it Could Be Christmas Everyday",
+      "artist": "Leona Lewis",
+      "videoId": "Spnf_nfTF5Y",
+      "embedUrl": "https://www.youtube.com/embed/Spnf_nfTF5Y"
+    },
+    {
+      "title": "Can't Help Falling In Love",
+      "artist": "Elvis Presley",
+      "videoId": "vGJTaP6anOU",
+      "embedUrl": "https://www.youtube.com/embed/vGJTaP6anOU"
+    },
+    {
+      "title": "John Williams (Home alone soundtrack)",
+      "artist": "Somewhere in my memory",
+      "videoId": "5kHH6LJpEbQ",
+      "embedUrl": "https://www.youtube.com/embed/5kHH6LJpEbQ"
+    },
+    {
+      "title": "Letzte Weihnacht 2017",
+      "artist": "Vanessa Mai",
+      "videoId": "-fZyTEF1v7E",
+      "embedUrl": "https://www.youtube.com/embed/-fZyTEF1v7E"
+    },
+    {
+      "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+      "artist": "",
+      "videoId": "UF19hswQUq4",
+      "embedUrl": "https://www.youtube.com/embed/UF19hswQUq4"
+    },
+    {
+      "title": "Baby, It's Cold Outside",
+      "artist": "Roland Kaiser, Michelle Hunziker",
+      "videoId": "iZnDg2jV-tE",
+      "embedUrl": "https://www.youtube.com/embed/iZnDg2jV-tE"
+    },
+    {
+      "title": "Deck The Halls",
+      "artist": "Pentatonix",
+      "videoId": "UqItlHUSN-4",
+      "embedUrl": "https://www.youtube.com/embed/UqItlHUSN-4"
+    },
+    {
+      "title": "Hallelujah (Piano Version)",
+      "artist": "",
+      "videoId": "NMkZ0Yy-Xxw",
+      "embedUrl": "https://www.youtube.com/embed/NMkZ0Yy-Xxw"
+    },
+    {
+      "title": "Rudolph The Red-Nosed Reindeer",
+      "artist": "John Denver",
+      "videoId": "uJ3nsBag5pU",
+      "embedUrl": "https://www.youtube.com/embed/uJ3nsBag5pU"
+    },
+    {
+      "title": "O Holy Night",
+      "artist": "Mariah Carey",
+      "videoId": "BEJmP8T07JU",
+      "embedUrl": "https://www.youtube.com/embed/BEJmP8T07JU"
+    },
+    {
+      "title": "This Christmas",
+      "artist": "Christina Aguilera",
+      "videoId": "HSgGWDyFZKI",
+      "embedUrl": "https://www.youtube.com/embed/HSgGWDyFZKI"
+    },
+    {
+      "title": "Eine Muh, eine Maeh (Das grosse Los 16.12.1999)",
+      "artist": "Wolfgang Petry",
+      "videoId": "rW1O_JeBJZQ",
+      "embedUrl": "https://www.youtube.com/embed/rW1O_JeBJZQ"
+    },
+    {
+      "title": "It's The Most Wonderful Time Of The Year (Offizielles Audio Video)",
+      "artist": "Roland Kaiser, Nana Mouskouri",
+      "videoId": "h4X2B6VhgOY",
+      "embedUrl": "https://www.youtube.com/embed/h4X2B6VhgOY"
+    },
+    {
+      "title": "Wrapped in Red",
+      "artist": "Kelly Clarkson",
+      "videoId": "7IFfZRVRbqM",
+      "embedUrl": "https://www.youtube.com/embed/7IFfZRVRbqM"
+    },
+    {
+      "title": "Up On The House Top (Ho Ho Ho) (Fireplace - Christmas Songs)",
+      "artist": "Gene Autry w/Carl Cotner's Orchestra",
+      "videoId": "yQPoMfC-0FE",
+      "embedUrl": "https://www.youtube.com/embed/yQPoMfC-0FE"
+    },
+    {
+      "title": "Weisse Weihnacht, es ist Weihnachtszeit 2017",
+      "artist": "Semino Rossi",
+      "videoId": "C9SFu9WNfdU",
+      "embedUrl": "https://www.youtube.com/embed/C9SFu9WNfdU"
+    },
+    {
+      "title": "Merry Christmas allerseits",
+      "artist": "",
+      "videoId": "AmfRcHA2UQE",
+      "embedUrl": "https://www.youtube.com/embed/AmfRcHA2UQE"
+    },
+    {
+      "title": "Hallelujah",
+      "artist": "Alexandra Burke",
+      "videoId": "aplWTXEcY70",
+      "embedUrl": "https://www.youtube.com/embed/aplWTXEcY70"
+    },
+    {
+      "title": "Santa Baby",
+      "artist": "Eartha Kitt",
+      "videoId": "HTCFi4l3nkY",
+      "embedUrl": "https://www.youtube.com/embed/HTCFi4l3nkY"
+    },
+    {
+      "title": "White Christmas (Recorded at Air Studios, London)",
+      "artist": "George Ezra",
+      "videoId": "deCRKZvq8rU",
+      "embedUrl": "https://www.youtube.com/embed/deCRKZvq8rU"
+    },
+    {
+      "title": "Weihnachten in Familie",
+      "artist": "Frank Schöbel, Aurora Lacasa mit ihren Kindern Odette und Dominique",
+      "videoId": "vmkQnWQmap4",
+      "embedUrl": "https://www.youtube.com/embed/vmkQnWQmap4"
+    },
+    {
+      "title": "Have Yourself A Merry Little Christmas",
+      "artist": "Christina Aguilera",
+      "videoId": "9LVWsXau1BU",
+      "embedUrl": "https://www.youtube.com/embed/9LVWsXau1BU"
+    },
+    {
+      "title": "White Christmas",
+      "artist": "Billie Marten",
+      "videoId": "ieBgPaxwh_s",
+      "embedUrl": "https://www.youtube.com/embed/ieBgPaxwh_s"
+    },
+    {
+      "title": "Jingle Bell Rock (Cover of Bobby Helms)",
+      "artist": "",
+      "videoId": "rPlYReRGEhA",
+      "embedUrl": "https://www.youtube.com/embed/rPlYReRGEhA"
+    },
+    {
+      "title": "Love will bring you home",
+      "artist": "Jessica HALLER",
+      "videoId": "BCVHftheNDw",
+      "embedUrl": "https://www.youtube.com/embed/BCVHftheNDw"
+    },
+    {
+      "title": "Frosty The Snowman",
+      "artist": "The Ronettes",
+      "videoId": "PQ-ULzAAb20",
+      "embedUrl": "https://www.youtube.com/embed/PQ-ULzAAb20"
+    },
+    {
+      "title": "White Christmas",
+      "artist": "",
+      "videoId": "-uXgeqwQfmA",
+      "embedUrl": "https://www.youtube.com/embed/-uXgeqwQfmA"
+    },
+    {
+      "title": "Under The Christmas Tree -Animation-",
+      "artist": "ALBERT HAMMOND",
+      "videoId": "0o7XrsannJ8",
+      "embedUrl": "https://www.youtube.com/embed/0o7XrsannJ8"
+    },
+    {
+      "title": "Home for Christmas",
+      "artist": "Maria Mena",
+      "videoId": "BFOVIAMNIxM",
+      "embedUrl": "https://www.youtube.com/embed/BFOVIAMNIxM"
+    },
+    {
+      "title": "Kuschel Song",
+      "artist": "Schnuffel",
+      "videoId": "zAHZoUa-hAg",
+      "embedUrl": "https://www.youtube.com/embed/zAHZoUa-hAg"
+    },
+    {
+      "title": "When a Child Is Born (from Home for Christmas)",
+      "artist": "Johnny Mathis",
+      "videoId": "ZCqhX89WV_0",
+      "embedUrl": "https://www.youtube.com/embed/ZCqhX89WV_0"
+    },
+    {
+      "title": "Lasst uns froh und munter sein (Medley)",
+      "artist": "",
+      "videoId": "RhZWZ9fmj4Y",
+      "embedUrl": "https://www.youtube.com/embed/RhZWZ9fmj4Y"
+    },
+    {
+      "title": "Faith",
+      "artist": "George Michael",
+      "videoId": "6Cs3Pvmmv0E",
+      "embedUrl": "https://www.youtube.com/embed/6Cs3Pvmmv0E"
+    },
+    {
+      "title": "O Holy Night | Home Alone (Original Motion Picture Soundtrack) [Anniversary Edition]",
+      "artist": "",
+      "videoId": "skaJENYRPo8",
+      "embedUrl": "https://www.youtube.com/embed/skaJENYRPo8"
+    },
+    {
+      "title": "Winter Wonderland",
+      "artist": "Darlene Love",
+      "videoId": "k1oyZQtLZ6U",
+      "embedUrl": "https://www.youtube.com/embed/k1oyZQtLZ6U"
+    },
+    {
+      "title": "Pentatonix featuring Jennifer Hudson",
+      "artist": "[OFFICIAL VIDEO] How Great Thou Art",
+      "videoId": "M6LTqtYKDtI",
+      "embedUrl": "https://www.youtube.com/embed/M6LTqtYKDtI"
+    },
+    {
+      "title": "Away In A Manger",
+      "artist": "Pentatonix",
+      "videoId": "GjtYtBGrP6Y",
+      "embedUrl": "https://www.youtube.com/embed/GjtYtBGrP6Y"
+    },
+    {
+      "title": "Have Yourself a Merry Little Christmas (Voice)",
+      "artist": "",
+      "videoId": "Q93D7pItTSU",
+      "embedUrl": "https://www.youtube.com/embed/Q93D7pItTSU"
+    },
+    {
+      "title": "Morgen kommt der Weihnachtsmann",
+      "artist": "",
+      "videoId": "haXA0hX4P8U",
+      "embedUrl": "https://www.youtube.com/embed/haXA0hX4P8U"
+    },
+    {
+      "title": "Ihr Kinderlein kommet (1983)",
+      "artist": "Roger Whittaker",
+      "videoId": "yjtVsGAw06I",
+      "embedUrl": "https://www.youtube.com/embed/yjtVsGAw06I"
+    },
+    {
+      "title": "Frosty the Snowman (78rpm Version)",
+      "artist": "",
+      "videoId": "5Pl2k-K4ehs",
+      "embedUrl": "https://www.youtube.com/embed/5Pl2k-K4ehs"
+    },
+    {
+      "title": "Marshmallow World",
+      "artist": "Darlene Love",
+      "videoId": "AA35Ehv-uEc",
+      "embedUrl": "https://www.youtube.com/embed/AA35Ehv-uEc"
+    },
+    {
+      "title": "GLORIA IN EXCELSIS DEO. Antonio Vivaldi. Director: A. Fauró",
+      "artist": "",
+      "videoId": "zhhYIZJj6rk",
+      "embedUrl": "https://www.youtube.com/embed/zhhYIZJj6rk"
+    },
+    {
+      "title": "Kling, Glöckchen, kling",
+      "artist": "",
+      "videoId": "CYJJKmM0msM",
+      "embedUrl": "https://www.youtube.com/embed/CYJJKmM0msM"
+    },
+    {
+      "title": "Here Comes the Sun",
+      "artist": "James Taylor & Yo-Yo Ma",
+      "videoId": "qgO7BqAeeYk",
+      "embedUrl": "https://www.youtube.com/embed/qgO7BqAeeYk"
+    },
+    {
+      "title": "Hallelujah (Yule Log) ft. The String Mob",
+      "artist": "Pentatonix",
+      "videoId": "Krp_Bxv7bbc",
+      "embedUrl": "https://www.youtube.com/embed/Krp_Bxv7bbc"
+    },
+    {
+      "title": "Heidschi Bumbeidschi 2016",
+      "artist": "Andrea Berg",
+      "videoId": "upV9EAyNIRg",
+      "embedUrl": "https://www.youtube.com/embed/upV9EAyNIRg"
+    },
+    {
+      "title": "Ode To Joy",
+      "artist": "",
+      "videoId": "zSbK_aHwImc",
+      "embedUrl": "https://www.youtube.com/embed/zSbK_aHwImc"
+    },
+    {
+      "title": "Mary's Boy Child",
+      "artist": "",
+      "videoId": "8N8aNhbnP-Y",
+      "embedUrl": "https://www.youtube.com/embed/8N8aNhbnP-Y"
+    },
+    {
+      "title": "Still, still, still",
+      "artist": "",
+      "videoId": "ofH4HVVZfVI",
+      "embedUrl": "https://www.youtube.com/embed/ofH4HVVZfVI"
+    },
+    {
+      "title": "Sleigh Ride (Fireplace Video - Christmas Songs)",
+      "artist": "Miley Cyrus",
+      "videoId": "7LpJXbtBPk0",
+      "embedUrl": "https://www.youtube.com/embed/7LpJXbtBPk0"
+    },
+    {
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Gavin DeGraw",
+      "videoId": "EVvBy_QjY-s",
+      "embedUrl": "https://www.youtube.com/embed/EVvBy_QjY-s"
+    },
+    {
+      "title": "Pentatonix",
+      "artist": "Little Drummer Boy",
+      "videoId": "qJ_MGWio-vc",
+      "embedUrl": "https://www.youtube.com/embed/qJ_MGWio-vc"
+    },
+    {
+      "title": "I'll Be Home for Christmas",
+      "artist": "Gavin DeGraw",
+      "videoId": "xkF9TJ7URSk",
+      "embedUrl": "https://www.youtube.com/embed/xkF9TJ7URSk"
+    },
+    {
+      "title": "Somewhere In My Memory // Danish National Symphony Orchestra (Live)",
+      "artist": "Home Alone",
+      "videoId": "EPHvvgPLk2s",
+      "embedUrl": "https://www.youtube.com/embed/EPHvvgPLk2s"
+    },
+    {
+      "title": "This Christmas",
+      "artist": "Chris Brown",
+      "videoId": "b9XNyeeJZ2k",
+      "embedUrl": "https://www.youtube.com/embed/b9XNyeeJZ2k"
+    },
+    {
+      "title": "Rockin' Around the Christmas Tree",
+      "artist": "Gavin DeGraw",
+      "videoId": "8OeYMMHQJ3Y",
+      "embedUrl": "https://www.youtube.com/embed/8OeYMMHQJ3Y"
+    },
+    {
+      "title": "Jingle Bell Rock (Daryl's Version - HD)",
+      "artist": "Daryl Hall & John Oates",
+      "videoId": "5vyMuxxLsD0",
+      "embedUrl": "https://www.youtube.com/embed/5vyMuxxLsD0"
+    },
+    {
+      "title": "We Wish You a Merry Christmas / End Title (From \"Home Alone\" Soundtrack) (Voice)",
+      "artist": "",
+      "videoId": "bIIJaBrDWco",
+      "embedUrl": "https://www.youtube.com/embed/bIIJaBrDWco"
+    },
+    {
+      "title": "Hark! The Herald Angels Sing / Gloria (In Excelsis Deo)",
+      "artist": "Mariah Carey",
+      "videoId": "Y7hPy8EJnRU",
+      "embedUrl": "https://www.youtube.com/embed/Y7hPy8EJnRU"
+    },
+    {
+      "title": "Winter Wonderland / Don't Worry Be Happy ft. Tori Kelly",
+      "artist": "Pentatonix",
+      "videoId": "L1nQpoAvTSg",
+      "embedUrl": "https://www.youtube.com/embed/L1nQpoAvTSg"
+    },
+    {
+      "title": "Here We Come A-Caroling/We Wish You A Merry Christmas (1959)",
+      "artist": "Perry Como",
+      "videoId": "tcijnltMom4",
+      "embedUrl": "https://www.youtube.com/embed/tcijnltMom4"
+    },
+    {
+      "title": "White Winter Hymnal (Fleet Foxes Cover)",
+      "artist": "Pentatonix",
+      "videoId": "o10drRI3VQ0",
+      "embedUrl": "https://www.youtube.com/embed/o10drRI3VQ0"
+    },
+    {
+      "title": "Up On The Housetop (360 Video)",
+      "artist": "Pentatonix",
+      "videoId": "T7f_RuGiahs",
+      "embedUrl": "https://www.youtube.com/embed/T7f_RuGiahs"
+    },
+    {
+      "title": "Carol of the Bells",
+      "artist": "Pentatonix",
+      "videoId": "WSUFzC6_fp8",
+      "embedUrl": "https://www.youtube.com/embed/WSUFzC6_fp8"
+    },
+    {
+      "title": "My Favorite Things (from A Swingin' Christmas - Audio)",
+      "artist": "Tony Bennett",
+      "videoId": "-2ihz3da3Q4",
+      "embedUrl": "https://www.youtube.com/embed/-2ihz3da3Q4"
+    },
+    {
+      "title": "Hard Candy Christmas",
+      "artist": "Dolly Parton",
+      "videoId": "GOzi-gD7-ts",
+      "embedUrl": "https://www.youtube.com/embed/GOzi-gD7-ts"
+    },
+    {
+      "title": "A Marshmallow World",
+      "artist": "Dean Martin",
+      "videoId": "5QFKKap5V3U",
+      "embedUrl": "https://www.youtube.com/embed/5QFKKap5V3U"
+    },
+    {
+      "title": "My Kind Of Present",
+      "artist": "Meghan Trainor",
+      "videoId": "kBXG5IpKdds",
+      "embedUrl": "https://www.youtube.com/embed/kBXG5IpKdds"
+    },
+    {
+      "title": "You're A Mean One, Mr. Grinch",
+      "artist": "",
+      "videoId": "GAs67cRfmQI",
+      "embedUrl": "https://www.youtube.com/embed/GAs67cRfmQI"
+    },
+    {
+      "title": "O Holy Night (from the 1998 \"These are Special Times\" TV special)",
+      "artist": "Céline Dion",
+      "videoId": "Y1oLk54R5Xg",
+      "embedUrl": "https://www.youtube.com/embed/Y1oLk54R5Xg"
+    },
+    {
+      "title": "The Twelve Days of Christmas",
+      "artist": "Ray Conniff, The Ray Conniff Singers",
+      "videoId": "BwIv0xTDlcY",
+      "embedUrl": "https://www.youtube.com/embed/BwIv0xTDlcY"
+    },
+    {
+      "title": "I'll Be Home For Christmas",
+      "artist": "Kelly Clarkson",
+      "videoId": "jWjuwS4vf70",
+      "embedUrl": "https://www.youtube.com/embed/jWjuwS4vf70"
+    },
+    {
+      "title": "Grandma Got Run Over By A Reindeer",
+      "artist": "Elmo & Patsy",
+      "videoId": "MgIwLeASnkw",
+      "embedUrl": "https://www.youtube.com/embed/MgIwLeASnkw"
+    },
+    {
+      "title": "Do You Hear What I Hear",
+      "artist": "",
+      "videoId": "PRlv6tSiqh0",
+      "embedUrl": "https://www.youtube.com/embed/PRlv6tSiqh0"
+    },
+    {
+      "title": "8 Days of Christmas",
+      "artist": "Destiny's Child",
+      "videoId": "MKdndMXIVXw",
+      "embedUrl": "https://www.youtube.com/embed/MKdndMXIVXw"
+    },
+    {
+      "title": "We Need A Little Christmas (Yule Log)",
+      "artist": "Pentatonix",
+      "videoId": "SJlcNz8NPTc",
+      "embedUrl": "https://www.youtube.com/embed/SJlcNz8NPTc"
+    },
+    {
+      "title": "Robbie Williams | Christmas (Baby Please Come Home) ft. Bryan Adams",
+      "artist": "",
+      "videoId": "MdkbKX0oI1Y",
+      "embedUrl": "https://www.youtube.com/embed/MdkbKX0oI1Y"
+    },
+    {
+      "title": "Christmas In Hollis",
+      "artist": "RUN DMC",
+      "videoId": "OR07r0ZMFb8",
+      "embedUrl": "https://www.youtube.com/embed/OR07r0ZMFb8"
+    },
+    {
+      "title": "Grown-Up Christmas List (Yule Log) ft. Kelly Clarkson",
+      "artist": "Pentatonix",
+      "videoId": "pG3sEidLS8k",
+      "embedUrl": "https://www.youtube.com/embed/pG3sEidLS8k"
+    },
+    {
+      "title": "O Christmas Tree (from A Swingin' Christmas - Audio)",
+      "artist": "Tony Bennett",
+      "videoId": "0nsGo-3ZbNw",
+      "embedUrl": "https://www.youtube.com/embed/0nsGo-3ZbNw"
+    },
+    {
+      "title": "Santa Claus Is Comin' to Town",
+      "artist": "Mariah Carey",
+      "videoId": "OsyxFkYZ-aU",
+      "embedUrl": "https://www.youtube.com/embed/OsyxFkYZ-aU"
+    },
+    {
+      "title": "12 Days Of Christmas",
+      "artist": "Pentatonix",
+      "videoId": "1UHmQANFtNs",
+      "embedUrl": "https://www.youtube.com/embed/1UHmQANFtNs"
+    },
+    {
+      "title": "Christmas In Dixie",
+      "artist": "Alabama",
+      "videoId": "vjGbi5nz-8A",
+      "embedUrl": "https://www.youtube.com/embed/vjGbi5nz-8A"
+    },
+    {
+      "title": "Sleigh Ride (with Percy Faith & His Orchestra)",
+      "artist": "",
+      "videoId": "4C1FNo0IK2Q",
+      "embedUrl": "https://www.youtube.com/embed/4C1FNo0IK2Q"
+    },
+    {
+      "title": "Every Year, Every Christmas",
+      "artist": "Luther Vandross",
+      "videoId": "iHzBZwaIF1A",
+      "embedUrl": "https://www.youtube.com/embed/iHzBZwaIF1A"
+    },
+    {
+      "title": "Silent Night",
+      "artist": "Mariah Carey",
+      "videoId": "Q63O54RuL-o",
+      "embedUrl": "https://www.youtube.com/embed/Q63O54RuL-o"
+    },
+    {
+      "title": "Silent Night",
+      "artist": "Gavin DeGraw",
+      "videoId": "PY82Moxhh40",
+      "embedUrl": "https://www.youtube.com/embed/PY82Moxhh40"
+    },
+    {
+      "title": "White Christmas ft. Seth MacFarlane",
+      "artist": "Meghan Trainor",
+      "videoId": "rLv8p1hcrC0",
+      "embedUrl": "https://www.youtube.com/embed/rLv8p1hcrC0"
+    },
+    {
+      "title": "Christmas Version - ThePianoGuys",
+      "artist": "O Come, Emmanuel",
+      "videoId": "ugV6QGcafEE",
+      "embedUrl": "https://www.youtube.com/embed/ugV6QGcafEE"
+    },
+    {
+      "title": "Santa Claus Is Back In Town",
+      "artist": "Elvis Presley",
+      "videoId": "Ae7CtryWCkc",
+      "embedUrl": "https://www.youtube.com/embed/Ae7CtryWCkc"
+    },
+    {
+      "title": "Baby, It's Cold Outside ft. Kelly Clarkson",
+      "artist": "John Legend",
+      "videoId": "I776VyXJab4",
+      "embedUrl": "https://www.youtube.com/embed/I776VyXJab4"
+    },
+    {
+      "title": "Do You Hear What I Hear",
+      "artist": "Carrie Underwood",
+      "videoId": "nQK8FWYJIxA",
+      "embedUrl": "https://www.youtube.com/embed/nQK8FWYJIxA"
+    },
+    {
+      "title": "Pentatonix (From Pentatonix: A Not So Silent Night)",
+      "artist": "When You Believe with Maren Morris",
+      "videoId": "x0N9nEtBpsM",
+      "embedUrl": "https://www.youtube.com/embed/x0N9nEtBpsM"
+    },
+    {
+      "title": "Winter Wonderland",
+      "artist": "Johnny Mathis With Percy Faith And His Orchestra",
+      "videoId": "zZHUduyzLWw",
+      "embedUrl": "https://www.youtube.com/embed/zZHUduyzLWw"
+    },
+    {
+      "title": "She's Right On Time",
+      "artist": "Billy Joel",
+      "videoId": "Z4lh4Ahl46E",
+      "embedUrl": "https://www.youtube.com/embed/Z4lh4Ahl46E"
+    },
+    {
+      "title": "Sleigh Ride",
+      "artist": "",
+      "videoId": "RL8e0ZRuzmU",
+      "embedUrl": "https://www.youtube.com/embed/RL8e0ZRuzmU"
+    },
+    {
+      "title": "Amazing Grace (My Chains Are Gone)",
+      "artist": "Pentatonix",
+      "videoId": "Obp-9BEZe1c",
+      "embedUrl": "https://www.youtube.com/embed/Obp-9BEZe1c"
+    },
+    {
+      "title": "Whitney Houston (feat. The Georgia Mass Choir) \"Joy to the World\"",
+      "artist": "",
+      "videoId": "bukaA1szoMQ",
+      "embedUrl": "https://www.youtube.com/embed/bukaA1szoMQ"
+    },
+    {
+      "title": "Santa Bring My Baby Back (To Me)",
+      "artist": "Elvis Presley",
+      "videoId": "QG579cx6DuI",
+      "embedUrl": "https://www.youtube.com/embed/QG579cx6DuI"
+    },
+    {
+      "title": "Angels Among Us",
+      "artist": "Alabama",
+      "videoId": "y_4Xfj2LRSA",
+      "embedUrl": "https://www.youtube.com/embed/y_4Xfj2LRSA"
+    },
+    {
+      "title": "Winter Wonderland",
+      "artist": "Martina McBride",
+      "videoId": "PgSqYsvIaaw",
+      "embedUrl": "https://www.youtube.com/embed/PgSqYsvIaaw"
+    },
+    {
+      "title": "Shake Up Christmas (Xmas Anthem)",
+      "artist": "",
+      "videoId": "JxaOIgEczpY",
+      "embedUrl": "https://www.youtube.com/embed/JxaOIgEczpY"
+    },
+    {
+      "title": "Sleigh Ride",
+      "artist": "TLC",
+      "videoId": "62rmjtZdCv8",
+      "embedUrl": "https://www.youtube.com/embed/62rmjtZdCv8"
+    },
+    {
+      "title": "Bring Me Love",
+      "artist": "John Legend",
+      "videoId": "rp7Y0XumBN8",
+      "embedUrl": "https://www.youtube.com/embed/rp7Y0XumBN8"
+    },
+    {
+      "title": "Winter Wonderland (Fireplace Video - Christmas Songs)",
+      "artist": "Kenny G",
+      "videoId": "VHPb1f_tgdc",
+      "embedUrl": "https://www.youtube.com/embed/VHPb1f_tgdc"
+    },
+    {
+      "title": "Kelly Clarkson",
+      "artist": "Please Come Home For Christmas (Bells Will Be Ringing)",
+      "videoId": "P8mKGNyUp7A",
+      "embedUrl": "https://www.youtube.com/embed/P8mKGNyUp7A"
+    },
+    {
+      "title": "I Heard The Bells On Christmas Day",
+      "artist": "Casting Crowns",
+      "videoId": "F756Mjxxrvc",
+      "embedUrl": "https://www.youtube.com/embed/F756Mjxxrvc"
+    },
+    {
+      "title": "Miss You Most (At Christmas Time)",
+      "artist": "Mariah Carey",
+      "videoId": "vAOIC737e_k",
+      "embedUrl": "https://www.youtube.com/embed/vAOIC737e_k"
+    },
+    {
+      "title": "Kenny Chesney",
+      "artist": "All I Want for Christmas is a Real Good Tan",
+      "videoId": "KBIhihQod5c",
+      "embedUrl": "https://www.youtube.com/embed/KBIhihQod5c"
+    },
+    {
+      "title": "Brad Paisley",
+      "artist": "Santa Looked a Lot Like Daddy",
+      "videoId": "AOhdbSBeZ-8",
+      "embedUrl": "https://www.youtube.com/embed/AOhdbSBeZ-8"
+    },
+    {
+      "title": "The Christmas Song (Chestnuts Roasting On An Open Fire)",
+      "artist": "John Legend",
+      "videoId": "3zbSleYi3Fk",
+      "embedUrl": "https://www.youtube.com/embed/3zbSleYi3Fk"
+    },
+    {
+      "title": "O Holy Night",
+      "artist": "",
+      "videoId": "0rB78ut95cI",
+      "embedUrl": "https://www.youtube.com/embed/0rB78ut95cI"
+    },
+    {
+      "title": "Tennessee Christmas",
+      "artist": "Alabama",
+      "videoId": "MsSo3F8LNII",
+      "embedUrl": "https://www.youtube.com/embed/MsSo3F8LNII"
+    },
+    {
+      "title": "Tony Bennett & The Count Basie Big Band",
+      "artist": "Silver Bells",
+      "videoId": "sGoTDw4oaM4",
+      "embedUrl": "https://www.youtube.com/embed/sGoTDw4oaM4"
+    },
+    {
+      "title": "I AM THE GRINCH featuring Fletcher Jones",
+      "artist": "",
+      "videoId": "8CKEcOBCSQg",
+      "embedUrl": "https://www.youtube.com/embed/8CKEcOBCSQg"
+    },
+    {
+      "title": "LIVE Now Behold The Lamb Mic Toss w/ Tamela, Fantasia, Travis, William Murphy & more",
+      "artist": "",
+      "videoId": "MJ95sZiyS_s",
+      "embedUrl": "https://www.youtube.com/embed/MJ95sZiyS_s"
+    },
+    {
+      "title": "Fall in Love at Christmas",
+      "artist": "Mariah Carey, Khalid, Kirk Franklin",
+      "videoId": "3tH195XLrWE",
+      "embedUrl": "https://www.youtube.com/embed/3tH195XLrWE"
+    },
+    {
+      "title": "Winter Dreams (Brandon's Song)",
+      "artist": "Kelly Clarkson",
+      "videoId": "W5QGkz_MLSs",
+      "embedUrl": "https://www.youtube.com/embed/W5QGkz_MLSs"
+    },
+    {
+      "title": "The Piano Guys",
+      "artist": "Angels from the Realms of Glory (Piano, Cello & Choir Christmas Cover)",
+      "videoId": "PrLoWt2tfqg",
+      "embedUrl": "https://www.youtube.com/embed/PrLoWt2tfqg"
+    },
+    {
+      "title": "White Christmas",
+      "artist": "Gavin DeGraw",
+      "videoId": "44g1BfyEJqg",
+      "embedUrl": "https://www.youtube.com/embed/44g1BfyEJqg"
+    },
+    {
+      "title": "Sarah McLachlan -- River (with lyrics)",
+      "artist": "",
+      "videoId": "jiYYWDSI_oU",
+      "embedUrl": "https://www.youtube.com/embed/jiYYWDSI_oU"
+    },
+    {
+      "title": "We Need A Little Christmas",
+      "artist": "Glee Cast",
+      "videoId": "MHzpB4YGiTI",
+      "embedUrl": "https://www.youtube.com/embed/MHzpB4YGiTI"
+    },
+    {
+      "title": "02 - The Twelve Days of Christmas",
+      "artist": "Perry Como",
+      "videoId": "jwutPrR-9YM",
+      "embedUrl": "https://www.youtube.com/embed/jwutPrR-9YM"
+    },
+    {
+      "title": "Christmas Bells",
+      "artist": "",
+      "videoId": "BSUa1ykrmMo",
+      "embedUrl": "https://www.youtube.com/embed/BSUa1ykrmMo"
+    },
+    {
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "",
+      "videoId": "SoRemd9j6mI",
+      "embedUrl": "https://www.youtube.com/embed/SoRemd9j6mI"
+    },
+    {
+      "title": "The Christmas Shoes",
+      "artist": "NewSong",
+      "videoId": "GJcPVB-we7g",
+      "embedUrl": "https://www.youtube.com/embed/GJcPVB-we7g"
+    },
+    {
+      "title": "O Holy Night",
+      "artist": "Pentatonix",
+      "videoId": "ReJAU2mXm8w",
+      "embedUrl": "https://www.youtube.com/embed/ReJAU2mXm8w"
+    },
+    {
+      "title": "Have Yourself a Merry Little Christmas",
+      "artist": "Kenny G",
+      "videoId": "Ai6UgZiK0l4",
+      "embedUrl": "https://www.youtube.com/embed/Ai6UgZiK0l4"
+    },
+    {
+      "title": "I Saw Mommy Kissing Santa Claus",
+      "artist": "The Ronettes",
+      "videoId": "p-mWqt1nnZ0",
+      "embedUrl": "https://www.youtube.com/embed/p-mWqt1nnZ0"
+    },
+    {
+      "title": "Andy Williams, Robert Mersey, His Orchestra, Arranged",
+      "artist": "It_s The Most Wonderful Time Of The Year",
+      "videoId": "XL0ikmW3E7I",
+      "embedUrl": "https://www.youtube.com/embed/XL0ikmW3E7I"
+    },
+    {
+      "title": "Mykola Leontovych: Carol of the Bells (Ukranian Bell Carol)",
+      "artist": "",
+      "videoId": "ZvZ0bKBBKVk",
+      "embedUrl": "https://www.youtube.com/embed/ZvZ0bKBBKVk"
+    },
+    {
+      "title": "Have Yourself A Merry Little Christmas",
+      "artist": "Luther Vandross",
+      "videoId": "ocJsOaP6Arc",
+      "embedUrl": "https://www.youtube.com/embed/ocJsOaP6Arc"
+    },
+    {
+      "title": "Pretty Paper",
+      "artist": "Willie Nelson",
+      "videoId": "fPnf9vWRYBk",
+      "embedUrl": "https://www.youtube.com/embed/fPnf9vWRYBk"
+    },
+    {
+      "title": "Roy Orbison (Original version)",
+      "artist": "\"PRETTY PAPER\"",
+      "videoId": "Knj9jg6TuDY",
+      "embedUrl": "https://www.youtube.com/embed/Knj9jg6TuDY"
+    },
+    {
+      "title": "\"The Prayer\" - OFFICIAL VIDEO",
+      "artist": "Pentatonix",
+      "videoId": "wnvzwAPqniU",
+      "embedUrl": "https://www.youtube.com/embed/wnvzwAPqniU"
+    },
+    {
+      "title": "O Come, All Ye Faithful",
+      "artist": "Elvis Presley",
+      "videoId": "Ki1H-43PO_s",
+      "embedUrl": "https://www.youtube.com/embed/Ki1H-43PO_s"
+    },
+    {
+      "title": "The First Noel",
+      "artist": "",
+      "videoId": "iJfjZeiRi3g",
+      "embedUrl": "https://www.youtube.com/embed/iJfjZeiRi3g"
+    },
+    {
+      "title": "Same Old Lang Syne (v1) ~ Dan Fogelberg",
+      "artist": "",
+      "videoId": "cfAxWtcfDUk",
+      "embedUrl": "https://www.youtube.com/embed/cfAxWtcfDUk"
+    },
+    {
+      "title": "Snow (with Percy Faith & His Orchestra)",
+      "artist": "",
+      "videoId": "FNyBDuPLgIk",
+      "embedUrl": "https://www.youtube.com/embed/FNyBDuPLgIk"
+    },
+    {
+      "title": "The Prayer",
+      "artist": "Céline Dion, Andrea Bocelli",
+      "videoId": "W8DGuvab_Lc",
+      "embedUrl": "https://www.youtube.com/embed/W8DGuvab_Lc"
+    },
+    {
+      "title": "Medley: Winter Wonderland / Sleigh Ride",
+      "artist": "Kenny Rogers, Dolly Parton",
+      "videoId": "IMX1SXqkxoQ",
+      "embedUrl": "https://www.youtube.com/embed/IMX1SXqkxoQ"
+    },
+    {
+      "title": "Shake Hands With Santa Claus",
+      "artist": "",
+      "videoId": "sUUVzWjzP9A",
+      "embedUrl": "https://www.youtube.com/embed/sUUVzWjzP9A"
+    },
+    {
+      "title": "Must Be Santa",
+      "artist": "Bob Dylan",
+      "videoId": "a8qE6WQmNus",
+      "embedUrl": "https://www.youtube.com/embed/a8qE6WQmNus"
+    },
+    {
+      "title": "\"Ring Christmas Bells\" (1962)",
+      "artist": "Ray Conniff",
+      "videoId": "akLlOGYU0JA",
+      "embedUrl": "https://www.youtube.com/embed/akLlOGYU0JA"
+    },
+    {
+      "title": "Your Christmas",
+      "artist": "Tokio Hotel",
+      "videoId": "S8jfcrjR5hM",
+      "embedUrl": "https://www.youtube.com/embed/S8jfcrjR5hM"
+    },
+    {
+      "title": "This Christmas",
+      "artist": "Tyler Shaw",
+      "videoId": "71aiTz_Xwsw",
+      "embedUrl": "https://www.youtube.com/embed/71aiTz_Xwsw"
+    },
+    {
+      "title": "The Christmas Song",
+      "artist": "Gavin DeGraw",
+      "videoId": "QeoPydqfCDU",
+      "embedUrl": "https://www.youtube.com/embed/QeoPydqfCDU"
+    },
+    {
+      "title": "Hark! The Herald Angels Sing",
+      "artist": "",
+      "videoId": "uR2ROZ5kwjA",
+      "embedUrl": "https://www.youtube.com/embed/uR2ROZ5kwjA"
+    },
+    {
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Chris Young",
+      "videoId": "5FegpqK8rsU",
+      "embedUrl": "https://www.youtube.com/embed/5FegpqK8rsU"
+    },
+    {
+      "title": "The Little Drummer Boy",
+      "artist": "Johnny Cash",
+      "videoId": "k53FmRho8UQ",
+      "embedUrl": "https://www.youtube.com/embed/k53FmRho8UQ"
+    },
+    {
+      "title": "O Christmas Tree",
+      "artist": "",
+      "videoId": "Fcsl41uJU3w",
+      "embedUrl": "https://www.youtube.com/embed/Fcsl41uJU3w"
+    },
+    {
+      "title": "Jingle Bells",
+      "artist": "Dean Martin",
+      "videoId": "eP3RhTbq3Ds",
+      "embedUrl": "https://www.youtube.com/embed/eP3RhTbq3Ds"
+    },
+    {
+      "title": "Santa Claus Is Comin' to Town (1962 Version)",
+      "artist": "",
+      "videoId": "IOEN62qLw2c",
+      "embedUrl": "https://www.youtube.com/embed/IOEN62qLw2c"
+    },
+    {
+      "title": "(It Must've Been Ol') Santa Claus",
+      "artist": "Harry Connick Jr.",
+      "videoId": "F2TcCrf1Imo",
+      "embedUrl": "https://www.youtube.com/embed/F2TcCrf1Imo"
+    },
+    {
+      "title": "My Christmas Present For You",
+      "artist": "Roger Cicero",
+      "videoId": "_J954tMCUsk",
+      "embedUrl": "https://www.youtube.com/embed/_J954tMCUsk"
+    },
+    {
+      "title": "Küss mich, halt mich, lieb mich (Offizielles Musikvideo)",
+      "artist": "Beatrice Egli",
+      "videoId": "CPvlOVqojRE",
+      "embedUrl": "https://www.youtube.com/embed/CPvlOVqojRE"
+    },
+    {
+      "title": "It's Beginning to Look a Lot Like Christmas",
+      "artist": "Michael Bublé",
+      "videoId": "0bhsXykXxfg",
+      "embedUrl": "https://www.youtube.com/embed/0bhsXykXxfg"
+    },
+    {
+      "title": "Snowman",
+      "artist": "Sia",
+      "videoId": "gset79KMmt0",
+      "embedUrl": "https://www.youtube.com/embed/gset79KMmt0"
+    },
+    {
+      "title": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "videoId": "TFsZy9t-qDc",
+      "embedUrl": "https://www.youtube.com/embed/TFsZy9t-qDc"
+    },
+    {
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "videoId": "ZnDmmiiFSUU",
+      "embedUrl": "https://www.youtube.com/embed/ZnDmmiiFSUU"
+    },
+    {
+      "title": "Santa, Can't You Hear Me (from When Christmas Comes Around on NBC)",
+      "artist": "Kelly Clarkson & Ariana Grande",
+      "videoId": "PPcpd-YBlGw",
+      "embedUrl": "https://www.youtube.com/embed/PPcpd-YBlGw"
+    },
+    {
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Bublé",
+      "videoId": "Dkq3LD-4pmM",
+      "embedUrl": "https://www.youtube.com/embed/Dkq3LD-4pmM"
+    },
+    {
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "artist": "",
+      "videoId": "iIDvmO4JB_o",
+      "embedUrl": "https://www.youtube.com/embed/iIDvmO4JB_o"
+    },
+    {
+      "title": "Christmas Lights",
+      "artist": "Coldplay",
+      "videoId": "z1rYmzQ8C9Q",
+      "embedUrl": "https://www.youtube.com/embed/z1rYmzQ8C9Q"
+    },
+    {
+      "title": "This Christmas",
+      "artist": "Donny Hathaway",
+      "videoId": "PhKVSZsRxQM",
+      "embedUrl": "https://www.youtube.com/embed/PhKVSZsRxQM"
+    },
+    {
+      "title": "Merry Christmas",
+      "artist": "Ed Sheeran & Elton John",
+      "videoId": "Q_yuO8UNGmY",
+      "embedUrl": "https://www.youtube.com/embed/Q_yuO8UNGmY"
+    },
+    {
+      "title": "Driving Home For Christmas",
+      "artist": "Chris Rea",
+      "videoId": "uSjq7x67kzM",
+      "embedUrl": "https://www.youtube.com/embed/uSjq7x67kzM"
+    },
+    {
+      "title": "Please Come Home For Christmas",
+      "artist": "Eagles",
+      "videoId": "7Rv3wfwIVBc",
+      "embedUrl": "https://www.youtube.com/embed/7Rv3wfwIVBc"
+    },
+    {
+      "title": "DJ Play a Christmas Song",
+      "artist": "Cher",
+      "videoId": "-Z6AnCRjWX0",
+      "embedUrl": "https://www.youtube.com/embed/-Z6AnCRjWX0"
+    },
+    {
+      "title": "I Wish It Could Be Christmas Everyday",
+      "artist": "Wizzard",
+      "videoId": "IJPc7esgvsA",
+      "embedUrl": "https://www.youtube.com/embed/IJPc7esgvsA"
+    },
+    {
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams",
       "videoId": "cbZTfrhcamA",
       "embedUrl": "https://www.youtube.com/embed/cbZTfrhcamA"
     },
     {
+      "title": "Feliz Navidad",
+      "artist": "The Tenors",
+      "videoId": "4eY3SfWYI4I",
+      "embedUrl": "https://www.youtube.com/embed/4eY3SfWYI4I"
+    },
+    {
+      "title": "Wonderful Christmastime",
+      "artist": "Straight No Chaser feat. Paul McCartney",
+      "videoId": "tY3MAguzzKA",
+      "embedUrl": "https://www.youtube.com/embed/tY3MAguzzKA"
+    },
+    {
+      "title": "The Christmas Song (Merry Christmas To You)",
+      "artist": "Nat King Cole",
+      "videoId": "wKhRnZZ0cJI",
+      "embedUrl": "https://www.youtube.com/embed/wKhRnZZ0cJI"
+    },
+    {
+      "title": "Under the Tree (from “That Christmas”) | Official Music Video",
+      "artist": "Ed Sheeran",
+      "videoId": "nBCkXe3ZfoI",
+      "embedUrl": "https://www.youtube.com/embed/nBCkXe3ZfoI"
+    },
+    {
+      "title": "White Christmas",
+      "artist": "The Drifters",
+      "videoId": "d69vjlOw3Nw",
+      "embedUrl": "https://www.youtube.com/embed/d69vjlOw3Nw"
+    },
+    {
+      "title": "Santa Tell Me",
+      "artist": "Ariana Grande",
+      "videoId": "nlR0MkrRklg",
+      "embedUrl": "https://www.youtube.com/embed/nlR0MkrRklg"
+    },
+    {
+      "title": "Mistletoe",
+      "artist": "Justin Bieber",
+      "videoId": "LUjn3RpkcKY",
+      "embedUrl": "https://www.youtube.com/embed/LUjn3RpkcKY"
+    },
+    {
+      "title": "XMAS",
+      "artist": "Kylie Minogue",
+      "videoId": "3B5Zcou91yA",
+      "embedUrl": "https://www.youtube.com/embed/3B5Zcou91yA"
+    },
+    {
+      "title": "HAPPY XMAS (WAR IS OVER). (Ultimate Mix, 2020) John & Yoko Plastic Ono Band + Harlem Community Choir",
+      "artist": "",
+      "videoId": "yN4Uu0OlmTg",
+      "embedUrl": "https://www.youtube.com/embed/yN4Uu0OlmTg"
+    },
+    {
+      "title": "Christmas Without You",
+      "artist": "Ava Max",
+      "videoId": "5W6Is98o510",
+      "embedUrl": "https://www.youtube.com/embed/5W6Is98o510"
+    },
+    {
+      "title": "Jingle Bells",
+      "artist": "",
+      "videoId": "-aQw3DoGuqs",
+      "embedUrl": "https://www.youtube.com/embed/-aQw3DoGuqs"
+    },
+    {
+      "title": "Silent Night (Claymation Video)",
+      "artist": "Teddy Swims",
+      "videoId": "fvNC-kPKWqQ",
+      "embedUrl": "https://www.youtube.com/embed/fvNC-kPKWqQ"
+    },
+    {
+      "title": "Deck The Halls",
+      "artist": "Nat King Cole",
+      "videoId": "kORRidv-p0Y",
+      "embedUrl": "https://www.youtube.com/embed/kORRidv-p0Y"
+    },
+    {
+      "title": "O Holy Night",
+      "artist": "Ravyn Lenae",
+      "videoId": "HgNDgy618lU",
+      "embedUrl": "https://www.youtube.com/embed/HgNDgy618lU"
+    },
+    {
+      "title": "Blue Christmas",
+      "artist": "Elvis Presley",
+      "videoId": "B6WnnZRSKYs",
+      "embedUrl": "https://www.youtube.com/embed/B6WnnZRSKYs"
+    },
+    {
+      "title": "Kesha — Holiday Road [HQ]",
+      "artist": "",
+      "videoId": "ozfm3h2fsfI",
+      "embedUrl": "https://www.youtube.com/embed/ozfm3h2fsfI"
+    },
+    {
+      "title": "You’re Christmas To Me [Amazon Music Original]",
+      "artist": "Sam Ryder",
+      "videoId": "GhRJJ0PEXVc",
+      "embedUrl": "https://www.youtube.com/embed/GhRJJ0PEXVc"
+    },
+    {
+      "title": "Take Me Home For Christmas",
+      "artist": "Dan + Shay",
+      "videoId": "4QJKhKNWy5o",
+      "embedUrl": "https://www.youtube.com/embed/4QJKhKNWy5o"
+    },
+    {
+      "title": "Santa Claus is Coming to Town (feat. Frank Sinatra) (Visualiser)",
+      "artist": "Kylie Minogue",
+      "videoId": "2ssAl9Ja5DY",
+      "embedUrl": "https://www.youtube.com/embed/2ssAl9Ja5DY"
+    },
+    {
+      "title": "Cuddle Up, Cozy Down Christmas (with Michael Bublé)",
+      "artist": "Dolly Parton",
+      "videoId": "ClqKogp7cCk",
+      "embedUrl": "https://www.youtube.com/embed/ClqKogp7cCk"
+    },
+    {
+      "title": "Run Rudolph Run",
+      "artist": "Chuck Berry",
+      "videoId": "YiadNVhaGwk",
+      "embedUrl": "https://www.youtube.com/embed/YiadNVhaGwk"
+    },
+    {
+      "title": "O Holy Night [OFFICIAL AUDIO]",
+      "artist": "Josh Groban",
+      "videoId": "hJw-ey1DPRA",
+      "embedUrl": "https://www.youtube.com/embed/hJw-ey1DPRA"
+    },
+    {
+      "title": "I've Got My Love to Keep Me Warm",
+      "artist": "The Tenors",
+      "videoId": "eH8fEgMF7WQ",
+      "embedUrl": "https://www.youtube.com/embed/eH8fEgMF7WQ"
+    },
+    {
+      "title": "Winter Wonderland",
+      "artist": "Michael Bublé",
+      "videoId": "oIKt5p3UmXg",
+      "embedUrl": "https://www.youtube.com/embed/oIKt5p3UmXg"
+    },
+    {
+      "title": "You Make It Feel Like Christmas ft. Blake Shelton",
+      "artist": "Gwen Stefani",
+      "videoId": "3ZT9_H4-hbM",
+      "embedUrl": "https://www.youtube.com/embed/3ZT9_H4-hbM"
+    },
+    {
+      "title": "The First Noël (feat. Faith Hill)",
+      "artist": "Josh Groban",
+      "videoId": "FDeOmxccsD0",
+      "embedUrl": "https://www.youtube.com/embed/FDeOmxccsD0"
+    },
+    {
+      "title": "Christmas Eve / Sarajevo 12/24 (Instrumental) [2016 Remaster]",
+      "artist": "",
+      "videoId": "Sy5oSsfD9NI",
+      "embedUrl": "https://www.youtube.com/embed/Sy5oSsfD9NI"
+    },
+    {
+      "title": "Have Yourself A Merry Little Christmas",
+      "artist": "Michael Bublé",
+      "videoId": "l3l83C-we-k",
+      "embedUrl": "https://www.youtube.com/embed/l3l83C-we-k"
+    },
+    {
+      "title": "Pure Imagination",
+      "artist": "Griff",
+      "videoId": "iM-n3s6SD2U",
+      "embedUrl": "https://www.youtube.com/embed/iM-n3s6SD2U"
+    },
+    {
       "title": "Silent Night",
-      "artist": "Bing Crosby",
-      "year": 1935,
+      "artist": "Michael Bublé",
       "videoId": "-iZGh91-v7Y",
       "embedUrl": "https://www.youtube.com/embed/-iZGh91-v7Y"
     },
     {
-      "title": "A bärige Weihnacht",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Christmas (Baby Please Come Home) [with Darlene Love]",
+      "artist": "Cher",
+      "videoId": "ZzUgaMbe_0Q",
+      "embedUrl": "https://www.youtube.com/embed/ZzUgaMbe_0Q"
     },
     {
-      "title": "Advent, Advent, ein Lichtlein brennt",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Santa's Coming For Us",
+      "artist": "Sia",
+      "videoId": "V3EYjVPRClU",
+      "embedUrl": "https://www.youtube.com/embed/V3EYjVPRClU"
     },
     {
-      "title": "Advent, Advent, ein Lichtlein brennt[7]",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Baby It's Cold Outside",
+      "artist": "Idina Menzel & Michael Bublé",
+      "videoId": "6bbuBubZ1yE",
+      "embedUrl": "https://www.youtube.com/embed/6bbuBubZ1yE"
     },
     {
-      "title": "Am Weihnachtsbaum die Lichter brennen[4][7]",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Santa Baby",
+      "artist": "Kylie Minogue",
+      "videoId": "y1R4t5xfvO4",
+      "embedUrl": "https://www.youtube.com/embed/y1R4t5xfvO4"
     },
     {
-      "title": "Auf einmal (Weihnachtsschlager)[13]",
-      "artist": "Traditional",
-      "year": 0
+      "title": "My Only Wish (This Year)",
+      "artist": "Britney Spears",
+      "videoId": "mbGjV4fGAtk",
+      "embedUrl": "https://www.youtube.com/embed/mbGjV4fGAtk"
     },
     {
-      "title": "Backen für den Weihnachtsmann",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Together This Christmas (Amazon Original)",
+      "artist": "Maisie Peters",
+      "videoId": "0FTMpAEHz1Q",
+      "embedUrl": "https://www.youtube.com/embed/0FTMpAEHz1Q"
     },
     {
-      "title": "Bald kommt die Weihnacht",
-      "artist": "Traditional",
-      "year": 0
+      "title": "2000 Miles",
+      "artist": "Pretenders",
+      "videoId": "AEyGZlBdkaA",
+      "embedUrl": "https://www.youtube.com/embed/AEyGZlBdkaA"
     },
     {
-      "title": "Bald nun ist Weihnachtszeit[7]",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Officially Christmas",
+      "artist": "Dan + Shay",
+      "videoId": "GqUp5K_sHd0",
+      "embedUrl": "https://www.youtube.com/embed/GqUp5K_sHd0"
     },
     {
-      "title": "Besonders, wenn Weihnachten ist",
-      "artist": "Traditional",
-      "year": 0
+      "title": "I Saw Mommy Kissing Santa Claus",
+      "artist": "Jackson 5",
+      "videoId": "O89sPooBhyE",
+      "embedUrl": "https://www.youtube.com/embed/O89sPooBhyE"
     },
     {
-      "title": "Dann ist wieder Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Lonely This Christmas",
+      "artist": "Mud",
+      "videoId": "NJ6kJ7GWtv0",
+      "embedUrl": "https://www.youtube.com/embed/NJ6kJ7GWtv0"
     },
     {
-      "title": "Das Gefühl der Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Maybe This Christmas",
+      "artist": "Michael Bublé, Carly Pearce",
+      "videoId": "fMAlTDQT_9k",
+      "embedUrl": "https://www.youtube.com/embed/fMAlTDQT_9k"
     },
     {
-      "title": "Das Lichtermeer auf dem Weihnachtsmarkt",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Merry Xmas Everybody",
+      "artist": "Anne Marie",
+      "videoId": "q9j_9Y1YCiY",
+      "embedUrl": "https://www.youtube.com/embed/q9j_9Y1YCiY"
     },
     {
-      "title": "Das Weihnachts-ABC",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Mistletoe And Wine",
+      "artist": "Cliff Richard",
+      "videoId": "BxogPd1kPtA",
+      "embedUrl": "https://www.youtube.com/embed/BxogPd1kPtA"
     },
     {
-      "title": "Das Wunder der Weihnacht",
-      "artist": "Traditional",
-      "year": 0
+      "title": "This Time of Year",
+      "artist": "Kylie Minogue",
+      "videoId": "5cxYkRdQhVU",
+      "embedUrl": "https://www.youtube.com/embed/5cxYkRdQhVU"
     },
     {
-      "title": "Denn es ist Weihnacht",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Driving Home for Christmas",
+      "artist": "Dasha",
+      "videoId": "qkN-ZN-JRYg",
+      "embedUrl": "https://www.youtube.com/embed/qkN-ZN-JRYg"
     },
     {
-      "title": "Denn es ist Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Rest Of Our Days",
+      "artist": "Ella Henderson & Cian Ducrot",
+      "videoId": "wYJCB6pGz-c",
+      "embedUrl": "https://www.youtube.com/embed/wYJCB6pGz-c"
     },
     {
-      "title": "Der verlassene Tannenbaum",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Do You Hear What I Hear?",
+      "artist": "Bing Crosby",
+      "videoId": "Vs9FPx3_Slk",
+      "embedUrl": "https://www.youtube.com/embed/Vs9FPx3_Slk"
     },
     {
-      "title": "Der Weihnachtsmann hat lange blonde Haare",
-      "artist": "Traditional",
-      "year": 0
+      "title": "You're A Mean One, Mr. Grinch",
+      "artist": "",
+      "videoId": "60CYXuc7ATk",
+      "embedUrl": "https://www.youtube.com/embed/60CYXuc7ATk"
     },
     {
-      "title": "Der Weihnachtsmann kommt heute in die Stadt",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Michael Bublé",
+      "videoId": "mBycW6iu8GM",
+      "embedUrl": "https://www.youtube.com/embed/mBycW6iu8GM"
     },
     {
-      "title": "Der Weihnachtsmann sah aus wie Papa",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Joy To The World",
+      "artist": "Nat King Cole",
+      "videoId": "jgAZVgfUxcg",
+      "embedUrl": "https://www.youtube.com/embed/jgAZVgfUxcg"
     },
     {
-      "title": "Dir schenk ich mein Herz zur Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Stay Another Day",
+      "artist": "",
+      "videoId": "bKpIgpnIVjk",
+      "embedUrl": "https://www.youtube.com/embed/bKpIgpnIVjk"
     },
     {
-      "title": "Drei Wünsche vom Glück – Weihnachtslied",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Everybody's Home For Christmas",
+      "artist": "Lea Heart",
+      "videoId": "lPzh8fX2leM",
+      "embedUrl": "https://www.youtube.com/embed/lPzh8fX2leM"
     },
     {
-      "title": "Du bist mein Weihnachtsstern",
-      "artist": "Traditional",
-      "year": 0
+      "title": "merry christmas darling",
+      "artist": "christina perri",
+      "videoId": "ydhiAOt9364",
+      "embedUrl": "https://www.youtube.com/embed/ydhiAOt9364"
     },
     {
-      "title": "Du lieber Weihnachtsmann",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Christmas Saves The Year",
+      "artist": "Twenty One Pilots",
+      "videoId": "ByK84WFMaJw",
+      "embedUrl": "https://www.youtube.com/embed/ByK84WFMaJw"
     },
     {
-      "title": "Eine Weihnachtsparty",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Santa Claus Llegó a La Ciudad",
+      "artist": "",
+      "videoId": "a1l8k9vUrLc",
+      "embedUrl": "https://www.youtube.com/embed/a1l8k9vUrLc"
     },
     {
-      "title": "Ein Engel in der Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Michael Buble",
+      "artist": "I'll be home for christmas",
+      "videoId": "8t_forzHXzE",
+      "embedUrl": "https://www.youtube.com/embed/8t_forzHXzE"
     },
     {
-      "title": "Eine Muh, eine Mäh (Der Weihnachtsmann kommt/Wenn der Weihnachtsbaum uns lacht)",
-      "artist": "Traditional",
-      "year": 0
+      "title": "oíche chiúin (silent night)",
+      "artist": "",
+      "videoId": "f22j1cRUXBE",
+      "embedUrl": "https://www.youtube.com/embed/f22j1cRUXBE"
     },
     {
-      "title": "Ein Stern zur Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Lily Allen | Somewhere Only We Know (John Lewis Christmas Advert)",
+      "artist": "",
+      "videoId": "mer6X7nOY_o",
+      "embedUrl": "https://www.youtube.com/embed/mer6X7nOY_o"
     },
     {
-      "title": "Ein Weihnachtslied aus fernen Kindertagen",
-      "artist": "Traditional",
-      "year": 0
+      "title": "What If I Call (Merry Christmas, i miss you)",
+      "artist": "",
+      "videoId": "gwmIfKy7kEQ",
+      "embedUrl": "https://www.youtube.com/embed/gwmIfKy7kEQ"
     },
     {
-      "title": "Endlich Weihnacht",
-      "artist": "Traditional",
-      "year": 0
+      "title": "The Little Drummer Boy",
+      "artist": "Bing Crosby",
+      "videoId": "7oTdKkytYK8",
+      "embedUrl": "https://www.youtube.com/embed/7oTdKkytYK8"
     },
     {
-      "title": "Endlich Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Christmas in New England",
+      "artist": "Ryan Peter Murphy",
+      "videoId": "7wK30dY6w-k",
+      "embedUrl": "https://www.youtube.com/embed/7wK30dY6w-k"
     },
     {
-      "title": "Es ist Weihnachtstag",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Where Are You Christmas (From \"Dr. Seuss' How The Grinch Stole Christmas\" Soundtrack)",
+      "artist": "",
+      "videoId": "P1qXL1cEgi4",
+      "embedUrl": "https://www.youtube.com/embed/P1qXL1cEgi4"
     },
     {
-      "title": "Es blüht eine Rose zur Weihnachtszeit (Christrosenlied)",
-      "artist": "Traditional",
-      "year": 0
+      "title": "All I Want For Christmas Is You",
+      "artist": "VICTORIA x Aleksander Dębicz",
+      "videoId": "hmRkwbFOFVQ",
+      "embedUrl": "https://www.youtube.com/embed/hmRkwbFOFVQ"
     },
     {
-      "title": "Es ist Weihnacht",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Believe [OFFICIAL AUDIO]",
+      "artist": "Josh Groban",
+      "videoId": "2xttF0lM_Wk",
+      "embedUrl": "https://www.youtube.com/embed/2xttF0lM_Wk"
     },
     {
-      "title": "Es ist Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Baby It's Cold Outside (feat. Meghan Trainor)",
+      "artist": "Brett Eldredge",
+      "videoId": "Rpg7-ab_F7s",
+      "embedUrl": "https://www.youtube.com/embed/Rpg7-ab_F7s"
     },
     {
-      "title": "Frohe Weihnacht",
-      "artist": "Traditional",
-      "year": 0
+      "title": "1 Wish",
+      "artist": "Ava Max",
+      "videoId": "0G7HpFyEBVM",
+      "embedUrl": "https://www.youtube.com/embed/0G7HpFyEBVM"
     },
     {
-      "title": "Frohe Weihnacht mein Engel",
-      "artist": "Traditional",
-      "year": 0
+      "title": "White Christmas",
+      "artist": "Say Now",
+      "videoId": "o6kC3kroZHM",
+      "embedUrl": "https://www.youtube.com/embed/o6kC3kroZHM"
     },
     {
-      "title": "Fröhliche, fröhliche Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Jingle Bell Rock",
+      "artist": "Blake Shelton",
+      "videoId": "DnAFX3pvZaY",
+      "embedUrl": "https://www.youtube.com/embed/DnAFX3pvZaY"
     },
     {
-      "title": "Fröhliche Weihnacht",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Who Would Imagine A King",
+      "artist": "",
+      "videoId": "2G8cyUwgS1E",
+      "embedUrl": "https://www.youtube.com/embed/2G8cyUwgS1E"
     },
     {
-      "title": "Fröhliche Weihnacht (Macht Euch bereit)",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Under The Mistletoe",
+      "artist": "Kelly Clarkson and Brett Eldredge",
+      "videoId": "SgxPUe4dQ74",
+      "embedUrl": "https://www.youtube.com/embed/SgxPUe4dQ74"
     },
     {
-      "title": "Fröhliche Weihnacht überall[4]",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Merry Xmas Everybody",
+      "artist": "Slade",
+      "videoId": "PTslBTBl1X8",
+      "embedUrl": "https://www.youtube.com/embed/PTslBTBl1X8"
     },
     {
-      "title": "Guten Abend, schön Abend, es weihnachtet schon",
-      "artist": "Traditional",
-      "year": 0
+      "title": "The Power of Love",
+      "artist": "Gabrielle Aplin",
+      "videoId": "zNpeK7sDLzE",
+      "embedUrl": "https://www.youtube.com/embed/zNpeK7sDLzE"
     },
     {
-      "title": "Heut ist Tanz unterm Weihnachtsbaum",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Carol of The Bells (Music Video)",
+      "artist": "George Winston",
+      "videoId": "rlH6MIua3lw",
+      "embedUrl": "https://www.youtube.com/embed/rlH6MIua3lw"
     },
     {
-      "title": "Ich denk an Weihnachten",
-      "artist": "Traditional",
-      "year": 0
+      "title": "Think of Christmas (From \"Happiest Season\")",
+      "artist": "Anne-Marie",
+      "videoId": "n_OuJnQnwFE",
+      "embedUrl": "https://www.youtube.com/embed/n_OuJnQnwFE"
     },
     {
-      "title": "Ich fuhr Weihnachten nach Hause",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Ich glaube noch immer an den Weihnachtsmann",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Im Weihnachtsland",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "In der Weihnachtsbäckerei",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "In uns’rer Stadt ist Weihnachtsmarkt",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "It’s Christmas",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Jedes Jahr, wenn Weihnachten ist",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Kleine Kinder, große Kinder (Das Adventskalenderlied)",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Komm in meine Weihnachtsträume",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Letztes Jahr an Weihnachten\n(Last Christmas)",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Lieber guter Weihnachtsmann",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Lied vom Weihnachtsmann",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Manchmal denk’ ich, es gibt keine Weihnacht",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Merry Christmas allerseits",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Merry Christmas, mein Schatz",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Merry Xmas",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Morgen kommt der Weihnachtsmann",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Nichts ist so schön wie Weihnachten",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "O du fröhliche[11][4]",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "O du schöne Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "O selicha Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "O Tannenbaum",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "O Tannenbaum, du trägst ein’ grünen Zweig",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Schenk mir dein Herz zum Weihnachtsfest",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "Schneeflöckchen, Weißröckchen",
-      "artist": "Traditional",
-      "year": 0
-    },
-    {
-      "title": "So viel Heimlichkeit in der Weihnachtszeit",
-      "artist": "Traditional",
-      "year": 0
+      "title": "What Christmas Means to Me [with Stevie Wonder]",
+      "artist": "Cher",
+      "videoId": "TShCxqvqE3s",
+      "embedUrl": "https://www.youtube.com/embed/TShCxqvqE3s"
     }
   ],
   "onehitwonder": [
