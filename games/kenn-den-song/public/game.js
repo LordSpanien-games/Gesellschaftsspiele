@@ -366,13 +366,15 @@ function updateCurrentPlayerIndicator() {
 function updateGuessUI(targetType) {
   state.targetType = targetType;
 
+  var isKlassik = selectedCategory() === 'klassik';
+
   var labels = {
     'title': 'Songtitel',
-    'artist': 'Interpret/Komponist',
-    'year': 'Jahr (genau)',
-    'decade': 'Jahrzehnt (z.B. 1980)',
-    'year-plus-5': 'Jahr (±5 Jahre)',
-    'year-plus-10': 'Jahr (±10 Jahre)'
+    'artist': isKlassik ? 'Komponist' : 'Interpret/Komponist',
+    'year': isKlassik ? 'Jahr (Uraufführung)' : 'Jahr (genau)',
+    'decade': isKlassik ? 'Jahrzehnt (Uraufführung, z.B. 1780)' : 'Jahrzehnt (z.B. 1980)',
+    'year-plus-5': isKlassik ? 'Jahr (Uraufführung, ±5 Jahre)' : 'Jahr (±5 Jahre)',
+    'year-plus-10': isKlassik ? 'Jahr (Uraufführung, ±10 Jahre)' : 'Jahr (±10 Jahre)'
   };
 
   var display = el('target-type-display');
@@ -400,7 +402,9 @@ function updateGuessUI(targetType) {
   // Hinweis am Jahres-Eingabefeld je nach Ziel
   var yearInput = el('guess-year');
   if (yearInput) {
-    if (targetType === 'decade') {
+    if (isKlassik) {
+      yearInput.placeholder = 'z.B. 1791 (Uraufführung)';
+    } else if (targetType === 'decade') {
       yearInput.placeholder = 'z.B. 1984 (Jahrzehnt zaehlt)';
     } else if (targetType === 'year-plus-5') {
       yearInput.placeholder = 'z.B. 1991 (±5 Jahre)';
