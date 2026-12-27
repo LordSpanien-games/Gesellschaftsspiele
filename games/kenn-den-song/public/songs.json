@@ -3426,7 +3426,9 @@
     {
       "title": "Jingle Bells",
       "artist": "Traditional",
-      "year": 1857
+      "year": 1857,
+      "videoId": "yR8xNnShv24",
+      "embedUrl": "https://www.youtube.com/embed/yR8xNnShv24"
     },
     {
       "title": "White Christmas",
@@ -3436,12 +3438,16 @@
     {
       "title": "Silent Night",
       "artist": "Traditional",
-      "year": 1818
+      "year": 1818,
+      "videoId": "Crs0hSSpMv4",
+      "embedUrl": "https://www.youtube.com/embed/Crs0hSSpMv4"
     },
     {
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
-      "year": 1990
+      "year": 1990,
+      "videoId": "fRyhqobl0sk",
+      "embedUrl": "https://www.youtube.com/embed/fRyhqobl0sk"
     },
     {
       "title": "Jingle Bell Rock",
@@ -3454,67 +3460,93 @@
     {
       "title": "Winter Wonderland",
       "artist": "Cole Porter",
-      "year": 1935
+      "year": 1935,
+      "videoId": "4eKHvQRg3-s",
+      "embedUrl": "https://www.youtube.com/embed/4eKHvQRg3-s"
     },
     {
       "title": "Rudolph the Red-Nosed Reindeer",
       "artist": "Gene Autry",
-      "year": 1949
+      "year": 1949,
+      "videoId": "17vAzrb_8vM",
+      "embedUrl": "https://www.youtube.com/embed/17vAzrb_8vM"
     },
     {
       "title": "O Holy Night",
       "artist": "Traditional",
-      "year": 1842
+      "year": 1842,
+      "videoId": "BEJmP8T07JU",
+      "embedUrl": "https://www.youtube.com/embed/BEJmP8T07JU"
     },
     {
       "title": "Hallelujah",
       "artist": "Leonard Cohen",
-      "year": 1974
+      "year": 1974,
+      "videoId": "YrLk4vdY28Q",
+      "embedUrl": "https://www.youtube.com/embed/YrLk4vdY28Q"
     },
     {
       "title": "Joy to the World",
       "artist": "Charles Wesley",
-      "year": 1741
+      "year": 1741,
+      "videoId": "6fPn6aqgZBA",
+      "embedUrl": "https://www.youtube.com/embed/6fPn6aqgZBA"
     },
     {
       "title": "Last Christmas",
       "artist": "Wham!",
-      "year": 0
+      "year": 0,
+      "videoId": "E8gmARGvPlI",
+      "embedUrl": "https://www.youtube.com/embed/E8gmARGvPlI"
     },
     {
       "title": "White Christmas",
       "artist": "Bing Crosby",
-      "year": 0
+      "year": 0,
+      "videoId": "Zps_S-297lg",
+      "embedUrl": "https://www.youtube.com/embed/Zps_S-297lg"
     },
     {
       "title": "Driving Home for Christmas",
       "artist": "Chris Rea",
-      "year": 0
+      "year": 0,
+      "videoId": "uSjq7x67kzM",
+      "embedUrl": "https://www.youtube.com/embed/uSjq7x67kzM"
     },
     {
       "title": "Happy Xmas (War Is Over)",
       "artist": "John Lennon & Yoko Ono",
-      "year": 0
+      "year": 0,
+      "videoId": "s8jtfgvSCJ4",
+      "embedUrl": "https://www.youtube.com/embed/s8jtfgvSCJ4"
     },
     {
       "title": "Have Yourself a Merry Little Christmas",
       "artist": "Frank Sinatra",
-      "year": 0
+      "year": 0,
+      "videoId": "x4P411-uyAU",
+      "embedUrl": "https://www.youtube.com/embed/x4P411-uyAU"
     },
     {
       "title": "The Christmas Song",
       "artist": "Nat King Cole",
-      "year": 0
+      "year": 0,
+      "videoId": "Oqpyfa2EmzQ",
+      "embedUrl": "https://www.youtube.com/embed/Oqpyfa2EmzQ"
     },
     {
       "title": "Do They Know It's Christmas?",
       "artist": "Band Aid",
-      "year": 0
+      "year": 0,
+      "videoId": "XsCbFpn7fDo",
+      "embedUrl": "https://www.youtube.com/embed/XsCbFpn7fDo"
     },
     {
       "title": "Feliz Navidad",
       "artist": "José Feliciano",
-      "year": 0
+      "year": 0,
+      "videoId": "0UVUW11FENs",
+      "embedUrl": "https://www.youtube.com/embed/0UVUW11FENs"
     },
     {
       "title": "Thank God It's Christmas",
