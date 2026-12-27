@@ -73,15 +73,17 @@ function startResolveCountdown() {
   clearResolveTimer();
   state.resolveSecondsLeft = RESOLVE_SECONDS;
   el('timer-info').textContent = 'Noch ' + RESOLVE_SECONDS + ' Sekunden zum Raten!';
+  var deadline = Date.now() + RESOLVE_SECONDS * 1000;
   state.resolveTimer = setInterval(function () {
-    state.resolveSecondsLeft -= 1;
-    if (state.resolveSecondsLeft <= 0) {
+    var left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+    if (left <= 0) {
       clearResolveTimer();
       resolveSong();
       return;
     }
-    el('timer-info').textContent = 'Noch ' + state.resolveSecondsLeft + ' Sekunden zum Raten!';
-  }, 1000);
+    state.resolveSecondsLeft = left;
+    el('timer-info').textContent = 'Noch ' + left + ' Sekunden zum Raten!';
+  }, 250);
 }
 
 /**
@@ -482,6 +484,9 @@ function startGame() {
     state.teamScores = { A: 0, B: 0 };
   }
 
+  // "Laufdauer"-Eingabe aus dem Settings parsen (null = Ganze Dauer)
+  state.durationLimit = parseDurationInput();
+
   // Rateziel zufällig wählen und UI aktualisieren
   var initialTarget = pickRandomTargetType();
   updateGuessUI(initialTarget);
@@ -545,13 +550,15 @@ function nextRound() {
   state.player = KDS.createPlayer(playerSource, song, onSongEnd, state.durationLimit);
   state.active = true;
 
-  // Song-Timer starten: zählt verbrachte Sekunden während des Spiels
-  state.elapsed = 0;
-  el('timer-info').textContent = KDS.formatTime(0);
-  state.ticker = setInterval(function () {
-    state.elapsed += 1;
-    el('timer-info').textContent = KDS.formatTime(state.elapsed);
-  }, 1000);
+  // Song-Timer starten: zählt verbrachte Sekunden (abgeleitet von der echten Zeit,
+    // damit setInterval-Drift kein Einfluss hat)
+    state.elapsed = 0;
+    el('timer-info').textContent = KDS.formatTime(0);
+    var tickerStartAt = Date.now();
+    state.ticker = setInterval(function () {
+      state.elapsed = Math.floor((Date.now() - tickerStartAt) / 1000);
+      el('timer-info').textContent = KDS.formatTime(state.elapsed);
+    }, 250);
 }
 
 /**
