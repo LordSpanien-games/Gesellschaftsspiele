@@ -464,8 +464,16 @@ function startGame() {
     return;
   }
 
-  // Songs in Queue setzen und erste Runde beginnen
-  state.queue = list;
+  // Runden-Anzahl aus dem Settings-Feld lesen
+  var roundsInput = parseInt(el('rounds').value, 10);
+  if (!isNaN(roundsInput) && roundsInput >= 1) {
+    state.rounds = Math.min(roundsInput, 50);
+  } else {
+    state.rounds = 5;
+  }
+
+  // Songs mischen und in Queue setzen, dann erste Runde beginnen
+  state.queue = KDS.shuffle(list).slice(0, state.rounds);
   state.index = 0;
   state.score = 0;
   state.resolveDone = false;
