@@ -115,9 +115,8 @@ def main():
         summary_total[genre] = total
         summary_kept[genre] = len(kept)
         summary_omitted[genre] = len(omitted)
-        # Write genre file
-        out_dir = os.path.join(PUBLIC_DIR, "genre_")
-        os.makedirs(out_dir, exist_ok=True)
+        # Write genre files directly next to songs.json
+        out_dir = PUBLIC_DIR
         out_file = os.path.join(out_dir, f"genre_{genre}.json")
         with open(out_file, "w", encoding="utf-8") as f:
             json.dump(kept, f, ensure_ascii=False, indent=2)
