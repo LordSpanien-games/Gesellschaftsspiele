@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "year": 1991,
+    "tags": [
+      "onehitwonder",
+      "alternative rock"
+    ],
+    "videoId": "hTWKbfoikeg",
+    "guessable": true
+  },
+  {
+    "title": "Never Gonna Give You Up",
+    "artist": "Ricky Martin",
+    "year": 1997,
+    "tags": [
+      "onehitwonder",
+      "pop"
+    ],
+    "videoId": "dQw4w9WgXcQ",
+    "guessable": true
+  },
+  {
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "year": 1983,
+    "tags": [
+      "onehitwonder",
+      "pop"
+    ],
+    "videoId": "Zi_XLOBDo_Y",
+    "guessable": true
+  },
+  {
+    "title": "Despacito",
+    "artist": "Luis Fonsi feat. Daddy Yankee",
+    "year": 2017,
+    "tags": [
+      "onehitwonder",
+      "latin"
+    ],
+    "videoId": "kJQP7kiw5Fk",
+    "guessable": true
+  },
+  {
+    "title": "GANGNAM STYLE(강남스타일) M/V",
+    "artist": "PSY",
+    "year": 2012,
+    "tags": [
+      "onehitwonder"
+    ],
+    "videoId": "9bZkp7q19f0",
+    "guessable": true
+  }
+]

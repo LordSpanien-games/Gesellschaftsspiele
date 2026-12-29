@@ -1,0 +1,29 @@
+{
+  "total_entries_processed_per_genre": {
+    "international": 969,
+    "deutsch": 396,
+    "klassik": 0,
+    "soundtrack": 367,
+    "allgemeine": 400,
+    "weihnachten": 319,
+    "onehitwonder": 517
+  },
+  "kept_entries_per_genre": {
+    "international": 39,
+    "deutsch": 1,
+    "klassik": 0,
+    "soundtrack": 0,
+    "allgemeine": 15,
+    "weihnachten": 138,
+    "onehitwonder": 5
+  },
+  "omitted_entries_per_genre": {
+    "international": 930,
+    "deutsch": 395,
+    "klassik": 0,
+    "soundtrack": 367,
+    "allgemeine": 385,
+    "weihnachten": 181,
+    "onehitwonder": 512
+  }
+}
