@@ -225,21 +225,21 @@
           result.titleOk = matches(gTitle, song.title);
           result.artistOk = matches(gArtist, song.artist);
           result.yearOk = !isNaN(guessYear) && !isNaN(year) ? String(guessYear) === String(year) : false;
-          result.points = (result.titleOk ? 2 : 0) + (result.artistOk ? 1 : 0) + (result.yearOk ? 1 : 0);
+          result.points = result.titleOk ? 3 : 0;
           break;
 
         case 'artist':
           result.titleOk = matches(gTitle, song.title);
           result.artistOk = matches(gArtist, song.artist);
           result.yearOk = !isNaN(guessYear) && !isNaN(year) ? String(guessYear) === String(year) : false;
-          result.points = (result.titleOk ? 2 : 0) + (result.artistOk ? 1 : 0) + (result.yearOk ? 1 : 0);
+          result.points = result.artistOk ? 3 : 0;
           break;
 
         case 'year':
           result.titleOk = matches(gTitle, song.title);
           result.artistOk = matches(gArtist, song.artist);
           result.yearOk = !isNaN(guessYear) && !isNaN(year) ? String(guessYear) === String(year) : false;
-          result.points = (result.titleOk ? 2 : 0) + (result.artistOk ? 1 : 0) + (result.yearOk ? 1 : 0);
+          result.points = result.yearOk ? 3 : 0;
           break;
 
         case 'decade':
