@@ -139,13 +139,13 @@
     {
       "title": "Sugar (Official Music Video)",
       "artist": "Maroon 5",
-      "year": "",
+      "year": 2015,
       "tags": [
         "international"
       ],
       "videoId": "09R8_2nJtjg",
       "embedUrl": "https://www.youtube.com/watch?v=09R8_2nJtjg",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Roar",
@@ -238,7 +238,7 @@
     {
       "title": "Thinking Out Loud (Official Music Video)",
       "artist": "Ed Sheeran",
-      "year": 2017,
+      "year": 2014,
       "tags": [
         "international"
       ],
@@ -315,13 +315,13 @@
     {
       "title": "Shake It Off",
       "artist": "Taylor Swift",
-      "year": "",
+      "year": 2014,
       "tags": [
         "international"
       ],
       "videoId": "nfWlot6h_JM",
       "embedUrl": "https://www.youtube.com/watch?v=nfWlot6h_JM",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Closer (Lyric) ft. Halsey",
@@ -436,13 +436,13 @@
     {
       "title": "Believer (Official Music Video)",
       "artist": "Imagine Dragons",
-      "year": "",
+      "year": 2017,
       "tags": [
         "international"
       ],
       "videoId": "7wtfhZwyrcc",
       "embedUrl": "https://www.youtube.com/watch?v=7wtfhZwyrcc",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "On The Floor (Official Music Video)",
@@ -480,7 +480,7 @@
     {
       "title": "Rolling in the Deep (Official Music Video)",
       "artist": "Adele",
-      "year": 2015,
+      "year": 2011,
       "tags": [
         "international"
       ],
@@ -568,13 +568,13 @@
     {
       "title": "Somebody That I Used To Know (feat. Kimbra) [Official Music Video]",
       "artist": "Gotye",
-      "year": "",
+      "year": 2011,
       "tags": [
         "international"
       ],
       "videoId": "8UVNT4wvIGY",
       "embedUrl": "https://www.youtube.com/watch?v=8UVNT4wvIGY",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Ring, Ring | Official Video",
@@ -623,7 +623,7 @@
     {
       "title": "Someone Like You (Official Music Video)",
       "artist": "Adele",
-      "year": 2015,
+      "year": 2011,
       "tags": [
         "international"
       ],
@@ -689,13 +689,13 @@
     {
       "title": "Take On Me (Official Video) [4K]",
       "artist": "a-ha",
-      "year": "",
+      "year": 1985,
       "tags": [
         "international"
       ],
       "videoId": "djV11Xbc914",
       "embedUrl": "https://www.youtube.com/watch?v=djV11Xbc914",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "lovely",
@@ -887,13 +887,13 @@
     {
       "title": "What's Up (Official Music Video)",
       "artist": "4 Non Blondes",
-      "year": "",
+      "year": 1993,
       "tags": [
         "international"
       ],
       "videoId": "6NXnxTNIWkc",
       "embedUrl": "https://www.youtube.com/watch?v=6NXnxTNIWkc",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Hymn For The Weekend (Official Video)",
@@ -1052,13 +1052,13 @@
     {
       "title": "Bad Romance (Official Music Video)",
       "artist": "Lady Gaga",
-      "year": "",
+      "year": 2009,
       "tags": [
         "international"
       ],
       "videoId": "qrO4YZeyl0I",
       "embedUrl": "https://www.youtube.com/watch?v=qrO4YZeyl0I",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Havana (Vertical Video) ft. Young Thug",
@@ -1096,13 +1096,13 @@
     {
       "title": "Sweet Child O' Mine (Official Music Video)",
       "artist": "Guns N' Roses",
-      "year": "",
+      "year": 1987,
       "tags": [
         "international"
       ],
       "videoId": "1w7OgIMMRc4",
       "embedUrl": "https://www.youtube.com/watch?v=1w7OgIMMRc4",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "CAN'T STOP THE FEELING! (from DreamWorks Animation's \"TROLLS\") (Official Video)",
@@ -1129,13 +1129,13 @@
     {
       "title": "Vente Pa' Ca (Official Video) ft. Maluma",
       "artist": "Ricky Martin",
-      "year": 1997,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "iOe6dI2JhgU",
       "embedUrl": "https://www.youtube.com/watch?v=iOe6dI2JhgU",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Cheap Thrills (Performance Edit)",
@@ -1151,13 +1151,13 @@
     {
       "title": "I Will Always Love You (Official 4K Video)",
       "artist": "Whitney Houston",
-      "year": "",
+      "year": 1992,
       "tags": [
         "international"
       ],
       "videoId": "3JWTaaS7LdU",
       "embedUrl": "https://www.youtube.com/watch?v=3JWTaaS7LdU",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Unforgettable ft. Swae Lee",
@@ -1261,13 +1261,13 @@
     {
       "title": "Call Me Maybe",
       "artist": "Carly Rae Jepsen",
-      "year": "",
+      "year": 2012,
       "tags": [
         "international"
       ],
       "videoId": "fWNaR-rxAic",
       "embedUrl": "https://www.youtube.com/watch?v=fWNaR-rxAic",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Animals (Official Video)",
@@ -1349,13 +1349,13 @@
     {
       "title": "Poker Face (Official Music Video)",
       "artist": "Lady Gaga",
-      "year": "",
+      "year": 2009,
       "tags": [
         "international"
       ],
       "videoId": "bESGLojNYSo",
       "embedUrl": "https://www.youtube.com/watch?v=bESGLojNYSo",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "I Want It That Way (Official HD Video)",
@@ -1371,13 +1371,13 @@
     {
       "title": "Never Gonna Give You Up (Official Video) (4K Remaster)",
       "artist": "Rick Astley",
-      "year": 1997,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "dQw4w9WgXcQ",
       "embedUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Love Yourself (PURPOSE : The Movement)",
@@ -1470,13 +1470,13 @@
     {
       "title": "Every Breath You Take (Official Music Video)",
       "artist": "The Police",
-      "year": "",
+      "year": 1983,
       "tags": [
         "international"
       ],
       "videoId": "OMOGaugKpzs",
       "embedUrl": "https://www.youtube.com/watch?v=OMOGaugKpzs",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Adventure Of A Lifetime (Official Video)",
@@ -1613,13 +1613,13 @@
     {
       "title": "God's Plan",
       "artist": "Drake",
-      "year": "",
+      "year": 2018,
       "tags": [
         "international"
       ],
       "videoId": "xpVfcZ0ZcFM",
       "embedUrl": "https://www.youtube.com/watch?v=xpVfcZ0ZcFM",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "How Deep Is Your Love",
@@ -1712,13 +1712,13 @@
     {
       "title": "7 rings (Official Video)",
       "artist": "Ariana Grande",
-      "year": "",
+      "year": 2019,
       "tags": [
         "international"
       ],
       "videoId": "QYh6mYIJG2Y",
       "embedUrl": "https://www.youtube.com/watch?v=QYh6mYIJG2Y",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Angels (Lyric Video)",
@@ -1877,13 +1877,13 @@
     {
       "title": "Happy (Official Video)",
       "artist": "Pharrell Williams",
-      "year": "",
+      "year": 2014,
       "tags": [
         "international"
       ],
       "videoId": "ZbZSe6N_BXs",
       "embedUrl": "https://www.youtube.com/watch?v=ZbZSe6N_BXs",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Undress Your Soul (feat. SBSTN) (Visualizer)",
@@ -1998,13 +1998,13 @@
     {
       "title": "Photograph (Official Music Video)",
       "artist": "Ed Sheeran",
-      "year": 2017,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "nSDgHBxUbVQ",
       "embedUrl": "https://www.youtube.com/watch?v=nSDgHBxUbVQ",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Calm Down (Official Music Video)",
@@ -2185,13 +2185,13 @@
     {
       "title": "They Don't Care About Us",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "QNJL6nfu__Q",
       "embedUrl": "https://www.youtube.com/watch?v=QNJL6nfu__Q",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Can't Remember to Forget You (Official Video) ft. Rihanna",
@@ -2350,13 +2350,13 @@
     {
       "title": "Love Story",
       "artist": "Taylor Swift",
-      "year": "",
+      "year": 2008,
       "tags": [
         "international"
       ],
       "videoId": "8xg3vE8Ie_E",
       "embedUrl": "https://www.youtube.com/watch?v=8xg3vE8Ie_E",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Bitter Sweet Symphony",
@@ -2559,13 +2559,13 @@
     {
       "title": "Complicated (Official Video)",
       "artist": "Avril Lavigne",
-      "year": "",
+      "year": 2002,
       "tags": [
         "international"
       ],
       "videoId": "5NPBIwQyPWE",
       "embedUrl": "https://www.youtube.com/watch?v=5NPBIwQyPWE",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Dip and Dine at Ferra Hotel Premier Boracay / Vlog Review No. 216",
@@ -3098,13 +3098,13 @@
     {
       "title": "Hollaback Girl (Official Music Video)",
       "artist": "Gwen Stefani",
-      "year": "",
+      "year": 2005,
       "tags": [
         "international"
       ],
       "videoId": "Kgjkth6BRRY",
       "embedUrl": "https://www.youtube.com/watch?v=Kgjkth6BRRY",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Say It Right (Official Music Video)",
@@ -3615,13 +3615,13 @@
     {
       "title": "Crazy",
       "artist": "Gnarls Barkley",
-      "year": "",
+      "year": 2006,
       "tags": [
         "international"
       ],
       "videoId": "Qe500eIK1oA",
       "embedUrl": "https://www.youtube.com/watch?v=Qe500eIK1oA",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "I'm Glad (Official HD Video)",
@@ -3758,13 +3758,13 @@
     {
       "title": "Photograph [OFFICIAL VIDEO]",
       "artist": "Nickelback",
-      "year": 2017,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "T3rXdeOvhNE",
       "embedUrl": "https://www.youtube.com/watch?v=T3rXdeOvhNE",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Higher (Official HD Music Video)",
@@ -4297,13 +4297,13 @@
     {
       "title": "Runaway Train (Official HD Video)",
       "artist": "Soul Asylum",
-      "year": "",
+      "year": 1993,
       "tags": [
         "international"
       ],
       "videoId": "NRtvqT_wMeY",
       "embedUrl": "https://www.youtube.com/watch?v=NRtvqT_wMeY",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Whenever, Wherever (Official HD Video)",
@@ -4319,13 +4319,13 @@
     {
       "title": "Remember the Time (Official Video - Upscaled)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "LeiFF0gvqcc",
       "embedUrl": "https://www.youtube.com/watch?v=LeiFF0gvqcc",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Eye of the tiger -Lyrics-",
@@ -4396,13 +4396,13 @@
     {
       "title": "Hey Ya! (Official HD Video)",
       "artist": "Outkast",
-      "year": "",
+      "year": 2003,
       "tags": [
         "international"
       ],
       "videoId": "PWgvGjAhvIw",
       "embedUrl": "https://www.youtube.com/watch?v=PWgvGjAhvIw",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Down Under (Official HD Video)",
@@ -4429,13 +4429,13 @@
     {
       "title": "You're The Voice (lyrics)",
       "artist": "John Farnham",
-      "year": "",
+      "year": 1987,
       "tags": [
         "international"
       ],
       "videoId": "fa3YDYhUYM0",
       "embedUrl": "https://www.youtube.com/watch?v=fa3YDYhUYM0",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Your Love (Official HD Video)",
@@ -4660,7 +4660,7 @@
     {
       "title": "Thriller (Single Version)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": 1984,
       "tags": [
         "international"
       ],
@@ -4682,13 +4682,13 @@
     {
       "title": "It's Raining Men (Official Video)",
       "artist": "The Weather Girls",
-      "year": "",
+      "year": 1982,
       "tags": [
         "international"
       ],
       "videoId": "l5aZJBLAu1E",
       "embedUrl": "https://www.youtube.com/watch?v=l5aZJBLAu1E",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "I'm so excited",
@@ -4968,13 +4968,13 @@
     {
       "title": "Wind Of Change (Official Music Video)",
       "artist": "Scorpions",
-      "year": "",
+      "year": 1991,
       "tags": [
         "international"
       ],
       "videoId": "n4RjJKxsamQ",
       "embedUrl": "https://www.youtube.com/watch?v=n4RjJKxsamQ",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Streets of Philadelphia (Official Video)",
@@ -5045,13 +5045,13 @@
     {
       "title": "Bad (Shortened Version)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "dsUXAEzaC3Q",
       "embedUrl": "https://www.youtube.com/watch?v=dsUXAEzaC3Q",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "I'll Be Missing You FT. Faith Evans & 112 (Music Video) 1080P HD",
@@ -5111,13 +5111,13 @@
     {
       "title": "I Gotta Feeling (Official Music Video)",
       "artist": "The Black Eyed Peas",
-      "year": "",
+      "year": 2009,
       "tags": [
         "international"
       ],
       "videoId": "uSD4vsh1zDA",
       "embedUrl": "https://www.youtube.com/watch?v=uSD4vsh1zDA",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Everybody's Changing (Alternate Version)",
@@ -5441,13 +5441,13 @@
     {
       "title": "Come As You Are (Official Music Video)",
       "artist": "Nirvana",
-      "year": 1991,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "vabnZ9-ex7o",
       "embedUrl": "https://www.youtube.com/watch?v=vabnZ9-ex7o",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Hung Up (Official Video) [HD]",
@@ -5661,13 +5661,13 @@
     {
       "title": "Venus (Official Video)",
       "artist": "Shocking Blue",
-      "year": "",
+      "year": 1969,
       "tags": [
         "international"
       ],
       "videoId": "aPEhQugz-Ew",
       "embedUrl": "https://www.youtube.com/watch?v=aPEhQugz-Ew",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "I Can't Dance (Official Music Video)",
@@ -5870,13 +5870,13 @@
     {
       "title": "The Way You Make Me Feel (Official Video)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "HzZ_urpj4As",
       "embedUrl": "https://www.youtube.com/watch?v=HzZ_urpj4As",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "People Are People (Official Video)",
@@ -6277,13 +6277,13 @@
     {
       "title": "Don't Stop 'Til You Get Enough (Single Version)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "nf1Or4s1_Ho",
       "embedUrl": "https://www.youtube.com/watch?v=nf1Or4s1_Ho",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "F**kin' Perfect (Official Video - Explicit)",
@@ -6343,13 +6343,13 @@
     {
       "title": "Maniac",
       "artist": "Michael Sembello",
-      "year": "",
+      "year": 1983,
       "tags": [
         "international"
       ],
       "videoId": "qvYQ1TNbf2g",
       "embedUrl": "https://www.youtube.com/watch?v=qvYQ1TNbf2g",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "In the Shadows (Official Music Video)",
@@ -6387,13 +6387,13 @@
     {
       "title": "MMM MMM MMM MMM (Official Music Video)",
       "artist": "Crash Test Dummies",
-      "year": "",
+      "year": 1993,
       "tags": [
         "international"
       ],
       "videoId": "GaUqpnHvua8",
       "embedUrl": "https://www.youtube.com/watch?v=GaUqpnHvua8",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Keep The Faith (Official Music Video)",
@@ -6508,24 +6508,24 @@
     {
       "title": "Hello (Official Short Video Version HD)",
       "artist": "Martin Solveig & Dragonette",
-      "year": 2015,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "kK42LZqO0wA",
       "embedUrl": "https://www.youtube.com/watch?v=kK42LZqO0wA",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Dirty Diana (Official Video)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "yUi_S6YWjZw",
       "embedUrl": "https://www.youtube.com/watch?v=yUi_S6YWjZw",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "(I Can't Help) Falling In Love With You (Remastered 2002)",
@@ -6849,13 +6849,13 @@
     {
       "title": "Rockstar [OFFICIAL VIDEO]",
       "artist": "Nickelback",
-      "year": 2017,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "DmeUuoxyt_E",
       "embedUrl": "https://www.youtube.com/watch?v=DmeUuoxyt_E",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "It's Probably Me (feat. Eric Clapton) (Original Promo)",
@@ -6992,13 +6992,13 @@
     {
       "title": "Love Hurts Lyrics",
       "artist": "Nazareth",
-      "year": "",
+      "year": 1975,
       "tags": [
         "international"
       ],
       "videoId": "6pHNkOQCIzk",
       "embedUrl": "https://www.youtube.com/watch?v=6pHNkOQCIzk",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Wonderful World",
@@ -7465,13 +7465,13 @@
     {
       "title": "Black Velvet",
       "artist": "Alannah Myles",
-      "year": "",
+      "year": 1989,
       "tags": [
         "international"
       ],
       "videoId": "tT4d1LQy4es",
       "embedUrl": "https://www.youtube.com/watch?v=tT4d1LQy4es",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Lovefool (Official Music Video)",
@@ -7663,13 +7663,13 @@
     {
       "title": "The A Team [Official Music Video]",
       "artist": "Ed Sheeran",
-      "year": 2017,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "UAWcs5H-qgQ",
       "embedUrl": "https://www.youtube.com/watch?v=UAWcs5H-qgQ",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Joyride (Official Video)",
@@ -7949,13 +7949,13 @@
     {
       "title": "Rock With You (single version)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "JNSp5pOWr30",
       "embedUrl": "https://www.youtube.com/watch?v=JNSp5pOWr30",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Freedom! ’90 (Official Video)",
@@ -8004,13 +8004,13 @@
     {
       "title": "Smooth Criminal  (radio edit)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "ZarLiR_VkGY",
       "embedUrl": "https://www.youtube.com/watch?v=ZarLiR_VkGY",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Holiday [Audio]",
@@ -8081,13 +8081,13 @@
     {
       "title": "MMMBop (Official Music Video)",
       "artist": "Hanson",
-      "year": "",
+      "year": 1997,
       "tags": [
         "international"
       ],
       "videoId": "NHozn0YXAeE",
       "embedUrl": "https://www.youtube.com/watch?v=NHozn0YXAeE",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Tearin' Up My Heart (Official Video)",
@@ -8147,13 +8147,13 @@
     {
       "title": "Heal The World (Official Video)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "BWf-eARnf6U",
       "embedUrl": "https://www.youtube.com/watch?v=BWf-eARnf6U",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "(You Drive Me) Crazy (Official HD Video)",
@@ -8301,13 +8301,13 @@
     {
       "title": "Blood On The Dance Floor (Official Video)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "c3_NntYhzV4",
       "embedUrl": "https://www.youtube.com/watch?v=c3_NntYhzV4",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Flying High",
@@ -8400,13 +8400,13 @@
     {
       "title": "Give In To Me (Official Video - Upscaled)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "LJ7qXHjxj_0",
       "embedUrl": "https://www.youtube.com/watch?v=LJ7qXHjxj_0",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Genie In A Bottle (Official Video)",
@@ -9973,13 +9973,13 @@
     {
       "title": "About A Girl (MTV Unplugged)",
       "artist": "Nirvana",
-      "year": 1991,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "AhcttcXcRYY",
       "embedUrl": "https://www.youtube.com/watch?v=AhcttcXcRYY",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Save A Prayer (Official Music Video)",
@@ -10127,13 +10127,13 @@
     {
       "title": "Relax (Restored Version)",
       "artist": "Frankie Goes To Hollywood",
-      "year": "",
+      "year": 1985,
       "tags": [
         "international"
       ],
       "videoId": "mCpz3LAjxek",
       "embedUrl": "https://www.youtube.com/watch?v=mCpz3LAjxek",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Don't Be Afraid Of The Dark",
@@ -10600,13 +10600,13 @@
     {
       "title": "Make You Feel My Love (Official Video)",
       "artist": "Adele",
-      "year": 2015,
+      "year": "",
       "tags": [
         "international"
       ],
       "videoId": "0put0_a--Ng",
       "embedUrl": "https://www.youtube.com/watch?v=0put0_a--Ng",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Selling The Drama",
@@ -10666,13 +10666,13 @@
     {
       "title": "Somebody's Watching Me (Official Music Video)",
       "artist": "Rockwell",
-      "year": "",
+      "year": 1984,
       "tags": [
         "international"
       ],
       "videoId": "7YvAYIJSSZY",
       "embedUrl": "https://www.youtube.com/watch?v=7YvAYIJSSZY",
-      "guessable": false
+      "guessable": true
     }
   ],
   "deutsch": [
@@ -19154,24 +19154,24 @@
     {
       "title": "Crazy",
       "artist": "Gnarls Barkley",
-      "year": "",
+      "year": 2006,
       "tags": [
         "allgemeine"
       ],
       "videoId": "bd2B6SjMh_w",
       "embedUrl": "https://www.youtube.com/watch?v=bd2B6SjMh_w",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Teenage Dirtbag",
       "artist": "Wheatus",
-      "year": "",
+      "year": 2000,
       "tags": [
         "allgemeine"
       ],
       "videoId": "FC3y9llDXuM",
       "embedUrl": "https://www.youtube.com/watch?v=FC3y9llDXuM",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Stan (Short Version) ft. Dido",
@@ -19220,7 +19220,7 @@
     {
       "title": "Thriller (Official 4K Video)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": 1984,
       "tags": [
         "allgemeine"
       ],
@@ -19231,35 +19231,35 @@
     {
       "title": "Bad (Shortened Version)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "allgemeine"
       ],
       "videoId": "dsUXAEzaC3Q",
       "embedUrl": "https://www.youtube.com/watch?v=dsUXAEzaC3Q",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Man In The Mirror (Official Video)",
       "artist": "Michael Jackson",
-      "year": 1983,
+      "year": "",
       "tags": [
         "allgemeine"
       ],
       "videoId": "PivWY9wn5ps",
       "embedUrl": "https://www.youtube.com/watch?v=PivWY9wn5ps",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Every Breath You Take (Official Music Video)",
       "artist": "The Police",
-      "year": "",
+      "year": 1983,
       "tags": [
         "allgemeine"
       ],
       "videoId": "OMOGaugKpzs",
       "embedUrl": "https://www.youtube.com/watch?v=OMOGaugKpzs",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Brown Eyed Girl (Official Audio)",
@@ -19352,35 +19352,35 @@
     {
       "title": "Sweet Child O' Mine (Official Music Video)",
       "artist": "Guns N' Roses",
-      "year": "",
+      "year": 1987,
       "tags": [
         "allgemeine"
       ],
       "videoId": "1w7OgIMMRc4",
       "embedUrl": "https://www.youtube.com/watch?v=1w7OgIMMRc4",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Eye Of The Tiger (Official HD Video)",
       "artist": "Survivor",
-      "year": "",
+      "year": 1982,
       "tags": [
         "allgemeine"
       ],
       "videoId": "btPJPFnesV4",
       "embedUrl": "https://www.youtube.com/watch?v=btPJPFnesV4",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "I Will Always Love You (Official 4K Video)",
       "artist": "Whitney Houston",
-      "year": "",
+      "year": 1992,
       "tags": [
         "allgemeine"
       ],
       "videoId": "3JWTaaS7LdU",
       "embedUrl": "https://www.youtube.com/watch?v=3JWTaaS7LdU",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Dolly Parton",
@@ -19638,35 +19638,35 @@
     {
       "title": "The A Team [Official Music Video]",
       "artist": "Ed Sheeran",
-      "year": 2017,
+      "year": "",
       "tags": [
         "allgemeine"
       ],
       "videoId": "UAWcs5H-qgQ",
       "embedUrl": "https://www.youtube.com/watch?v=UAWcs5H-qgQ",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "I See Fire (Music Video)",
       "artist": "Ed Sheeran",
-      "year": 2017,
+      "year": "",
       "tags": [
         "allgemeine"
       ],
       "videoId": "2fngvQS_PmQ",
       "embedUrl": "https://www.youtube.com/watch?v=2fngvQS_PmQ",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "You Need Me, I Don't Need You [Official Music Video]",
       "artist": "Ed Sheeran",
-      "year": 2017,
+      "year": "",
       "tags": [
         "allgemeine"
       ],
       "videoId": "ZXvzzTICvJs",
       "embedUrl": "https://www.youtube.com/watch?v=ZXvzzTICvJs",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Apologize",
@@ -19792,13 +19792,13 @@
     {
       "title": "Somebody That I Used To Know (feat. Kimbra) [Official Music Video]",
       "artist": "Gotye",
-      "year": "",
+      "year": 2011,
       "tags": [
         "allgemeine"
       ],
       "videoId": "8UVNT4wvIGY",
       "embedUrl": "https://www.youtube.com/watch?v=8UVNT4wvIGY",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Where Did All the Love Go? (Video)",
@@ -19968,13 +19968,13 @@
     {
       "title": "Happy (Official Music Video)",
       "artist": "Pharrell Williams",
-      "year": "",
+      "year": 2014,
       "tags": [
         "allgemeine"
       ],
       "videoId": "y6Sxv-sUYtM",
       "embedUrl": "https://www.youtube.com/watch?v=y6Sxv-sUYtM",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Blurred Lines ft. T.I., Pharrell",
@@ -20034,24 +20034,24 @@
     {
       "title": "How You Remind Me",
       "artist": "Nickelback",
-      "year": 2017,
+      "year": "",
       "tags": [
         "allgemeine"
       ],
       "videoId": "1cQh1ccqu8M",
       "embedUrl": "https://www.youtube.com/watch?v=1cQh1ccqu8M",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Rockstar",
       "artist": "Nickelback",
-      "year": 2017,
+      "year": "",
       "tags": [
         "allgemeine"
       ],
       "videoId": "_1hgVcNzvzY",
       "embedUrl": "https://www.youtube.com/watch?v=_1hgVcNzvzY",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "busted year 3000",
@@ -20430,13 +20430,13 @@
     {
       "title": "Daddy Cool (Lyrics Video)",
       "artist": "Boney M",
-      "year": "",
+      "year": 1976,
       "tags": [
         "allgemeine"
       ],
       "videoId": "tIt-WiNkB8g",
       "embedUrl": "https://www.youtube.com/watch?v=tIt-WiNkB8g",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Movie Star",
@@ -20496,13 +20496,13 @@
     {
       "title": "Seasons In The Sun (Audio)",
       "artist": "Terry Jacks",
-      "year": "",
+      "year": 1974,
       "tags": [
         "allgemeine"
       ],
       "videoId": "-tPcc1ftj8E",
       "embedUrl": "https://www.youtube.com/watch?v=-tPcc1ftj8E",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Dancing Queen (Official Music Video)",
@@ -20760,13 +20760,13 @@
     {
       "title": "Born to Be Alive - Official Video (Clip Officiel)",
       "artist": "Patrick Hernandez",
-      "year": "",
+      "year": 1978,
       "tags": [
         "allgemeine"
       ],
       "videoId": "9UaJAnnipkY",
       "embedUrl": "https://www.youtube.com/watch?v=9UaJAnnipkY",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Another Brick in the wall with lyrics",
@@ -20947,13 +20947,13 @@
     {
       "title": "Take On Me (Official Video) [4K]",
       "artist": "a-ha",
-      "year": "",
+      "year": 1985,
       "tags": [
         "allgemeine"
       ],
       "videoId": "djV11Xbc914",
       "embedUrl": "https://www.youtube.com/watch?v=djV11Xbc914",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "In The Army Now (Video)",
@@ -21090,13 +21090,13 @@
     {
       "title": "...Baby One More Time (Official Video)",
       "artist": "Britney Spears",
-      "year": "",
+      "year": 1999,
       "tags": [
         "allgemeine"
       ],
       "videoId": "C-u5WLJ9Yk4",
       "embedUrl": "https://www.youtube.com/watch?v=C-u5WLJ9Yk4",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Genie In A Bottle (Official Video)",
@@ -21288,13 +21288,13 @@
     {
       "title": "Mambo No. 5 (A Little Bit of...)",
       "artist": "Lou Bega",
-      "year": "",
+      "year": 1999,
       "tags": [
         "allgemeine"
       ],
       "videoId": "EK_LN3XEcnw",
       "embedUrl": "https://www.youtube.com/watch?v=EK_LN3XEcnw",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Young At Heart (Official HD Video)",
@@ -21332,13 +21332,13 @@
     {
       "title": "Livin' La Vida Loca (Official HD Video)",
       "artist": "Ricky Martin",
-      "year": 1997,
+      "year": "",
       "tags": [
         "allgemeine"
       ],
       "videoId": "p47fEXGabaY",
       "embedUrl": "https://www.youtube.com/watch?v=p47fEXGabaY",
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "Blue (Da Ba Dee)",
@@ -21497,13 +21497,13 @@
     {
       "title": "Believe (Official Music Video) [4K Remaster]",
       "artist": "Cher",
-      "year": "",
+      "year": 1998,
       "tags": [
         "allgemeine"
       ],
       "videoId": "nZXRV4MezEw",
       "embedUrl": "https://www.youtube.com/watch?v=nZXRV4MezEw",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "ATB 9pm till i come! HQ",
@@ -21552,13 +21552,13 @@
     {
       "title": "MMMBop (Official Music Video)",
       "artist": "Hanson",
-      "year": "",
+      "year": 1997,
       "tags": [
         "allgemeine"
       ],
       "videoId": "NHozn0YXAeE",
       "embedUrl": "https://www.youtube.com/watch?v=NHozn0YXAeE",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Doop",
@@ -22124,13 +22124,13 @@
     {
       "title": "Black Velvet",
       "artist": "Alannah Myles",
-      "year": "",
+      "year": 1989,
       "tags": [
         "allgemeine"
       ],
       "videoId": "tT4d1LQy4es",
       "embedUrl": "https://www.youtube.com/watch?v=tT4d1LQy4es",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "It Must Have Been Love (Official Music Video) (Remastered)",
@@ -23499,9 +23499,6 @@
       "artist": "Kelly Clarkson",
       "videoId": "EM2Fnp_qnE8",
       "embedUrl": "https://www.youtube.com/embed/EM2Fnp_qnE8",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23516,9 +23513,6 @@
       "artist": "Mariah Carey",
       "videoId": "yXQViqx6GMY",
       "embedUrl": "https://www.youtube.com/embed/yXQViqx6GMY",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23533,9 +23527,6 @@
       "artist": "John Williams",
       "videoId": "RGqVS6ONO4Y",
       "embedUrl": "https://www.youtube.com/embed/RGqVS6ONO4Y",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -23543,9 +23534,6 @@
       "artist": "Britney Spears",
       "videoId": "_MzumcY3lpk",
       "embedUrl": "https://www.youtube.com/embed/_MzumcY3lpk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23567,9 +23555,6 @@
       "artist": "Boney M.",
       "videoId": "cmm1gt_2SkQ",
       "embedUrl": "https://www.youtube.com/embed/cmm1gt_2SkQ",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -23577,9 +23562,6 @@
       "artist": "*NSYNC",
       "videoId": "wKj92352UAE",
       "embedUrl": "https://www.youtube.com/embed/wKj92352UAE",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23601,9 +23583,6 @@
       "artist": "Meghan Trainor",
       "videoId": "2P8RU_dHyi4",
       "embedUrl": "https://www.youtube.com/embed/2P8RU_dHyi4",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23611,9 +23590,6 @@
       "artist": "Leona Lewis",
       "videoId": "j-_1-uJ6Ml4",
       "embedUrl": "https://www.youtube.com/embed/j-_1-uJ6Ml4",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23621,9 +23597,6 @@
       "artist": "Train",
       "videoId": "J-8VCL4uSUc",
       "embedUrl": "https://www.youtube.com/embed/J-8VCL4uSUc",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23638,9 +23611,6 @@
       "artist": "",
       "videoId": "U6kRYKvWF1E",
       "embedUrl": "https://www.youtube.com/embed/U6kRYKvWF1E",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23648,9 +23618,6 @@
       "artist": "Céline Dion",
       "videoId": "73-mmd7RyS0",
       "embedUrl": "https://www.youtube.com/embed/73-mmd7RyS0",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -23658,9 +23625,6 @@
       "artist": "Leona Lewis",
       "videoId": "cK_cYA6ESTw",
       "embedUrl": "https://www.youtube.com/embed/cK_cYA6ESTw",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23675,9 +23639,6 @@
       "artist": "John Legend",
       "videoId": "EqHzjDBXSFI",
       "embedUrl": "https://www.youtube.com/embed/EqHzjDBXSFI",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23685,9 +23646,6 @@
       "artist": "Mariah Carey",
       "videoId": "G2bx3FzgJ6o",
       "embedUrl": "https://www.youtube.com/embed/G2bx3FzgJ6o",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23695,9 +23653,6 @@
       "artist": "",
       "videoId": "6vp_rcCqGc0",
       "embedUrl": "https://www.youtube.com/embed/6vp_rcCqGc0",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23705,9 +23660,6 @@
       "artist": "",
       "videoId": "no1lU_ausc8",
       "embedUrl": "https://www.youtube.com/embed/no1lU_ausc8",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23715,9 +23667,6 @@
       "artist": "Mariah Carey",
       "videoId": "ah-U9ECRZog",
       "embedUrl": "https://www.youtube.com/embed/ah-U9ECRZog",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23739,9 +23688,6 @@
       "artist": "Whitney Houston",
       "videoId": "nlHI7wVw4Kc",
       "embedUrl": "https://www.youtube.com/embed/nlHI7wVw4Kc",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23763,9 +23709,6 @@
       "artist": "",
       "videoId": "x5deL4tVsgg",
       "embedUrl": "https://www.youtube.com/embed/x5deL4tVsgg",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23801,9 +23744,6 @@
       "artist": "Miley Cyrus",
       "videoId": "jFdERnHJA1U",
       "embedUrl": "https://www.youtube.com/embed/jFdERnHJA1U",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23811,9 +23751,6 @@
       "artist": "",
       "videoId": "mwYpoqP_V9Q",
       "embedUrl": "https://www.youtube.com/embed/mwYpoqP_V9Q",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23821,9 +23758,6 @@
       "artist": "",
       "videoId": "cNo6232U8Ic",
       "embedUrl": "https://www.youtube.com/embed/cNo6232U8Ic",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23845,9 +23779,6 @@
       "artist": "Robbie Williams",
       "videoId": "X4BTaYbsX-s",
       "embedUrl": "https://www.youtube.com/embed/X4BTaYbsX-s",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23869,9 +23800,6 @@
       "artist": "Elvis Presley",
       "videoId": "0sPm77ThenQ",
       "embedUrl": "https://www.youtube.com/embed/0sPm77ThenQ",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23907,9 +23835,6 @@
       "artist": "",
       "videoId": "wsbI0A92v5I",
       "embedUrl": "https://www.youtube.com/embed/wsbI0A92v5I",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23917,9 +23842,6 @@
       "artist": "",
       "videoId": "cVVWWEIQAkA",
       "embedUrl": "https://www.youtube.com/embed/cVVWWEIQAkA",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23927,9 +23849,6 @@
       "artist": "Milow",
       "videoId": "JwOhgmjnt0s",
       "embedUrl": "https://www.youtube.com/embed/JwOhgmjnt0s",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23944,9 +23863,6 @@
       "artist": "",
       "videoId": "h2rQg6IIPmo",
       "embedUrl": "https://www.youtube.com/embed/h2rQg6IIPmo",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23954,9 +23870,6 @@
       "artist": "Backstreet Boys",
       "videoId": "cB66Xn7yvec",
       "embedUrl": "https://www.youtube.com/embed/cB66Xn7yvec",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -23992,9 +23905,6 @@
       "artist": "James Arthur",
       "videoId": "cG4M3hXuurE",
       "embedUrl": "https://www.youtube.com/embed/cG4M3hXuurE",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24002,9 +23912,6 @@
       "artist": "",
       "videoId": "vqbbQvfooLM",
       "embedUrl": "https://www.youtube.com/embed/vqbbQvfooLM",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24012,9 +23919,6 @@
       "artist": "Céline Dion",
       "videoId": "taLTF_1_-74",
       "embedUrl": "https://www.youtube.com/embed/taLTF_1_-74",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -24029,9 +23933,6 @@
       "artist": "Dido",
       "videoId": "S_9shieIJq0",
       "embedUrl": "https://www.youtube.com/embed/S_9shieIJq0",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24039,9 +23940,6 @@
       "artist": "George Ezra",
       "videoId": "4CkErPWZvbc",
       "embedUrl": "https://www.youtube.com/embed/4CkErPWZvbc",
-      "tags": [
-        "onehitwonder"
-      ],
       "guessable": false
     },
     {
@@ -24049,9 +23947,6 @@
       "artist": "John Legend",
       "videoId": "2mOMGjFR0dI",
       "embedUrl": "https://www.youtube.com/embed/2mOMGjFR0dI",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -24073,9 +23968,6 @@
       "artist": "Wheatus",
       "videoId": "4swdGWL8QfQ",
       "embedUrl": "https://www.youtube.com/embed/4swdGWL8QfQ",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -24090,9 +23982,6 @@
       "artist": "Tony Bennett",
       "videoId": "lD1fa8KJHdY",
       "embedUrl": "https://www.youtube.com/embed/lD1fa8KJHdY",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24100,9 +23989,6 @@
       "artist": "Boney M",
       "videoId": "BDFCRcWTkw4",
       "embedUrl": "https://www.youtube.com/embed/BDFCRcWTkw4",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -24110,9 +23996,6 @@
       "artist": "Leona Lewis",
       "videoId": "Spnf_nfTF5Y",
       "embedUrl": "https://www.youtube.com/embed/Spnf_nfTF5Y",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24120,9 +24003,6 @@
       "artist": "Elvis Presley",
       "videoId": "vGJTaP6anOU",
       "embedUrl": "https://www.youtube.com/embed/vGJTaP6anOU",
-      "tags": [
-        "deutsch"
-      ],
       "guessable": false
     },
     {
@@ -24144,9 +24024,6 @@
       "artist": "",
       "videoId": "UF19hswQUq4",
       "embedUrl": "https://www.youtube.com/embed/UF19hswQUq4",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24168,9 +24045,6 @@
       "artist": "",
       "videoId": "NMkZ0Yy-Xxw",
       "embedUrl": "https://www.youtube.com/embed/NMkZ0Yy-Xxw",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24185,9 +24059,6 @@
       "artist": "Mariah Carey",
       "videoId": "BEJmP8T07JU",
       "embedUrl": "https://www.youtube.com/embed/BEJmP8T07JU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24195,9 +24066,6 @@
       "artist": "Christina Aguilera",
       "videoId": "HSgGWDyFZKI",
       "embedUrl": "https://www.youtube.com/embed/HSgGWDyFZKI",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24219,9 +24087,6 @@
       "artist": "Kelly Clarkson",
       "videoId": "7IFfZRVRbqM",
       "embedUrl": "https://www.youtube.com/embed/7IFfZRVRbqM",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24243,9 +24108,6 @@
       "artist": "",
       "videoId": "AmfRcHA2UQE",
       "embedUrl": "https://www.youtube.com/embed/AmfRcHA2UQE",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24253,9 +24115,6 @@
       "artist": "Alexandra Burke",
       "videoId": "aplWTXEcY70",
       "embedUrl": "https://www.youtube.com/embed/aplWTXEcY70",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24270,9 +24129,6 @@
       "artist": "George Ezra",
       "videoId": "deCRKZvq8rU",
       "embedUrl": "https://www.youtube.com/embed/deCRKZvq8rU",
-      "tags": [
-        "onehitwonder"
-      ],
       "guessable": false
     },
     {
@@ -24287,9 +24143,6 @@
       "artist": "Christina Aguilera",
       "videoId": "9LVWsXau1BU",
       "embedUrl": "https://www.youtube.com/embed/9LVWsXau1BU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24297,9 +24150,6 @@
       "artist": "Billie Marten",
       "videoId": "ieBgPaxwh_s",
       "embedUrl": "https://www.youtube.com/embed/ieBgPaxwh_s",
-      "tags": [
-        "onehitwonder"
-      ],
       "guessable": false
     },
     {
@@ -24307,9 +24157,6 @@
       "artist": "",
       "videoId": "rPlYReRGEhA",
       "embedUrl": "https://www.youtube.com/embed/rPlYReRGEhA",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24331,9 +24178,6 @@
       "artist": "",
       "videoId": "-uXgeqwQfmA",
       "embedUrl": "https://www.youtube.com/embed/-uXgeqwQfmA",
-      "tags": [
-        "onehitwonder"
-      ],
       "guessable": false
     },
     {
@@ -24348,9 +24192,6 @@
       "artist": "Maria Mena",
       "videoId": "BFOVIAMNIxM",
       "embedUrl": "https://www.youtube.com/embed/BFOVIAMNIxM",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24372,9 +24213,6 @@
       "artist": "",
       "videoId": "RhZWZ9fmj4Y",
       "embedUrl": "https://www.youtube.com/embed/RhZWZ9fmj4Y",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24382,9 +24220,6 @@
       "artist": "George Michael",
       "videoId": "6Cs3Pvmmv0E",
       "embedUrl": "https://www.youtube.com/embed/6Cs3Pvmmv0E",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24392,9 +24227,6 @@
       "artist": "",
       "videoId": "skaJENYRPo8",
       "embedUrl": "https://www.youtube.com/embed/skaJENYRPo8",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24402,9 +24234,6 @@
       "artist": "Darlene Love",
       "videoId": "k1oyZQtLZ6U",
       "embedUrl": "https://www.youtube.com/embed/k1oyZQtLZ6U",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24426,9 +24255,6 @@
       "artist": "",
       "videoId": "Q93D7pItTSU",
       "embedUrl": "https://www.youtube.com/embed/Q93D7pItTSU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24436,9 +24262,6 @@
       "artist": "",
       "videoId": "haXA0hX4P8U",
       "embedUrl": "https://www.youtube.com/embed/haXA0hX4P8U",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24453,9 +24276,6 @@
       "artist": "",
       "videoId": "5Pl2k-K4ehs",
       "embedUrl": "https://www.youtube.com/embed/5Pl2k-K4ehs",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24463,9 +24283,6 @@
       "artist": "Darlene Love",
       "videoId": "AA35Ehv-uEc",
       "embedUrl": "https://www.youtube.com/embed/AA35Ehv-uEc",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24473,9 +24290,6 @@
       "artist": "",
       "videoId": "zhhYIZJj6rk",
       "embedUrl": "https://www.youtube.com/embed/zhhYIZJj6rk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24483,9 +24297,6 @@
       "artist": "",
       "videoId": "CYJJKmM0msM",
       "embedUrl": "https://www.youtube.com/embed/CYJJKmM0msM",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24507,9 +24318,6 @@
       "artist": "Andrea Berg",
       "videoId": "upV9EAyNIRg",
       "embedUrl": "https://www.youtube.com/embed/upV9EAyNIRg",
-      "tags": [
-        "deutsch"
-      ],
       "guessable": false
     },
     {
@@ -24517,9 +24325,6 @@
       "artist": "",
       "videoId": "zSbK_aHwImc",
       "embedUrl": "https://www.youtube.com/embed/zSbK_aHwImc",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24527,9 +24332,6 @@
       "artist": "",
       "videoId": "8N8aNhbnP-Y",
       "embedUrl": "https://www.youtube.com/embed/8N8aNhbnP-Y",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -24537,9 +24339,6 @@
       "artist": "",
       "videoId": "ofH4HVVZfVI",
       "embedUrl": "https://www.youtube.com/embed/ofH4HVVZfVI",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24547,9 +24346,6 @@
       "artist": "Miley Cyrus",
       "videoId": "7LpJXbtBPk0",
       "embedUrl": "https://www.youtube.com/embed/7LpJXbtBPk0",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24557,9 +24353,6 @@
       "artist": "Gavin DeGraw",
       "videoId": "EVvBy_QjY-s",
       "embedUrl": "https://www.youtube.com/embed/EVvBy_QjY-s",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24574,9 +24367,6 @@
       "artist": "Gavin DeGraw",
       "videoId": "xkF9TJ7URSk",
       "embedUrl": "https://www.youtube.com/embed/xkF9TJ7URSk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24591,9 +24381,6 @@
       "artist": "Chris Brown",
       "videoId": "b9XNyeeJZ2k",
       "embedUrl": "https://www.youtube.com/embed/b9XNyeeJZ2k",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24601,9 +24388,6 @@
       "artist": "Gavin DeGraw",
       "videoId": "8OeYMMHQJ3Y",
       "embedUrl": "https://www.youtube.com/embed/8OeYMMHQJ3Y",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24611,9 +24395,6 @@
       "artist": "Daryl Hall & John Oates",
       "videoId": "5vyMuxxLsD0",
       "embedUrl": "https://www.youtube.com/embed/5vyMuxxLsD0",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24621,9 +24402,6 @@
       "artist": "",
       "videoId": "bIIJaBrDWco",
       "embedUrl": "https://www.youtube.com/embed/bIIJaBrDWco",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24631,9 +24409,6 @@
       "artist": "Mariah Carey",
       "videoId": "Y7hPy8EJnRU",
       "embedUrl": "https://www.youtube.com/embed/Y7hPy8EJnRU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24669,9 +24444,6 @@
       "artist": "Pentatonix",
       "videoId": "WSUFzC6_fp8",
       "embedUrl": "https://www.youtube.com/embed/WSUFzC6_fp8",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -24679,9 +24451,6 @@
       "artist": "Tony Bennett",
       "videoId": "-2ihz3da3Q4",
       "embedUrl": "https://www.youtube.com/embed/-2ihz3da3Q4",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24703,9 +24472,6 @@
       "artist": "Meghan Trainor",
       "videoId": "kBXG5IpKdds",
       "embedUrl": "https://www.youtube.com/embed/kBXG5IpKdds",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24713,9 +24479,6 @@
       "artist": "",
       "videoId": "GAs67cRfmQI",
       "embedUrl": "https://www.youtube.com/embed/GAs67cRfmQI",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24723,9 +24486,6 @@
       "artist": "Céline Dion",
       "videoId": "Y1oLk54R5Xg",
       "embedUrl": "https://www.youtube.com/embed/Y1oLk54R5Xg",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24740,9 +24500,6 @@
       "artist": "Kelly Clarkson",
       "videoId": "jWjuwS4vf70",
       "embedUrl": "https://www.youtube.com/embed/jWjuwS4vf70",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24757,9 +24514,6 @@
       "artist": "",
       "videoId": "PRlv6tSiqh0",
       "embedUrl": "https://www.youtube.com/embed/PRlv6tSiqh0",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24767,9 +24521,6 @@
       "artist": "Destiny's Child",
       "videoId": "MKdndMXIVXw",
       "embedUrl": "https://www.youtube.com/embed/MKdndMXIVXw",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24777,9 +24528,6 @@
       "artist": "Pentatonix",
       "videoId": "SJlcNz8NPTc",
       "embedUrl": "https://www.youtube.com/embed/SJlcNz8NPTc",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -24787,9 +24535,6 @@
       "artist": "",
       "videoId": "MdkbKX0oI1Y",
       "embedUrl": "https://www.youtube.com/embed/MdkbKX0oI1Y",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24797,9 +24542,6 @@
       "artist": "RUN DMC",
       "videoId": "OR07r0ZMFb8",
       "embedUrl": "https://www.youtube.com/embed/OR07r0ZMFb8",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -24807,9 +24549,6 @@
       "artist": "Pentatonix",
       "videoId": "pG3sEidLS8k",
       "embedUrl": "https://www.youtube.com/embed/pG3sEidLS8k",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -24817,9 +24556,6 @@
       "artist": "Tony Bennett",
       "videoId": "0nsGo-3ZbNw",
       "embedUrl": "https://www.youtube.com/embed/0nsGo-3ZbNw",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24827,9 +24563,6 @@
       "artist": "Mariah Carey",
       "videoId": "OsyxFkYZ-aU",
       "embedUrl": "https://www.youtube.com/embed/OsyxFkYZ-aU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24837,9 +24570,6 @@
       "artist": "Pentatonix",
       "videoId": "1UHmQANFtNs",
       "embedUrl": "https://www.youtube.com/embed/1UHmQANFtNs",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -24854,9 +24584,6 @@
       "artist": "",
       "videoId": "4C1FNo0IK2Q",
       "embedUrl": "https://www.youtube.com/embed/4C1FNo0IK2Q",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24871,9 +24598,6 @@
       "artist": "Mariah Carey",
       "videoId": "Q63O54RuL-o",
       "embedUrl": "https://www.youtube.com/embed/Q63O54RuL-o",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24881,9 +24605,6 @@
       "artist": "Gavin DeGraw",
       "videoId": "PY82Moxhh40",
       "embedUrl": "https://www.youtube.com/embed/PY82Moxhh40",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24891,9 +24612,6 @@
       "artist": "Meghan Trainor",
       "videoId": "rLv8p1hcrC0",
       "embedUrl": "https://www.youtube.com/embed/rLv8p1hcrC0",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24908,9 +24626,6 @@
       "artist": "Elvis Presley",
       "videoId": "Ae7CtryWCkc",
       "embedUrl": "https://www.youtube.com/embed/Ae7CtryWCkc",
-      "tags": [
-        "deutsch"
-      ],
       "guessable": false
     },
     {
@@ -24918,9 +24633,6 @@
       "artist": "John Legend",
       "videoId": "I776VyXJab4",
       "embedUrl": "https://www.youtube.com/embed/I776VyXJab4",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24928,9 +24640,6 @@
       "artist": "Carrie Underwood",
       "videoId": "nQK8FWYJIxA",
       "embedUrl": "https://www.youtube.com/embed/nQK8FWYJIxA",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24945,9 +24654,6 @@
       "artist": "Johnny Mathis With Percy Faith And His Orchestra",
       "videoId": "zZHUduyzLWw",
       "embedUrl": "https://www.youtube.com/embed/zZHUduyzLWw",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24955,9 +24661,6 @@
       "artist": "Billy Joel",
       "videoId": "Z4lh4Ahl46E",
       "embedUrl": "https://www.youtube.com/embed/Z4lh4Ahl46E",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24965,9 +24668,6 @@
       "artist": "",
       "videoId": "RL8e0ZRuzmU",
       "embedUrl": "https://www.youtube.com/embed/RL8e0ZRuzmU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24975,9 +24675,6 @@
       "artist": "Pentatonix",
       "videoId": "Obp-9BEZe1c",
       "embedUrl": "https://www.youtube.com/embed/Obp-9BEZe1c",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -24985,9 +24682,6 @@
       "artist": "",
       "videoId": "bukaA1szoMQ",
       "embedUrl": "https://www.youtube.com/embed/bukaA1szoMQ",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -24995,9 +24689,6 @@
       "artist": "Elvis Presley",
       "videoId": "QG579cx6DuI",
       "embedUrl": "https://www.youtube.com/embed/QG579cx6DuI",
-      "tags": [
-        "deutsch"
-      ],
       "guessable": false
     },
     {
@@ -25012,9 +24703,6 @@
       "artist": "Martina McBride",
       "videoId": "PgSqYsvIaaw",
       "embedUrl": "https://www.youtube.com/embed/PgSqYsvIaaw",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25022,9 +24710,6 @@
       "artist": "",
       "videoId": "JxaOIgEczpY",
       "embedUrl": "https://www.youtube.com/embed/JxaOIgEczpY",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25032,9 +24717,6 @@
       "artist": "TLC",
       "videoId": "62rmjtZdCv8",
       "embedUrl": "https://www.youtube.com/embed/62rmjtZdCv8",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25042,9 +24724,6 @@
       "artist": "John Legend",
       "videoId": "rp7Y0XumBN8",
       "embedUrl": "https://www.youtube.com/embed/rp7Y0XumBN8",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25052,9 +24731,6 @@
       "artist": "Kenny G",
       "videoId": "VHPb1f_tgdc",
       "embedUrl": "https://www.youtube.com/embed/VHPb1f_tgdc",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25076,9 +24752,6 @@
       "artist": "Mariah Carey",
       "videoId": "vAOIC737e_k",
       "embedUrl": "https://www.youtube.com/embed/vAOIC737e_k",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25100,9 +24773,6 @@
       "artist": "John Legend",
       "videoId": "3zbSleYi3Fk",
       "embedUrl": "https://www.youtube.com/embed/3zbSleYi3Fk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25110,9 +24780,6 @@
       "artist": "",
       "videoId": "0rB78ut95cI",
       "embedUrl": "https://www.youtube.com/embed/0rB78ut95cI",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25134,9 +24801,6 @@
       "artist": "",
       "videoId": "8CKEcOBCSQg",
       "embedUrl": "https://www.youtube.com/embed/8CKEcOBCSQg",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25144,9 +24808,6 @@
       "artist": "",
       "videoId": "MJ95sZiyS_s",
       "embedUrl": "https://www.youtube.com/embed/MJ95sZiyS_s",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25161,9 +24822,6 @@
       "artist": "Kelly Clarkson",
       "videoId": "W5QGkz_MLSs",
       "embedUrl": "https://www.youtube.com/embed/W5QGkz_MLSs",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25178,9 +24836,6 @@
       "artist": "Gavin DeGraw",
       "videoId": "44g1BfyEJqg",
       "embedUrl": "https://www.youtube.com/embed/44g1BfyEJqg",
-      "tags": [
-        "onehitwonder"
-      ],
       "guessable": false
     },
     {
@@ -25188,9 +24843,6 @@
       "artist": "",
       "videoId": "jiYYWDSI_oU",
       "embedUrl": "https://www.youtube.com/embed/jiYYWDSI_oU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25198,9 +24850,6 @@
       "artist": "Glee Cast",
       "videoId": "MHzpB4YGiTI",
       "embedUrl": "https://www.youtube.com/embed/MHzpB4YGiTI",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -25215,9 +24864,6 @@
       "artist": "",
       "videoId": "BSUa1ykrmMo",
       "embedUrl": "https://www.youtube.com/embed/BSUa1ykrmMo",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25225,9 +24871,6 @@
       "artist": "",
       "videoId": "SoRemd9j6mI",
       "embedUrl": "https://www.youtube.com/embed/SoRemd9j6mI",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25242,9 +24885,6 @@
       "artist": "Pentatonix",
       "videoId": "ReJAU2mXm8w",
       "embedUrl": "https://www.youtube.com/embed/ReJAU2mXm8w",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25252,9 +24892,6 @@
       "artist": "Kenny G",
       "videoId": "Ai6UgZiK0l4",
       "embedUrl": "https://www.youtube.com/embed/Ai6UgZiK0l4",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25276,9 +24913,6 @@
       "artist": "",
       "videoId": "ZvZ0bKBBKVk",
       "embedUrl": "https://www.youtube.com/embed/ZvZ0bKBBKVk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25286,9 +24920,6 @@
       "artist": "Luther Vandross",
       "videoId": "ocJsOaP6Arc",
       "embedUrl": "https://www.youtube.com/embed/ocJsOaP6Arc",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25310,9 +24941,6 @@
       "artist": "Pentatonix",
       "videoId": "wnvzwAPqniU",
       "embedUrl": "https://www.youtube.com/embed/wnvzwAPqniU",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -25320,9 +24948,6 @@
       "artist": "Elvis Presley",
       "videoId": "Ki1H-43PO_s",
       "embedUrl": "https://www.youtube.com/embed/Ki1H-43PO_s",
-      "tags": [
-        "deutsch"
-      ],
       "guessable": false
     },
     {
@@ -25330,9 +24955,6 @@
       "artist": "",
       "videoId": "iJfjZeiRi3g",
       "embedUrl": "https://www.youtube.com/embed/iJfjZeiRi3g",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25340,9 +24962,6 @@
       "artist": "",
       "videoId": "cfAxWtcfDUk",
       "embedUrl": "https://www.youtube.com/embed/cfAxWtcfDUk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25350,9 +24969,6 @@
       "artist": "",
       "videoId": "FNyBDuPLgIk",
       "embedUrl": "https://www.youtube.com/embed/FNyBDuPLgIk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25360,9 +24976,6 @@
       "artist": "Céline Dion, Andrea Bocelli",
       "videoId": "W8DGuvab_Lc",
       "embedUrl": "https://www.youtube.com/embed/W8DGuvab_Lc",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -25377,9 +24990,6 @@
       "artist": "",
       "videoId": "sUUVzWjzP9A",
       "embedUrl": "https://www.youtube.com/embed/sUUVzWjzP9A",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25401,9 +25011,6 @@
       "artist": "Tokio Hotel",
       "videoId": "S8jfcrjR5hM",
       "embedUrl": "https://www.youtube.com/embed/S8jfcrjR5hM",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25411,9 +25018,6 @@
       "artist": "Tyler Shaw",
       "videoId": "71aiTz_Xwsw",
       "embedUrl": "https://www.youtube.com/embed/71aiTz_Xwsw",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25421,9 +25025,6 @@
       "artist": "Gavin DeGraw",
       "videoId": "QeoPydqfCDU",
       "embedUrl": "https://www.youtube.com/embed/QeoPydqfCDU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25431,9 +25032,6 @@
       "artist": "",
       "videoId": "uR2ROZ5kwjA",
       "embedUrl": "https://www.youtube.com/embed/uR2ROZ5kwjA",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25441,9 +25039,6 @@
       "artist": "Chris Young",
       "videoId": "5FegpqK8rsU",
       "embedUrl": "https://www.youtube.com/embed/5FegpqK8rsU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25458,9 +25053,6 @@
       "artist": "",
       "videoId": "Fcsl41uJU3w",
       "embedUrl": "https://www.youtube.com/embed/Fcsl41uJU3w",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25475,9 +25067,6 @@
       "artist": "",
       "videoId": "IOEN62qLw2c",
       "embedUrl": "https://www.youtube.com/embed/IOEN62qLw2c",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25506,9 +25095,6 @@
       "artist": "Michael Bublé",
       "videoId": "0bhsXykXxfg",
       "embedUrl": "https://www.youtube.com/embed/0bhsXykXxfg",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25516,9 +25102,6 @@
       "artist": "Sia",
       "videoId": "gset79KMmt0",
       "embedUrl": "https://www.youtube.com/embed/gset79KMmt0",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25526,9 +25109,6 @@
       "artist": "Brenda Lee",
       "videoId": "TFsZy9t-qDc",
       "embedUrl": "https://www.youtube.com/embed/TFsZy9t-qDc",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25536,9 +25116,6 @@
       "artist": "Bobby Helms",
       "videoId": "ZnDmmiiFSUU",
       "embedUrl": "https://www.youtube.com/embed/ZnDmmiiFSUU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25553,9 +25130,6 @@
       "artist": "Michael Bublé",
       "videoId": "Dkq3LD-4pmM",
       "embedUrl": "https://www.youtube.com/embed/Dkq3LD-4pmM",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25563,9 +25137,6 @@
       "artist": "",
       "videoId": "iIDvmO4JB_o",
       "embedUrl": "https://www.youtube.com/embed/iIDvmO4JB_o",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25573,9 +25144,6 @@
       "artist": "Coldplay",
       "videoId": "z1rYmzQ8C9Q",
       "embedUrl": "https://www.youtube.com/embed/z1rYmzQ8C9Q",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25583,9 +25151,6 @@
       "artist": "Donny Hathaway",
       "videoId": "PhKVSZsRxQM",
       "embedUrl": "https://www.youtube.com/embed/PhKVSZsRxQM",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25607,9 +25172,6 @@
       "artist": "Eagles",
       "videoId": "7Rv3wfwIVBc",
       "embedUrl": "https://www.youtube.com/embed/7Rv3wfwIVBc",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25617,9 +25179,6 @@
       "artist": "Cher",
       "videoId": "-Z6AnCRjWX0",
       "embedUrl": "https://www.youtube.com/embed/-Z6AnCRjWX0",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25627,9 +25186,6 @@
       "artist": "Wizzard",
       "videoId": "IJPc7esgvsA",
       "embedUrl": "https://www.youtube.com/embed/IJPc7esgvsA",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25637,9 +25193,6 @@
       "artist": "Andy Williams",
       "videoId": "cbZTfrhcamA",
       "embedUrl": "https://www.youtube.com/embed/cbZTfrhcamA",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25647,9 +25200,6 @@
       "artist": "The Tenors",
       "videoId": "4eY3SfWYI4I",
       "embedUrl": "https://www.youtube.com/embed/4eY3SfWYI4I",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -25664,9 +25214,6 @@
       "artist": "Nat King Cole",
       "videoId": "wKhRnZZ0cJI",
       "embedUrl": "https://www.youtube.com/embed/wKhRnZZ0cJI",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25674,20 +25221,13 @@
       "artist": "Ed Sheeran",
       "videoId": "nBCkXe3ZfoI",
       "embedUrl": "https://www.youtube.com/embed/nBCkXe3ZfoI",
-      "year": 2017,
-      "tags": [
-        "international"
-      ],
-      "guessable": true
+      "guessable": false
     },
     {
       "title": "White Christmas",
       "artist": "The Drifters",
       "videoId": "d69vjlOw3Nw",
       "embedUrl": "https://www.youtube.com/embed/d69vjlOw3Nw",
-      "tags": [
-        "onehitwonder"
-      ],
       "guessable": false
     },
     {
@@ -25695,9 +25235,6 @@
       "artist": "Ariana Grande",
       "videoId": "nlR0MkrRklg",
       "embedUrl": "https://www.youtube.com/embed/nlR0MkrRklg",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25705,9 +25242,6 @@
       "artist": "Justin Bieber",
       "videoId": "LUjn3RpkcKY",
       "embedUrl": "https://www.youtube.com/embed/LUjn3RpkcKY",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25715,9 +25249,6 @@
       "artist": "Kylie Minogue",
       "videoId": "3B5Zcou91yA",
       "embedUrl": "https://www.youtube.com/embed/3B5Zcou91yA",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25725,9 +25256,6 @@
       "artist": "",
       "videoId": "yN4Uu0OlmTg",
       "embedUrl": "https://www.youtube.com/embed/yN4Uu0OlmTg",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25742,9 +25270,6 @@
       "artist": "",
       "videoId": "-aQw3DoGuqs",
       "embedUrl": "https://www.youtube.com/embed/-aQw3DoGuqs",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25752,9 +25277,6 @@
       "artist": "Teddy Swims",
       "videoId": "fvNC-kPKWqQ",
       "embedUrl": "https://www.youtube.com/embed/fvNC-kPKWqQ",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25762,9 +25284,6 @@
       "artist": "Nat King Cole",
       "videoId": "kORRidv-p0Y",
       "embedUrl": "https://www.youtube.com/embed/kORRidv-p0Y",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25772,9 +25291,6 @@
       "artist": "Ravyn Lenae",
       "videoId": "HgNDgy618lU",
       "embedUrl": "https://www.youtube.com/embed/HgNDgy618lU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25782,9 +25298,6 @@
       "artist": "Elvis Presley",
       "videoId": "B6WnnZRSKYs",
       "embedUrl": "https://www.youtube.com/embed/B6WnnZRSKYs",
-      "tags": [
-        "deutsch"
-      ],
       "guessable": false
     },
     {
@@ -25792,9 +25305,6 @@
       "artist": "",
       "videoId": "ozfm3h2fsfI",
       "embedUrl": "https://www.youtube.com/embed/ozfm3h2fsfI",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25816,9 +25326,6 @@
       "artist": "Kylie Minogue",
       "videoId": "2ssAl9Ja5DY",
       "embedUrl": "https://www.youtube.com/embed/2ssAl9Ja5DY",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25840,9 +25347,6 @@
       "artist": "Josh Groban",
       "videoId": "hJw-ey1DPRA",
       "embedUrl": "https://www.youtube.com/embed/hJw-ey1DPRA",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25850,9 +25354,6 @@
       "artist": "The Tenors",
       "videoId": "eH8fEgMF7WQ",
       "embedUrl": "https://www.youtube.com/embed/eH8fEgMF7WQ",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -25860,9 +25361,6 @@
       "artist": "Michael Bublé",
       "videoId": "oIKt5p3UmXg",
       "embedUrl": "https://www.youtube.com/embed/oIKt5p3UmXg",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25870,9 +25368,6 @@
       "artist": "Gwen Stefani",
       "videoId": "3ZT9_H4-hbM",
       "embedUrl": "https://www.youtube.com/embed/3ZT9_H4-hbM",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25880,9 +25375,6 @@
       "artist": "Josh Groban",
       "videoId": "FDeOmxccsD0",
       "embedUrl": "https://www.youtube.com/embed/FDeOmxccsD0",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25890,9 +25382,6 @@
       "artist": "",
       "videoId": "Sy5oSsfD9NI",
       "embedUrl": "https://www.youtube.com/embed/Sy5oSsfD9NI",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25900,9 +25389,6 @@
       "artist": "Michael Bublé",
       "videoId": "l3l83C-we-k",
       "embedUrl": "https://www.youtube.com/embed/l3l83C-we-k",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25917,9 +25403,6 @@
       "artist": "Michael Bublé",
       "videoId": "-iZGh91-v7Y",
       "embedUrl": "https://www.youtube.com/embed/-iZGh91-v7Y",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25927,9 +25410,6 @@
       "artist": "Cher",
       "videoId": "ZzUgaMbe_0Q",
       "embedUrl": "https://www.youtube.com/embed/ZzUgaMbe_0Q",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25937,9 +25417,6 @@
       "artist": "Sia",
       "videoId": "V3EYjVPRClU",
       "embedUrl": "https://www.youtube.com/embed/V3EYjVPRClU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25954,9 +25431,6 @@
       "artist": "Kylie Minogue",
       "videoId": "y1R4t5xfvO4",
       "embedUrl": "https://www.youtube.com/embed/y1R4t5xfvO4",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -25964,9 +25438,6 @@
       "artist": "Britney Spears",
       "videoId": "mbGjV4fGAtk",
       "embedUrl": "https://www.youtube.com/embed/mbGjV4fGAtk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26023,9 +25494,6 @@
       "artist": "Cliff Richard",
       "videoId": "BxogPd1kPtA",
       "embedUrl": "https://www.youtube.com/embed/BxogPd1kPtA",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -26033,9 +25501,6 @@
       "artist": "Kylie Minogue",
       "videoId": "5cxYkRdQhVU",
       "embedUrl": "https://www.youtube.com/embed/5cxYkRdQhVU",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26057,9 +25522,6 @@
       "artist": "Bing Crosby",
       "videoId": "Vs9FPx3_Slk",
       "embedUrl": "https://www.youtube.com/embed/Vs9FPx3_Slk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26067,9 +25529,6 @@
       "artist": "",
       "videoId": "60CYXuc7ATk",
       "embedUrl": "https://www.youtube.com/embed/60CYXuc7ATk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26077,9 +25536,6 @@
       "artist": "Michael Bublé",
       "videoId": "mBycW6iu8GM",
       "embedUrl": "https://www.youtube.com/embed/mBycW6iu8GM",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26087,9 +25543,6 @@
       "artist": "Nat King Cole",
       "videoId": "jgAZVgfUxcg",
       "embedUrl": "https://www.youtube.com/embed/jgAZVgfUxcg",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26097,9 +25550,6 @@
       "artist": "",
       "videoId": "bKpIgpnIVjk",
       "embedUrl": "https://www.youtube.com/embed/bKpIgpnIVjk",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26114,9 +25564,6 @@
       "artist": "christina perri",
       "videoId": "ydhiAOt9364",
       "embedUrl": "https://www.youtube.com/embed/ydhiAOt9364",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26131,9 +25578,6 @@
       "artist": "",
       "videoId": "a1l8k9vUrLc",
       "embedUrl": "https://www.youtube.com/embed/a1l8k9vUrLc",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26148,9 +25592,6 @@
       "artist": "",
       "videoId": "f22j1cRUXBE",
       "embedUrl": "https://www.youtube.com/embed/f22j1cRUXBE",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26158,9 +25599,6 @@
       "artist": "",
       "videoId": "mer6X7nOY_o",
       "embedUrl": "https://www.youtube.com/embed/mer6X7nOY_o",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26168,9 +25606,6 @@
       "artist": "",
       "videoId": "gwmIfKy7kEQ",
       "embedUrl": "https://www.youtube.com/embed/gwmIfKy7kEQ",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26178,9 +25613,6 @@
       "artist": "Bing Crosby",
       "videoId": "7oTdKkytYK8",
       "embedUrl": "https://www.youtube.com/embed/7oTdKkytYK8",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26195,9 +25627,6 @@
       "artist": "",
       "videoId": "P1qXL1cEgi4",
       "embedUrl": "https://www.youtube.com/embed/P1qXL1cEgi4",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26205,9 +25634,6 @@
       "artist": "VICTORIA x Aleksander Dębicz",
       "videoId": "hmRkwbFOFVQ",
       "embedUrl": "https://www.youtube.com/embed/hmRkwbFOFVQ",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26215,9 +25641,6 @@
       "artist": "Josh Groban",
       "videoId": "2xttF0lM_Wk",
       "embedUrl": "https://www.youtube.com/embed/2xttF0lM_Wk",
-      "tags": [
-        "allgemeine"
-      ],
       "guessable": false
     },
     {
@@ -26239,9 +25662,6 @@
       "artist": "Say Now",
       "videoId": "o6kC3kroZHM",
       "embedUrl": "https://www.youtube.com/embed/o6kC3kroZHM",
-      "tags": [
-        "onehitwonder"
-      ],
       "guessable": false
     },
     {
@@ -26249,9 +25669,6 @@
       "artist": "Blake Shelton",
       "videoId": "DnAFX3pvZaY",
       "embedUrl": "https://www.youtube.com/embed/DnAFX3pvZaY",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26259,9 +25676,6 @@
       "artist": "",
       "videoId": "2G8cyUwgS1E",
       "embedUrl": "https://www.youtube.com/embed/2G8cyUwgS1E",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26283,9 +25697,6 @@
       "artist": "Gabrielle Aplin",
       "videoId": "zNpeK7sDLzE",
       "embedUrl": "https://www.youtube.com/embed/zNpeK7sDLzE",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     },
     {
@@ -26293,9 +25704,6 @@
       "artist": "George Winston",
       "videoId": "rlH6MIua3lw",
       "embedUrl": "https://www.youtube.com/embed/rlH6MIua3lw",
-      "tags": [
-        "soundtrack"
-      ],
       "guessable": false
     },
     {
@@ -26310,9 +25718,6 @@
       "artist": "Cher",
       "videoId": "TShCxqvqE3s",
       "embedUrl": "https://www.youtube.com/embed/TShCxqvqE3s",
-      "tags": [
-        "international"
-      ],
       "guessable": false
     }
   ],
@@ -26372,13 +25777,13 @@
     {
       "title": "Come On Eileen (Live)",
       "artist": "Dexy's Midnight Runners",
-      "year": "",
+      "year": 1982,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "C3rg4psdHxw",
       "embedUrl": "https://www.youtube.com/watch?v=C3rg4psdHxw",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "I Ran (So Far Away) (Video)",
@@ -26394,13 +25799,13 @@
     {
       "title": "Take On Me (Official Video) [4K]",
       "artist": "a-ha",
-      "year": "",
+      "year": 1985,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "djV11Xbc914",
       "embedUrl": "https://www.youtube.com/watch?v=djV11Xbc914",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "867-5309/Jenny (Official Video)",
@@ -26438,13 +25843,13 @@
     {
       "title": "I Melt With You (Official Video)",
       "artist": "Modern English",
-      "year": "",
+      "year": 1984,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "LuN6gs0AJls",
       "embedUrl": "https://www.youtube.com/watch?v=LuN6gs0AJls",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "I Want Candy",
@@ -26460,35 +25865,35 @@
     {
       "title": "Too Shy (Official Music Video)",
       "artist": "Kajagoogoo",
-      "year": "",
+      "year": 1983,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "rkpG4XApJ28",
       "embedUrl": "https://www.youtube.com/watch?v=rkpG4XApJ28",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Relax (Laser Version)",
       "artist": "Frankie Goes To Hollywood",
-      "year": "",
+      "year": 1985,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "rCp2h5jslKY",
       "embedUrl": "https://www.youtube.com/watch?v=rCp2h5jslKY",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Cars HD",
       "artist": "Gary Numan",
-      "year": "",
+      "year": 1979,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "Im3JzxlatUs",
       "embedUrl": "https://www.youtube.com/watch?v=Im3JzxlatUs",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Obsession",
@@ -26559,46 +25964,46 @@
     {
       "title": "You Spin Me Round (Like a Record) (Official Video)",
       "artist": "Dead Or Alive",
-      "year": "",
+      "year": 1984,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "PGNiXGX2nLU",
       "embedUrl": "https://www.youtube.com/watch?v=PGNiXGX2nLU",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Somebody's Watching Me (Official Music Video)",
       "artist": "Rockwell",
-      "year": "",
+      "year": 1984,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "7YvAYIJSSZY",
       "embedUrl": "https://www.youtube.com/watch?v=7YvAYIJSSZY",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "We're Not Gonna Take It (Official Music Video)",
       "artist": "Twisted Sister",
-      "year": "",
+      "year": 1984,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "4xmckWVPRaI",
       "embedUrl": "https://www.youtube.com/watch?v=4xmckWVPRaI",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Maniac",
       "artist": "Michael Sembello",
-      "year": "",
+      "year": 1983,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "8olv5J6TkUg",
       "embedUrl": "https://www.youtube.com/watch?v=8olv5J6TkUg",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Electric Avenue",
@@ -26614,13 +26019,13 @@
     {
       "title": "What I Am (Official Music Video)",
       "artist": "Edie Brickell & New Bohemians",
-      "year": "",
+      "year": 1986,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "tDl3bdE3YQA",
       "embedUrl": "https://www.youtube.com/watch?v=tDl3bdE3YQA",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Musical Youth   Pass the Dutchie",
@@ -26680,24 +26085,24 @@
     {
       "title": "Turning Japanese (HQ Video)",
       "artist": "The Vapors",
-      "year": "",
+      "year": 1980,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "dx3HA-F8iVE",
       "embedUrl": "https://www.youtube.com/watch?v=dx3HA-F8iVE",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Don't Worry Be Happy (Official Music Video)",
       "artist": "Bobby McFerrin",
-      "year": "",
+      "year": 1988,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "d-diB65scQU",
       "embedUrl": "https://www.youtube.com/watch?v=d-diB65scQU",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Harden My Heart",
@@ -26735,24 +26140,24 @@
     {
       "title": "Genius Of Love (Official Music Video) [4K]",
       "artist": "Tom Tom Club",
-      "year": "",
+      "year": 1982,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "aCWCF19nUhA",
       "embedUrl": "https://www.youtube.com/watch?v=aCWCF19nUhA",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "It's Raining Men (Official Video)",
       "artist": "The Weather Girls",
-      "year": "",
+      "year": 1982,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "l5aZJBLAu1E",
       "embedUrl": "https://www.youtube.com/watch?v=l5aZJBLAu1E",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Respect Yourself",
@@ -26779,13 +26184,13 @@
     {
       "title": "Video Killed The Radio Star (Official Music Video)",
       "artist": "The Buggles",
-      "year": "",
+      "year": 1979,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "W8r-tXRLazs",
       "embedUrl": "https://www.youtube.com/watch?v=W8r-tXRLazs",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "At This Moment (HQ)",
@@ -28077,13 +27482,13 @@
     {
       "title": "Runaway Train (Official HD Video)",
       "artist": "Soul Asylum",
-      "year": "",
+      "year": 1993,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "NRtvqT_wMeY",
       "embedUrl": "https://www.youtube.com/watch?v=NRtvqT_wMeY",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Nearly Lost You",
@@ -29639,13 +29044,13 @@
     {
       "title": "Somebody That I Used To Know (feat. Kimbra) [Official Music Video]",
       "artist": "Gotye",
-      "year": "",
+      "year": 2011,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "8UVNT4wvIGY",
       "embedUrl": "https://www.youtube.com/watch?v=8UVNT4wvIGY",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Human (Official Video)",
@@ -29672,13 +29077,13 @@
     {
       "title": "Call Me Maybe",
       "artist": "Carly Rae Jepsen",
-      "year": "",
+      "year": 2012,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "fWNaR-rxAic",
       "embedUrl": "https://www.youtube.com/watch?v=fWNaR-rxAic",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Girls Just Want To Have Fun (Official Video)",
@@ -29782,13 +29187,13 @@
     {
       "title": "Mambo No. 5 (A Little Bit of...)",
       "artist": "Lou Bega",
-      "year": "",
+      "year": 1999,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "EK_LN3XEcnw",
       "embedUrl": "https://www.youtube.com/watch?v=EK_LN3XEcnw",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "All The Things She Said (Official Music Video)",
@@ -29837,24 +29242,24 @@
     {
       "title": "Macarena (Bayside Boys Remix)",
       "artist": "Los Del Rio",
-      "year": "",
+      "year": 1996,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "zWaymcVmJ-A",
       "embedUrl": "https://www.youtube.com/watch?v=zWaymcVmJ-A",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Crazy (Official Video) [4K Remaster]",
       "artist": "Gnarls Barkley",
-      "year": "",
+      "year": 2006,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "-N4jf6rtyuw",
       "embedUrl": "https://www.youtube.com/watch?v=-N4jf6rtyuw",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Las Ketchup",
@@ -29870,13 +29275,13 @@
     {
       "title": "Teenage Dirtbag",
       "artist": "Wheatus",
-      "year": "",
+      "year": 2000,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "FC3y9llDXuM",
       "embedUrl": "https://www.youtube.com/watch?v=FC3y9llDXuM",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "Torn (Official Video)",
@@ -31355,13 +30760,13 @@
     {
       "title": "I'm Gonna Be (500 Miles) (Official Music Video)",
       "artist": "The Proclaimers",
-      "year": "",
+      "year": 1989,
       "tags": [
         "onehitwonder"
       ],
       "videoId": "tbNlMtqrYS0",
       "embedUrl": "https://www.youtube.com/watch?v=tbNlMtqrYS0",
-      "guessable": false
+      "guessable": true
     },
     {
       "title": "I Try (Official Video)",
